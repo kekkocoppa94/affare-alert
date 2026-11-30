@@ -1,187 +1,525 @@
-html
 <!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101426">
 <title>AFFARE ALERT</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;padding:20px;background:#101827;color:white;font-family:Arial}
-h1{text-align:center;color:#36e0a1;font-size:30px}
-h2{color:#36e0a1}
-.card{background:#1d293b;padding:18px;border-radius:15px;margin:16px 0}
-input,select,button{width:100%;padding:13px;margin:7px 0;border:0;border-radius:8px;font-size:15px}
-button{background:#36e0a1;color:#101827;font-weight:bold;cursor:pointer}
-.secondary{background:#34465e;color:white}
-.product{background:#293950;padding:15px;border-radius:12px;margin:12px 0}
-small{color:#bdc9d8}
-a{color:#36e0a1}
+:root {
+  --bg:#101426;
+  --panel:#1b2340;
+  --card:#222d4c;
+  --green:#35e6a1;
+  --text:#f5f7ff;
+  --muted:#aab4cc;
+}
+
+* {box-sizing:border-box}
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+}
+
+header {
+  padding:25px 18px;
+  background:linear-gradient(135deg,#202e55,#101426);
+  border-bottom:1px solid #303b5b;
+}
+
+.logo {
+  font-size:27px;
+  font-weight:bold;
+  color:var(--green);
+}
+
+header p {
+  color:var(--muted);
+  margin-bottom:0;
+}
+
+main {
+  max-width:850px;
+  margin:auto;
+  padding:16px;
+}
+
+.panel {
+  background:var(--panel);
+  border-radius:18px;
+  padding:18px;
+  margin-bottom:17px;
+}
+
+h2 {
+  font-size:19px;
+  margin-top:0;
+}
+
+input,select,button {
+  width:100%;
+  padding:14px;
+  border-radius:11px;
+  border:1px solid #394667;
+  margin:6px 0;
+  font-size:15px;
+}
+
+input,select {
+  background:#111a31;
+  color:white;
+}
+
+button {
+  background:var(--green);
+  color:#102036;
+  font-weight:bold;
+  border:0;
+  cursor:pointer;
+}
+
+button.secondary {
+  background:#354361;
+  color:white;
+}
+
+.stats {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.stat {
+  background:var(--card);
+  padding:17px;
+  border-radius:14px;
+}
+
+.stat strong {
+  display:block;
+  color:var(--green);
+  font-size:25px;
+  margin-top:7px;
+}
+
+.offer {
+  background:var(--card);
+  padding:16px;
+  border-radius:15px;
+  margin:12px 0;
+  border:1px solid #354361;
+}
+
+.offer h3 {
+  font-size:16px;
+  line-height:1.4;
+  margin-top:0;
+}
+
+.badge {
+  display:inline-block;
+  background:#174c42;
+  color:#66f2bb;
+  padding:6px 10px;
+  border-radius:20px;
+  font-size:12px;
+  margin-bottom:10px;
+}
+
+.offer a {
+  display:block;
+  background:var(--green);
+  color:#102036;
+  padding:12px;
+  text-align:center;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:9px;
+  margin-top:12px;
+}
+
+.offer small {
+  color:var(--muted);
+  display:block;
+  margin-top:10px;
+}
+
+.muted {
+  color:var(--muted);
+  font-size:13px;
+}
+
+#status {
+  color:var(--green);
+  font-size:13px;
+}
+
+footer {
+  text-align:center;
+  padding:25px;
+  color:var(--muted);
+  font-size:12px;
+}
+
 </style>
 </head>
+
 <body>
 
-<h1>⚡ AFFARE ALERT</h1>
-<p style="text-align:center">Il tuo cacciatore di occasioni!</p>
+<header>
+  <div class="logo">⚡ AFFARE ALERT</div>
+  <p>Il tuo radar automatico delle occasioni!</p>
+</header>
 
-<div class="card">
-<h2>➕ Aggiungi prodotto</h2>
-<input id="name" placeholder="Nome prodotto">
+<main>
 
-<select id="store">
-<option>Leroy Merlin</option>
-<option>Amazon</option>
-<option>eBay</option>
-<option>MediaWorld</option>
-<option>Unieuro</option>
-<option>Euronics</option>
-<option>Altro</option>
-</select>
+<section class="panel">
+  <h2>🔥 Centro offerte</h2>
+  <div class="stats">
+    <div class="stat">
+      Offerte trovate
+      <strong id="total">0</strong>
+    </div>
+    <div class="stat">
+      Negozi monitorati
+      <strong>6</strong>
+    </div>
+  </div>
+  <p id="status">Caricamento offerte...</p>
+  <button onclick="loadOffers()">🔄 AGGIORNA OFFERTE</button>
+  <p class="muted">Aggiornamento automatico ogni 6 minuti mentre la pagina è aperta.</p>
+</section>
 
-<input id="link" placeholder="Link del prodotto">
-<input id="price" type="number" step="0.01" placeholder="Prezzo attuale (€)">
-<input id="target" type="number" step="0.01" placeholder="Prezzo desiderato (€)">
+<section class="panel">
+  <h2>🔎 Cerca un'occasione</h2>
 
-<button onclick="addProduct()">SALVA PRODOTTO</button>
-</div>
+  <input id="search" placeholder="Cerca lavatrice, TV, frigorifero..." oninput="render()">
 
-<div class="card">
-<h2>🔔 Notifiche</h2>
-<button onclick="notifications()">ATTIVA NOTIFICHE</button>
-</div>
+  <select id="store" onchange="render()">
+    <option value="">Tutti i negozi</option>
+    <option>Leroy Merlin</option>
+    <option>Amazon Italia</option>
+    <option>eBay Italia</option>
+    <option>MediaWorld</option>
+    <option>Unieuro</option>
+    <option>Euronics</option>
+  </select>
 
-<div class="card">
-<h2>❤️ I miei prodotti</h2>
-<div id="products"></div>
-</div>
+  <button class="secondary" onclick="showFavorites()">
+    ❤️ I MIEI PREFERITI
+  </button>
+</section>
+
+<section class="panel">
+  <h2>🚀 Ultime offerte trovate</h2>
+  <div id="offers">
+    Attendi il caricamento...
+  </div>
+</section>
+
+<section class="panel">
+  <h2>🔔 Notifiche</h2>
+  <p class="muted">
+    Attiva le notifiche del browser per ricevere avvisi mentre la pagina è aperta.
+  </p>
+  <button onclick="enableNotifications()">ATTIVA NOTIFICHE</button>
+</section>
+
+<section class="panel">
+  <h2>❤️ I miei prodotti da controllare</h2>
+
+  <input id="productName" placeholder="Nome prodotto">
+  <input id="productLink" placeholder="Link del prodotto">
+  <input id="targetPrice" type="number" placeholder="Prezzo desiderato (€)">
+
+  <button onclick="addProduct()">SALVA PRODOTTO</button>
+
+  <div id="myProducts"></div>
+</section>
+
+</main>
+
+<footer>
+  AFFARE ALERT © 2026<br>
+  Le offerte sono segnalazioni da verificare presso i negozi.
+</footer>
 
 <script>
-let items=JSON.parse(localStorage.getItem("affareAlert")||"[]");
 
-function save(){
-localStorage.setItem("affareAlert",JSON.stringify(items));
-render();
+let offers = [];
+let favorites = JSON.parse(localStorage.getItem("favorites") || "[]");
+let products = JSON.parse(localStorage.getItem("myProducts") || "[]");
+let favoritesOnly = false;
+
+function saveFavorites() {
+  localStorage.setItem("favorites",JSON.stringify(favorites));
 }
 
-function addProduct(){
-let name=document.getElementById("name").value.trim();
-let store=document.getElementById("store").value;
-let link=document.getElementById("link").value.trim();
-let price=Number(document.getElementById("price").value);
-let target=Number(document.getElementById("target").value);
-
-try{
-let u=new URL(link);
-if(!["https:","http:"].includes(u.protocol))throw 0;
-}catch(e){
-alert("Inserisci un link valido.");
-return;
+function safeLink(link) {
+  try {
+    const u = new URL(link);
+    return ["https:","http:"].includes(u.protocol) ? u.href : "";
+  } catch {
+    return "";
+  }
 }
 
-if(!name||price<=0||target<=0){
-alert("Compila tutti i campi.");
-return;
+async function loadOffers() {
+
+  const status = document.getElementById("status");
+  status.textContent = "🔄 Ricerca delle ultime segnalazioni...";
+
+  try {
+
+    const url = new URL("./data/offerte.json",window.location.href);
+    url.searchParams.set("t",Date.now());
+
+    const response = await fetch(url,{
+      cache:"no-store"
+    });
+
+    if(!response.ok) {
+      throw new Error("File offerte non trovato");
+    }
+
+    const data = await response.json();
+
+    offers = Array.isArray(data.offerte) ? data.offerte : [];
+
+    offers.sort((a,b) =>
+      new Date(b.data).getTime() - new Date(a.data).getTime()
+    );
+
+    document.getElementById("total").textContent=offers.length;
+
+    const date = data.aggiornamento
+      ? new Date(data.aggiornamento).toLocaleString("it-IT")
+      : "Non disponibile";
+
+    status.textContent="🟢 Ultimo aggiornamento: "+date;
+
+    render();
+
+    checkNewOffers();
+
+  } catch(error) {
+
+    status.textContent="⚠️ Impossibile caricare le offerte. Controlla la pubblicazione su GitHub Pages.";
+
+    console.error(error);
+
+    render();
+
+  }
 }
 
-items.push({
-name,store,link,price,target,
-history:[{price,date:new Date().toLocaleDateString("it-IT")}]
-});
+function render() {
 
-save();
-["name","link","price","target"].forEach(id=>document.getElementById(id).value="");
+  const box=document.getElementById("offers");
+  box.replaceChildren();
+
+  const search=document.getElementById("search").value.toLowerCase();
+  const store=document.getElementById("store").value;
+
+  let filtered=offers.filter(o => {
+
+    const title=(o.titolo || "").toLowerCase();
+
+    const matchSearch=title.includes(search);
+    const matchStore=!store || o.negozio===store;
+    const matchFavorite=!favoritesOnly || favorites.includes(o.link);
+
+    return matchSearch && matchStore && matchFavorite;
+
+  });
+
+  if(!filtered.length) {
+    box.textContent="Nessuna offerta trovata. Prova a cambiare ricerca.";
+    return;
+  }
+
+  filtered.forEach(o => {
+
+    const div=document.createElement("div");
+    div.className="offer";
+
+    const badge=document.createElement("span");
+    badge.className="badge";
+    badge.textContent="🏪 "+(o.negozio || "Negozio");
+
+    const title=document.createElement("h3");
+    title.textContent=o.titolo || "Offerta";
+
+    const date=document.createElement("small");
+    date.textContent="📅 "+(o.data || "Data non disponibile");
+
+    const link=safeLink(o.link);
+
+    const button=document.createElement("a");
+
+    if(link) {
+      button.href=link;
+      button.target="_blank";
+      button.rel="noopener noreferrer";
+      button.textContent="VEDI OFFERTA →";
+    } else {
+      button.textContent="Link non disponibile";
+    }
+
+    const fav=document.createElement("button");
+    fav.className="secondary";
+    fav.textContent=favorites.includes(o.link)
+      ? "❤️ RIMUOVI PREFERITO"
+      : "🤍 AGGIUNGI AI PREFERITI";
+
+    fav.onclick=()=>{
+      if(favorites.includes(o.link)) {
+        favorites=favorites.filter(x=>x!==o.link);
+      } else {
+        favorites.push(o.link);
+      }
+      saveFavorites();
+      render();
+    };
+
+    div.append(badge,title,date);
+
+    if(link) div.append(button);
+
+    div.append(fav);
+
+    box.append(div);
+
+  });
+
 }
 
-async function notifications(){
-if(!("Notification" in window)){
-alert("Notifiche non supportate.");
-return;
-}
-let p=await Notification.requestPermission();
-alert(p==="granted"?"Notifiche attivate!":"Permesso non concesso.");
+function showFavorites() {
+  favoritesOnly=!favoritesOnly;
+  render();
 }
 
-function updatePrice(i){
-let p=Number(prompt("Inserisci il nuovo prezzo (€):",items[i].price));
-if(!Number.isFinite(p)||p<=0)return;
+function enableNotifications() {
 
-items[i].price=p;
-items[i].history.push({
-price:p,
-date:new Date().toLocaleDateString("it-IT")
-});
+  if(!("Notification" in window)) {
+    alert("Notifiche non supportate dal browser.");
+    return;
+  }
 
-save();
+  Notification.requestPermission().then(p=>{
+    alert(p==="granted"
+      ? "Notifiche attivate!"
+      : "Permesso notifiche non concesso.");
+  });
 
-if(p<=items[i].target && "Notification" in window && Notification.permission==="granted"){
-new Notification("🎉 AFFARE ALERT!",{
-body:items[i].name+" costa "+p+" euro!"
-});
-}
 }
 
-function removeProduct(i){
-if(confirm("Vuoi eliminare questo prodotto?")){
-items.splice(i,1);
-save();
-}
-}
+let knownOffers=new Set();
 
-function render(){
-let box=document.getElementById("products");
-box.replaceChildren();
+function checkNewOffers() {
 
-if(!items.length){
-box.textContent="Non hai ancora aggiunto prodotti.";
-return;
-}
+  if(!knownOffers.size) {
+    offers.forEach(o=>knownOffers.add(o.link));
+    return;
+  }
 
-items.forEach((p,i)=>{
-let div=document.createElement("div");
-div.className="product";
+  offers.forEach(o=>{
 
-let title=document.createElement("h3");
-title.textContent=p.name;
+    if(!knownOffers.has(o.link)) {
 
-let info=document.createElement("p");
-  info.textContent=p.store+" | Prezzo: "+p.price.toFixed(2)+" €";
+      knownOffers.add(o.link);
 
-let target=document.createElement("p");
-target.textContent="Prezzo obiettivo: "+p.target.toFixed(2)+" €";
+      if("Notification" in window &&
+         Notification.permission==="granted") {
 
-let link=document.createElement("a");
-link.href=p.link;
-link.target="_blank";
-link.rel="noopener noreferrer";
-link.textContent="APRI NEGOZIO";
+        new Notification("⚡ AFFARE ALERT",{
+          body:o.titolo
+        });
 
-let history=document.createElement("p");
-history.textContent="Storico: "+p.history.map(h=>h.date+" - "+h.price+" €").join(" | ");
+      }
 
-let update=document.createElement("button");
-update.textContent="AGGIORNA PREZZO";
-update.onclick=()=>updatePrice(i);
+    }
 
-let remove=document.createElement("button");
-remove.className="secondary";
-remove.textContent="ELIMINA";
-remove.onclick=()=>removeProduct(i);
+  });
 
-div.append(title,info,target,link,history,update,remove);
-
-if(p.price<=p.target){
-let alert=document.createElement("h3");
-alert.textContent="🎉 PREZZO OBIETTIVO RAGGIUNTO!";
-alert.style.color="#36e0a1";
-div.append(alert);
 }
 
-box.append(div);
-});
+function addProduct() {
+
+  const name=document.getElementById("productName").value.trim();
+  const link=safeLink(document.getElementById("productLink").value.trim());
+  const price=Number(document.getElementById("targetPrice").value);
+
+  if(!name || !link || !Number.isFinite(price) || price<=0) {
+    alert("Inserisci nome, link valido e prezzo desiderato.");
+    return;
+  }
+
+  products.push({name,link,price});
+
+  localStorage.setItem("myProducts",JSON.stringify(products));
+
+  document.getElementById("productName").value="";
+  document.getElementById("productLink").value="";
+  document.getElementById("targetPrice").value="";
+
+  renderProducts();
+
 }
 
-render();
+function renderProducts() {
+
+  const box=document.getElementById("myProducts");
+  box.replaceChildren();
+
+  products.forEach((p,i)=>{
+
+    const div=document.createElement("div");
+    div.className="offer";
+
+    const name=document.createElement("strong");
+    name.textContent=p.name;
+
+    const price=document.createElement("p");
+    price.textContent="Prezzo desiderato: "+p.price.toFixed(2)+" €";
+
+    const link=document.createElement("a");
+    link.href=p.link;
+    link.target="_blank";
+    link.rel="noopener noreferrer";
+    link.textContent="APRI PRODOTTO";
+
+    const remove=document.createElement("button");
+    remove.className="secondary";
+    remove.textContent="ELIMINA";
+
+    remove.onclick=()=>{
+      products.splice(i,1);
+      localStorage.setItem("myProducts",JSON.stringify(products));
+      renderProducts();
+    };
+
+    div.append(name,price,link,remove);
+    box.append(div);
+
+  });
+
+}
+
+loadOffers();
+renderProducts();
+
+setInterval(()=>{
+  if(document.visibilityState==="visible") {
+    loadOffers();
+  }
+},360000);
+
 </script>
+
 </body>
 </html>
