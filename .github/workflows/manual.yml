@@ -39,7 +39,7 @@ jobs:
           viste = set()
 
           for negozio in negozi:
-              query = f'"{negozio}" (offerte OR sconti OR promozioni OR "errore prezzo")'
+              query = f'"{negozio}" offerte OR sconti OR promozioni'
               url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({
                   "q": query,
                   "hl": "it",
@@ -48,11 +48,12 @@ jobs:
               })
 
               try:
-                  richiesta = urllib.request.Request(
+                  req = urllib.request.Request(
                       url, headers={"User-Agent": "Mozilla/5.0"}
                   )
-                  with urllib.request.urlopen(richiesta, timeout=25) as risposta:
-                      xml = ET.fromstring(risposta.read())
+
+                  with urllib.request.urlopen(req, timeout=25) as response:
+                      xml = ET.fromstring(response.read())
 
                   for item in xml.findall(".//item"):
                       titolo = item.findtext("title", "")
@@ -64,12 +65,11 @@ jobs:
                               "negozio": negozio,
                               "titolo": titolo,
                               "link": link,
-                              "data": item.findtext("pubDate", ""),
-                              "fonte": item.findtext("source", "")
+                              "data": item.findtext("pubDate", "")
                           })
 
               except Exception as errore:
-                  print("Errore ricerca", negozio, errore)
+                  print("Errore:", negozio, errore)
 
           os.makedirs("data", exist_ok=True)
 
