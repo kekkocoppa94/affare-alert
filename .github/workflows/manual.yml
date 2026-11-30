@@ -1,5 +1,4 @@
-yaml
-name: AFFARE ALERT
+yaml name: AFFARE ALERT
 
 on:
   workflow_dispatch:
