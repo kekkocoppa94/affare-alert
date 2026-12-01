@@ -1,5 +1,5 @@
 {
-  "aggiornamento": "2026-12-01T08:35:21.670351+00:00",
+  "aggiornamento": "2026-12-01T14:15:49.286116+00:00",
   "offerte": [
     {
       "negozio": "Leroy Merlin",
@@ -21,21 +21,75 @@
     },
     {
       "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin sorprende con gli alberi di Natale in offerta: il più conveniente a partire da 5,30 € - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcjUzWmRub01kRnk3dlJOV2IzbHRleHFudGtNbjhKRXBMWWZlZW9qc3pQVFRCSWRwWmRWTUNtY3l1SkREcmVMYjF3RXNjcTZ6WEl4UmJmY3FWY1dvS1JLYmYycnZmYjROMWJrZkFVaS1pWTZwb0RqbDhfS1NKWFdrUXRmRUZjYVl0cnphZTFJS09aakEwYW0zaURTbUVkWThPdjRBNWswUkU4VklCLWtHN3NWYXlRaFBwWTgtblNyMEROcUVPcGV2RGtWSXd5N3dUYWE3YkZ3RGZzenEt?oc=5",
+      "data": "Thu, 26 Nov 2026 09:00:16 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
       "titolo": "Caccia all'affarone! Leroy Merlin svuota i magazzini con sconti fino al -50% - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNVVrZXd2VVI3aGV4aENLdUl5eEc2UHFNTTR1enR2Q0xCRUxha252aTlkLTU4VjZyUGhnQjEwTnNjV3J2cWFRY01XMjhUU0VCa3ZlaFNaTWxDNXdJQlM5dF9EcGliM0ZudUxXM2JjUlJ4M1ZZYWpmUlJzOVJib0ZKcnpwc2JIWjN1eHRLNERXU2pCcGhZeGtQTmsya3ZIeVJBQkE?oc=5",
       "data": "Mon, 28 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Il finto sito di Leroy Merlin - Ferrutensil",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhR1ZjMExFWGR1cllmN3hFZjRibGhTNE5JTnZjT0M4OG05Z2NpWFRzZmVXdFVtZVJLM0lWbjdIX1ZCREgyMjdnSmZKNWpoRFFrWmpIQi1IaTlRb2ZwaE1LLVN5ak96ejBaaUE?oc=5",
-      "data": "Thu, 30 Jul 2026 07:00:00 GMT"
+      "titolo": "Leroy Merlin, arriva il ventilatore che \"scompare\": ecco quanto costa - Everyeye Tech",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzRZZjVfLTdob1BhQTdvd1EtTk1FN0YyckdxbEk2c2c3STlBTWlqbWY4dmtITTJ6VGlSVU4yVTVmam52WTB5SnBydHVlYmtXMFFJUFo5RTRsd3lRU2l5UGdyTkt1aHJkbE02RGI3R2JJU1RZNmkyRDZrd0FXRllMbUxpaDdnX3dVV0N4aW9hUm1fREQtZmc?oc=5",
+      "data": "Thu, 02 Jul 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Black Friday Leroy Merlin, dal 24 al 28 novembre tanti sconti per la casa - Cose di Casa",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMllnTERSOUJTalFsYl9FT0laTW5GbHdyb3l3a05ZUTJOY3hzd0xsblhoVVVWRnNtTEM5T0U4N0tSMTJsMkk0Z1JqdnlaVjFSdHhiT0x6REhtYjRTM0ZSZFJoOTF0dHpTNGtjeGl0ZFFTOUtCaENOa0UtN0xhWXRBT3BkN2ZuUjFF?oc=5",
-      "data": "Sat, 22 Nov 2025 08:00:00 GMT"
+      "titolo": "Arriva ad Arese un nuovo concept di negozio pensato per privati e professionisti - MilanoToday",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoSTVQTzlCQVhYNGpEMmctNXlzSG5FUDBMMTRUbG5qLTBMTHVvSTdEY2QxVXBta0ZQenFDdV9YS3NGSFFVYUZlazIwTkg5MDBSTTBNTlRyemFwZDRtWGNodWgyczYxSGdCeURvZEdVOURIYWFuNlpfTA?oc=5",
+      "data": "Thu, 28 May 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Taglio prezzi da Leroy Merlin: offerte shock per rinnovare casa da oggi - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkoyWGhOZFlvM1RRakRHSk9jR2JnRU56TmFiY05LdGVPYTdNSXRzNnFGSmFkNWtmcEItSldTREUyenNsdE9kcnFfS3RkS0R2dnY5TGhQbnRnMnJHdVpkN3YyOWRPQm96OXhPVGJ6aTRkVl9xcUdxT29Rc21fZTNMel9LYlpCQmRxR3lMRG43bm5sSF9PUUhyNUZrSWc3Unc?oc=5",
+      "data": "Tue, 06 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Video - Riscaldamento e risparmio in bolletta: da Leroy Merlin 2 offerte da non lasciarsi scappare - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYlhTZjBFSENReGRIU1B1bzdvaXhaUzJTNHFoUTA4S0ZxeE5Cdy1fXzMyMUlTRTBQYjFOcG9WM1MxbDdWLW9IQ3k5aTZBY01oTzBGLXJ6NzVUWEhQNnd6VW1RdEV0Y2g0MEVWNm5DeWx4RlpNWjVYaE9tMjR6NXhXeWpaSVRSN2pHMWZ1YnhTVnNWc3JWU2Frdkgwa3JHeFc5WjVpaEhlVFlUSHVDcVljNWpGOFR3WWhWeGZlT2Y3OHFEWUVlNzlBR1dWSGRRMGlyQ05sSGVYemJUQQ?oc=5",
+      "data": "Wed, 18 Nov 2026 14:38:15 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Promo Sweethome: crollano i prezzi da Leroy Merlin, ma hai SOLO 5 GIORNI per approfittarne - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3VLdkFkbTZYdGRvTFhjT1hRWThYVjZJekNKQ1doRjJmbXVKVm9FdEdZX1VKemItNzFXTVU2Tzdvam1CNEhlRWZub1FVWEwtRkpJVXlDWnpaT0hkcTlENy11dnN3QUdxckFVUnJRYzhON3hQNGppZjlpYUhoNGpkdjFWMTk1UHN1bnluYWhIQ25XMlo1OFByS2xxMXVTVDc5VHlPMXFER3JSUlE1d2NSeVpZTnhWd0k?oc=5",
+      "data": "Mon, 28 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "La promozione outdoor di Leroy Merlin dura ancora poco: i migliori arredi ora costano fino al 30% in meno - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSkdBNkNtQ24taFZIZmRWOFcxRlVON0dUUHdFN3daWUJUcHZrQlJSeVc1clJ6VS1fX05jcmhXMzZEdDRJa1hoNjdiTklYVDJsVDZMU29XWW5QcHdINVBOOGlOdFYzQV9EVjY0MWRnM3diZmdseWZ2TTlVbDhaT3lxYm9kNHh2bGZKOTBoYmZUZnlNblBiejNNVTQ0NzltWmtESGs1ZlRPZUhZSm52cU1ZSElRUndrd3RFNTBrYklpTmdPS0JEOGQ0dVc1ZDFBNVNveS1tLTYxNVFmeklYemdEUHE0cWE0d0x2bmlxbThB?oc=5",
+      "data": "Thu, 25 Jun 2026 08:01:12 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin compie 30 anni: sconti fino al 25% per riorganizzare casa e giardino! - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUZaeXdEU0hCUnlqSS16MEQ1cDllZTVRaEU0aTh5TFJHazFzTEczQ05sazB6TUNQOXFmSklwVDNzV2dZZTdNclR0NlN6Vm5ZSkY1anUwc2ROOU5sMEQ4Zjk2THhETm03ME9RaHBLRXRQa2twSUVJdUdFUkpVLWpGbVRPNlZ4UzRsRFZWNUNXUEdNSmRXVW1NLXczamNlQ25UVnJqUzdoaktZLU0?oc=5",
+      "data": "Wed, 02 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Iniziano i saldi Leroy Merlin: fuori tutto su tanti prodotti per rinnovare l’outdoor - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOV9jMDZzSnRnU1VDV2YyWUhaZW9OU2JSVzBzRC1HalVlS29wNkVQVDlSVF9KX2kwLTI4bS0zOGlnbzJpVF9CUFNyUnJSU1o3RnVuTU5nVDdlVFhERFNVWGgzLWRoTHUxSWllcXJ0OUNidHhoaUEtc2x4WUxFQ0pYVFlLRW5YY0hyTjZJcVFfY0ZZeHFIUkRmVjM5LVJ2WGJOVkdxWWw1dUdjT05MbFlILU9IV25NWVZnY2hZcTVNa3hFSnNMdmEtSlQtTnFCVkZ5TGc?oc=5",
+      "data": "Sat, 11 Jul 2026 13:32:53 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin taglia il prezzo del pellet: l’offerta per chi vuole fare scorta - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaERWbmpMLWk0UEl0c0h2MjBDQnZkV1hNTERlR3I4WDVSSmZqdW01dUpRVGlKU0lxV21CQXJ5UEhfVlh0cmwxSnlUSmVaMHBXLTR3RzZzY0tyZVhieF9Gdm9NSHBVUlRpT2ZiTi0yM3hPZGdNT1hRZzVuamJQQ1libWJFZ1Fzblc1dW9OaTFUbEdma0M4YXQ4V0hFdVNSdGZtb000d1EwQ05wREt5RHFmY3JkMGRKUnhtQmRWaUttS2NQaGtOMHZMNFlOM0JNSkFPaEs5TTRpMXhYTlBfa1NTRzRPTm0wTjFW?oc=5",
+      "data": "Wed, 18 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Trasforma il tuo giardino a metà prezzo: scatta il Fuori Tutto Leroy Merlin! - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1J6X1g5Vlk0dV96cVJTM195dG9DZEFTdGUwZWdSNEx0S0ppWnRjZTl1dmdwbVg3ZUtlNzJuLWNka04yUFJPTkt6TEpZQkVkeFFERXpIRzhhblphTHpVR0xvX2N3Y09jaFR0VjJ2dTNZeEM0QXU1SWNLcXM1VWpWRE5mc19SWUFYcXBkeENqVG9mRFFhX1lpT0tuVWV6TlFWVU9tWg?oc=5",
+      "data": "Tue, 01 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
@@ -45,9 +99,129 @@
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Taglio prezzi da Leroy Merlin: offerte shock per rinnovare casa da oggi - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkoyWGhOZFlvM1RRakRHSk9jR2JnRU56TmFiY05LdGVPYTdNSXRzNnFGSmFkNWtmcEItSldTREUyenNsdE9kcnFfS3RkS0R2dnY5TGhQbnRnMnJHdVpkN3YyOWRPQm96OXhPVGJ6aTRkVl9xcUdxT29Rc21fZTNMel9LYlpCQmRxR3lMRG43bm5sSF9PUUhyNUZrSWc3Unc?oc=5",
-      "data": "Tue, 06 Oct 2026 07:00:00 GMT"
+      "titolo": "Da Leroy Merlin Halloween fa paura, i prezzi molto meno: sconti fino al 50% - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVJuNThGN3BvbFdwVDFmTVFjZFhZazRCY3Z3UGMybFM2SmsybmtXNjdDN3I1bXlqX0NJQmw0aGFTU01NekNBcGVEUXF1U2t1TnRFUkJZak1IaGtIM1BHN2JwMXZuTTBfb2E4UU5xS09FSWtQb1ZXVUp6V2RWSk51SEltVzg2TlFoTEROa3V1aG5DckF3Um1KU2NCYXpUNXFmYW9fTEcwdnN4ZlBDY3lRbEV4em5FSDFFZWRHWA?oc=5",
+      "data": "Thu, 24 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Arredo bagno in sconto: scatta l’occasione Leroy Merlin da non perdere - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWZTREJzckhYRHRJNndrQ1RRUTJfbDRIV1VNQVk5VkpYZ3Y4alZoaHYzMVFzWVhJMkVqQ3RjcDRfelEyOHhRbFI3M3JDMjhrWXZydHRwM2I4bDlMLTg5aS01RE9ld2pKNWloMnFMMXdBUU5tRmN4dzY5MjItU2hudDRQYkFCSE1qQ2VOYWM3cGtrWW9FelNCVTlBMlpGeVYzMnRBM1B6dkRlcHo5ajVLSDRfR0owN2s?oc=5",
+      "data": "Wed, 04 Feb 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Una stanza in più, ma in giardino: Leroy Merlin sconta le casette fino al 5 ottobre - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQjMyLTlaNnp1YkRRNl92RUt4dnM4UHdNZmh3clBSTnVDSlBYcEJIdWgyZHpoaWwtMjdYZFRxVkdLUWpCckpjbl8tdnJOT3FabU9VekdMekJvdVNHZTZEajRFeUNJbjlsYXhla1ZRRWJlSjJxTzFVcThxeFZhMXFMUy16Yk8tb0ZjZWQxTGFBMnVMT3Q1XzJNamg0NzBVZGVPYkJFeV9CeUlBVmdoN0lTQlQxLU4tQ21KalJqc2l0d2kxcHlvdHRRRQ?oc=5",
+      "data": "Sun, 27 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Non vuoi ancora accendere i termosifoni? Leroy Merlin ha 2 soluzioni in offerta da 17,90 € - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWE0VDhxdzN4emhNYVB5ZGdQZDV4SWZUZ0FacG83Vm0ySEJlQ1c5Uk9Oc2VhRDlRWGRXdTVXWExTdG01TUV2Y0RROF8tRzB5WC0ta3VIdEphMnB2eWg3Z2JTOFBXMzZ4RUtmQUZ5MHN4S1VwZnhQRzE3cEdpODJxUzZHRDUyWVk2WUZCNUI5ZXJRWDlEcm5lU043amswa0hJZkVacVRLN1NmSGI0OHhMZ3FfNm9YSkNuSHN0OGdvRHZkU3Q1Nlc5ZlA1WC1OdUZUbHc?oc=5",
+      "data": "Mon, 26 Oct 2026 12:30:55 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin sconti 2026 sui box doccia: affrettati le scorte stanno per terminare - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc3NWd0hIR2VWUnFGekxmNHlDTkhjaEdWSFBwMTRLNEhLM3Y3U1g3QlZmVE40TklLQkhURW5LWHcyZ1F2X2VoZ1RIYUxkdnZNVUhvTzBMREdwcWFpcldyQURmdXNZSjAwRU1mLWsxU25jd0c2LXRqcVVzV0JHbXB2Y05BUWMwRjNpVXNKNVZSbW44R3RYVkdMQTN3T2lXTmFyRU9HNkVkZGRCaUxTdlNWMXlaTlJEMUtkek80cmhwaG8zLTJVYWVLZw?oc=5",
+      "data": "Thu, 09 Apr 2026 09:10:57 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin assume personale anche a Milano: come candidarsi - MilanoToday",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUDBMeEJGRERBckc4WEFJRHgyX2NVT2kybTY2U3Fmd01udmk3SGllWjRwUnVCVWRvWjBUclJHV01iWXRRLTVPc2o3cGh0eXFjd2xCUzg3M243U2Y0TU5FaUZCeURmTEZFcVY0T0VFVWdjVXFMWFppTXVINU4tWE5qenJadmhWdnJL?oc=5",
+      "data": "Mon, 14 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Giardino perfetto con le offerte sull’arredo Leroy Merlin, ma hai poco tempo per approfittarne - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSkhoemdZWGp4WUZtWEZlcFd6bm9ORHZmTHppYnBBY3FJeS1Ma0lkWnF2cktibWhQSHhxUXRKNDZ3Ry03aHhlNFJ5T25GeFd6ODVhZ3NPVk9mVm5LZG9YUVp3aWJEbjJhemlBM040ZTNLRmhSZWRnaHEtNjhROEw4SElmRXZLaUNBaHdmZEt4S3RsSmVnX1JjRFkxNG9DRGh2OXNjRDVwVkY5RG5qdnZSVUlmSHB0T2hkb2FnUGJFWlhGWjJVd1cxT3RmRG5DdmdxaGlQZmw1NA?oc=5",
+      "data": "Tue, 12 May 2026 11:47:54 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Arriva il nuovo ventilatore smart di Leroy Merlin che \"scompare\" - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYzNJaUVyZHhFRExjMnlSTHlnc0ltajlzV09fbTVfa3FVZlp6TDMxOWRpR3FpREluTXpiM2RCdkJwQVpucGc5dnNndGNnZW5KeGtDZTVSUmsxd2V6Q09pZm1BS2JXZWQ3X0hGczBONTBVX0RyMWt2NDF1M1lqRHFrNlhoSjVuTjRjdVZjTVNlejVKaHAxTlNvLWtqNFcxdlZuYVdPZnlWN21BMW1fTjVrY0tELWQ5M3k4Qmh3Rmd2UkRSdw?oc=5",
+      "data": "Sat, 04 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Gazebo, salotti e arredi da esterno: Leroy Merlin scatena gli sconti dell’estate - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcnNqeGJCenpJREY0SmNSMkJ1V09VQnVqdFVPTDBaVE5JU0NqMWlUN0hBVERqY21HSjRRM3k3RFd2VGFUMS1DYWFhZjFQXzFubXRMbGlSZEVtTTJDOWE3Y3NTYXRDd1JzQXcyRFplNm9ITEZpSlVwdTFWa0lwT21QWDFtODd4MWxyN3lJOEo0WE84MzF1NkprWFRhUU1UQnR5eW1BUFEyc3ZjMVg0eWkwWGQxdnlkekhMeGZqS1RYV0Y3cGc?oc=5",
+      "data": "Thu, 28 May 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin: fino al 2 febbraio 2026 prodotti scontati fino al 40% - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1dTZ3RndWcyQ2RRRk5qVkFTZ0lVTHlwYkh3TUV1VzdkRGpBbkY3ckdLRXZRM3NmY05WRWQ0NE53Qk1sODRxazVLODNOZy0yckJRSUxDY09RendBbl9yZWNtOXFfSzAyOUM2MEo5LU1Cc0xwQVRUd0tZMHA5ZWN4bWQxNUhaSzJuVFNyOHEwQzZEUngtNURJVlMtMVdRSXNKeUduVjBzLWxKYmMzeWExenVwWQ?oc=5",
+      "data": "Mon, 02 Feb 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Caldo in arrivo? Scopri le mega offerte sui condizionatori Leroy Merlin - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTlVxYldtWjNPLVZLUlhiczJTamV2S19faTVWQzFMS3p0UkNkYXY2VUxpSjhLYzFjNUZzeGUxbEozREpmNlZCeGR5ZS0tQnFDb0lvZktTbUhHZW55MnhsUkp1VlhOdWpLQkhZQkxtcDFtQXFjck1jUTdfeGlGcTJqTDIyUUd2a29SYmJjSDJNU1NGWUdEUG15Nlc3bTFIWjRWTGlmS0NJNDJKRDhoeU5NN2pGRmY4b25PQkE?oc=5",
+      "data": "Sat, 02 May 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin offerta a tempo: outdoor da vivere con gli sconti sulle pergole bioclimatiche - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc21sQ2k4STdkd1lGdjI2Mm1wMU1YY3d1REh3QXY4QTUwa1AzWnVPZU1KSGp3bFYwUnBWTUhwZ1pzM1lKXzRia2pSdzV6WkhVOW95b21ZX2h4ck9VaWxBT0FjamNDZTdyRVptMFRPSHotdGVOaVdoMktNWGlWcVdYQjVEREFGNHdTUG5qcFJvamg1bFp2RUFHVnpWTWxiWDdxVXI3OFBwb1dPZ0Q1YmRoTkpQX3luRTdZd3BtQ0dVZ3NTRlVWY1RlbGE0ekc1S0VRdE80?oc=5",
+      "data": "Wed, 13 May 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin assume a Cagliari: come inviare il curriculum - CagliariToday",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1lmT1k0bHNvdzNhcVZ5OGFWY1AybDExblZaLWhCMnBFMDRvLWtObW9QdmJOQm1CMGkwLWtnTHVVblBZNm9RbnZiNVZ4aWVYSHYwdkNZXzAwNWxaMi1iNlVuMDBTbS0zeDV0U3QxeHlxWUw4NDdZcEpoVnVhSk5RZEYzMkxycDVJMHNYOFh3TXNnZWM1aUFDb0pRbDFwdw?oc=5",
+      "data": "Mon, 14 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Il finto sito di Leroy Merlin - BricoMagazine",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xTXUxYnFoQUc3S29acmprWU5BbWNSVzBnd3dDc3FQenBCNXBCWGVPckJOYnlZbVZjb0M2amJ2VEJ1THFmOGY3LTk3NlVQem0yUmJ5NnEwRlRwQWpJaXhZdm1rcklZOTBXcEVOdA?oc=5",
+      "data": "Thu, 30 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Mai più senza corrente: Leroy Merlin sconta le power station e i pannelli solari dell'estate 2026 - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZV9ZR1NkWDVXU0R2SDZTZWdlMlREN2VlZUZYV01FUUFKXzIxbmRGWUE4U3Rrdm00bDhhc0FMWUp3QzZDSk1FZVd0RU5pVm9wMUxiN1dTLTRFa0VtQ1BoaG1vWnVzb0RpaVc0V0NrYVhnb0YtNmE5aS1QbmlsWnVTYVdGRHhYVkpkanNTdHJZS3pIQk1oOHpiSHdUeVd2MjlmNWRFdGhXRGpaQllFb0gwV0xsNTVMNHhKYi1CNm5xajNQVTNHQ1hDUmZQSWRlVWxmaWw5Yk1rM0lDUG8?oc=5",
+      "data": "Sat, 04 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Le casette da giardino Leroy Merlin in offerta da comprare prima che finiscano - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3VYaGF0WDZpUWlDblVvWHVFR0hfQjVKc3lPS0Y2b2NCakJadXlqSnJCR1U5WWFoamdzaUdPZ3NHSDBJU3RhMUtUcE1nSmJtQl92SFdZSnlFQmlielpVTnRpX1pUNUM2OTRIQVU3UkZoWXlmVWd4cHJtTHZ2SC0zWUdWVWRIdjZzUXFiTlVlMGJyUFJfQW9vTWRoaUtlWlpYWUNrTTJzOTQyYmgwRlZxMENsazZ2aHVLVE5JdG5CMkw5dm5F?oc=5",
+      "data": "Tue, 19 May 2026 13:51:48 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Il freddo non è ancora arrivato, ma queste stufe a legna Leroy Merlin sono già in offerta - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTB4R3ZlbzJmQllpM1RCejRHcUphdnZDaGZkVjVlX0xfYVlFM2dkVE8tcVhNZEFyaFZoT3F2RGVNaEJkR29ZQVhnMk1ZcHVfS0VsWm9ULXFka3poTTE4bjk0X0tnMDZuZkc1WVZZcGF3VDdSWUg5c1h4aGhTZGIxM0V3dXdGVW43d2dvcXJISU5GSVBBWUhtSHU1S3lYZXpHT29RWkdZSUVhMzY3ek9UcWN1NFNtNWZfYkdDT0stMGp0SlBYWlpCZE1EOTdiQmtObVE?oc=5",
+      "data": "Wed, 16 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Pulire la piscina senza fatica? I robot Leroy Merlin fanno tutto da soli e ora costano meno - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUm5tUU95eWFaQ2ZMQUR4NGlUM2FHc2FkX2Q5R2pDVVQwaWVfbFJYb1VsWDA3NVlJTTd1UkVyQkItS292MGRoanFScWRJVEcwejh0NTdaMHpvUEtkOUVxdW9zRUJNLTBaZ2gtZncwRUxjNGlhUEVXZDVGM05DMmlQV3FhS3Z6Z01lSWZucTZ0a29uVF9wOW9TLXpPNEtBT1dMTGxqcG1LWDFScDVqREN4RVYyQ2tWd2xQWHJCSnZQNlJsV3lTU1cwaFYtLWFHbW83V29SWQ?oc=5",
+      "data": "Tue, 23 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Black Friday Leroy Merlin, dal 24 al 28 novembre tanti sconti per la casa - Cose di Casa",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMllnTERSOUJTalFsYl9FT0laTW5GbHdyb3l3a05ZUTJOY3hzd0xsblhoVVVWRnNtTEM5T0U4N0tSMTJsMkk0Z1JqdnlaVjFSdHhiT0x6REhtYjRTM0ZSZFJoOTF0dHpTNGtjeGl0ZFFTOUtCaENOa0UtN0xhWXRBT3BkN2ZuUjFF?oc=5",
+      "data": "Sat, 22 Nov 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin assume 100 persone per un nuovo punto di vendita nel Milanese: come candidarsi - MilanoToday",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uVHJLM3dDY2xqT3N0R1A3SW83VXNYVEIzRmFmR2QyVjI1bWpYZTJESWxHNEo1YUJlZWVUdFo3cUU5bXE4M3Vlai1jQWlucm1XM3lFQnRqcS1ORTNZU1Y5amlTblFqVDN1UFJQTzhtaVdrd2ozaDduWEdoRmU?oc=5",
+      "data": "Mon, 01 Sep 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin sta per chiudere un negozio nel Milanese (e non sarà l'unico) - MilanoToday",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMSGNRZEl5Mk1qVVZKUG5MMm0wRlB2S1VTeFZwcUxqLUx4XzB2b2dSY1pHb1FyVDBYejlJNWRKR3VYbHcyMlpVRGxweS1yd0w3SnBvbDd0ajh2QWluWm1RRW83bHZxUmt4cEZnd1ktbU1WeUNCSEpHMVNUTnMtdVk?oc=5",
+      "data": "Fri, 15 Aug 2025 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
@@ -63,69 +237,15 @@
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin Lavora con noi – Assunzioni e Posizioni aperte - Concorsando.it",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pZVhZNjc1SW9DZ2ZBYUxVOW5UTHh6aFJSZHhJMHhOV3Z3WFE0R2FLTGxZR1R5b2VkYmd4OS13VnJIekRRTUp4VkJMdWoyWWdXYkZoTEZfRElTdHVKUzBPY2NFYzdlMy1yai1Law?oc=5",
-      "data": "Tue, 13 Jun 2023 13:33:29 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin sta per chiudere un negozio nel Milanese (e non sarà l'unico) - MilanoToday",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMSGNRZEl5Mk1qVVZKUG5MMm0wRlB2S1VTeFZwcUxqLUx4XzB2b2dSY1pHb1FyVDBYejlJNWRKR3VYbHcyMlpVRGxweS1yd0w3SnBvbDd0ajh2QWluWm1RRW83bHZxUmt4cEZnd1ktbU1WeUNCSEpHMVNUTnMtdVk?oc=5",
-      "data": "Fri, 15 Aug 2025 07:00:00 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
-      "titolo": "Arredo bagno in sconto: scatta l’occasione Leroy Merlin da non perdere - Pianeta Design",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWZTREJzckhYRHRJNndrQ1RRUTJfbDRIV1VNQVk5VkpYZ3Y4alZoaHYzMVFzWVhJMkVqQ3RjcDRfelEyOHhRbFI3M3JDMjhrWXZydHRwM2I4bDlMLTg5aS01RE9ld2pKNWloMnFMMXdBUU5tRmN4dzY5MjItU2hudDRQYkFCSE1qQ2VOYWM3cGtrWW9FelNCVTlBMlpGeVYzMnRBM1B6dkRlcHo5ajVLSDRfR0owN2s?oc=5",
-      "data": "Wed, 04 Feb 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
-      "titolo": "Promo Sweethome: crollano i prezzi da Leroy Merlin, ma hai SOLO 5 GIORNI per approfittarne - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3VLdkFkbTZYdGRvTFhjT1hRWThYVjZJekNKQ1doRjJmbXVKVm9FdEdZX1VKemItNzFXTVU2Tzdvam1CNEhlRWZub1FVWEwtRkpJVXlDWnpaT0hkcTlENy11dnN3QUdxckFVUnJRYzhON3hQNGppZjlpYUhoNGpkdjFWMTk1UHN1bnluYWhIQ25XMlo1OFByS2xxMXVTVDc5VHlPMXFER3JSUlE1d2NSeVpZTnhWd0k?oc=5",
-      "data": "Mon, 28 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin offerta a tempo: outdoor da vivere con gli sconti sulle pergole bioclimatiche - Pianeta Design",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc21sQ2k4STdkd1lGdjI2Mm1wMU1YY3d1REh3QXY4QTUwa1AzWnVPZU1KSGp3bFYwUnBWTUhwZ1pzM1lKXzRia2pSdzV6WkhVOW95b21ZX2h4ck9VaWxBT0FjamNDZTdyRVptMFRPSHotdGVOaVdoMktNWGlWcVdYQjVEREFGNHdTUG5qcFJvamg1bFp2RUFHVnpWTWxiWDdxVXI3OFBwb1dPZ0Q1YmRoTkpQX3luRTdZd3BtQ0dVZ3NTRlVWY1RlbGE0ekc1S0VRdE80?oc=5",
-      "data": "Wed, 13 May 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin compie 30 anni: sconti fino al 25% per riorganizzare casa e giardino! - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUZaeXdEU0hCUnlqSS16MEQ1cDllZTVRaEU0aTh5TFJHazFzTEczQ05sazB6TUNQOXFmSklwVDNzV2dZZTdNclR0NlN6Vm5ZSkY1anUwc2ROOU5sMEQ4Zjk2THhETm03ME9RaHBLRXRQa2twSUVJdUdFUkpVLWpGbVRPNlZ4UzRsRFZWNUNXUEdNSmRXVW1NLXczamNlQ25UVnJqUzdoaktZLU0?oc=5",
-      "data": "Wed, 02 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
-      "titolo": "Caldo in arrivo? Scopri le mega offerte sui condizionatori Leroy Merlin - Pianeta Design",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTlVxYldtWjNPLVZLUlhiczJTamV2S19faTVWQzFMS3p0UkNkYXY2VUxpSjhLYzFjNUZzeGUxbEozREpmNlZCeGR5ZS0tQnFDb0lvZktTbUhHZW55MnhsUkp1VlhOdWpLQkhZQkxtcDFtQXFjck1jUTdfeGlGcTJqTDIyUUd2a29SYmJjSDJNU1NGWUdEUG15Nlc3bTFIWjRWTGlmS0NJNDJKRDhoeU5NN2pGRmY4b25PQkE?oc=5",
-      "data": "Sat, 02 May 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
-      "titolo": "Trasforma il tuo giardino a metà prezzo: scatta il Fuori Tutto Leroy Merlin! - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1J6X1g5Vlk0dV96cVJTM195dG9DZEFTdGUwZWdSNEx0S0ppWnRjZTl1dmdwbVg3ZUtlNzJuLWNka04yUFJPTkt6TEpZQkVkeFFERXpIRzhhblphTHpVR0xvX2N3Y09jaFR0VjJ2dTNZeEM0QXU1SWNLcXM1VWpWRE5mc19SWUFYcXBkeENqVG9mRFFhX1lpT0tuVWV6TlFWVU9tWg?oc=5",
-      "data": "Tue, 01 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
-      "titolo": "Giardino perfetto con le offerte sull’arredo Leroy Merlin, ma hai poco tempo per approfittarne - Pianeta Design",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSkhoemdZWGp4WUZtWEZlcFd6bm9ORHZmTHppYnBBY3FJeS1Ma0lkWnF2cktibWhQSHhxUXRKNDZ3Ry03aHhlNFJ5T25GeFd6ODVhZ3NPVk9mVm5LZG9YUVp3aWJEbjJhemlBM040ZTNLRmhSZWRnaHEtNjhROEw4SElmRXZLaUNBaHdmZEt4S3RsSmVnX1JjRFkxNG9DRGh2OXNjRDVwVkY5RG5qdnZSVUlmSHB0T2hkb2FnUGJFWlhGWjJVd1cxT3RmRG5DdmdxaGlQZmw1NA?oc=5",
-      "data": "Tue, 12 May 2026 11:47:54 GMT"
-    },
-    {
-      "negozio": "Leroy Merlin",
       "titolo": "Leroy Merlin: online sconti fino al 60% su tantissimi prodotti - Pianeta Design",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzl3UVNaRHJtUGNvN2h2bERiVjBBUGI2dXFRamhmU2EwaEd5V0oybHRmNGZERTc1WkhtdG12aVd3R185Z0JzWG1DMFhiZHc0czYwbFVPRFdZWnFscThZbEVmd2JpOERUYWtDeWowSWxHSG1xclZUNWtUbEhOX2pnRzBJNUp2Q3BDVFprOW1jSTVkOVYwdWU5bC1wTHVPb0ZNY1BrelV6clZ3N3lF?oc=5",
       "data": "Sun, 21 Sep 2025 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin anticipa il Black Friday: sconti fino al 70% - Distribuzione Moderna",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUFxbTJYQWl6QkJzd29WNnNHRk9LWmhueWVCVDFqTWE4Y3NJd29oWWpLVVVQY0kzUWxOa2ZNa3VhWlFUT1FRbTVoX3EyQmdtMERMUDBhVk9lY2RBbkJoaHplaFBTSWU1ZVE4NFloVm82UWNlanRnLUVvV2hvS2NyQXF2NFJnNXBWRlJPYjhQNWp0NDhBdmh5VU5OMzhZTXV1MlRTMmI5clBJZy1SYnJ2S1ZkRQ?oc=5",
-      "data": "Wed, 13 Nov 2024 08:00:00 GMT"
+      "titolo": "Leroy Merlin: fino al 6 ottobre sconto del 30% su tantissimi prodotti - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUkzamFqQkNzLVhMOEVRUjdEMWJJeTdWM3VFaVdrQUNhYTRlTEg4VU1zVFozdFNGa0JRdHk2b2dCNDV5MlhIWUUtNi11N2FEZzY0TTZudG1aUUZJQ2Y3RWxYYkJTeE5CcG1tenc2SENkanB6Rk0xRWR2SGwxelpWWnFLTzVWOFBDSlhLUGhZQ1d4Ym8yaW55NWNNNTZBcThPNXhIRHBlN1MtdWdIMjhFVGJUN0VPUQ?oc=5",
+      "data": "Wed, 24 Sep 2025 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
@@ -135,15 +255,39 @@
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Offerte Leroy Merlin: rivestimenti e pavimenti scontati! - Pianeta Design",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZ1XzQ0VjZhZ1FUUV9jem5sRk5pQTBFQ0h6cjlwaDhheUMteUNCU1BKZGl2TmlqcFZmNzdXOXowNUFvYURlUnQxX1Y1ZEJHWWRMbFFBSm1jTFpSLUxmUmV4dkNNYU1zVXBxVFA2NmxLckMxN3pjRFZXZDRsMnFZVnNpVDVLYVpBQkNaSHAxSEFKQ09BaUVuZm1PdDNFOEpjUzhuWQ?oc=5",
-      "data": "Sat, 15 Mar 2025 07:00:00 GMT"
+      "titolo": "Un Natale scontatissimo grazie alle offerte Natalizie Leroy Merlin - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTk84QTVtempGS3ZWNEZnUW5BYWZPX1ZwVjNiazU5ZTM5SktKX3BhZUtVbmJNaG9aR3ppczUyek10dHFGMVBCN01JdURnU1A2aDhabGdsUlhaSDZ3b1I1UDJVTFBfYVpZY2dxamd0TVNLTElCNlZsTGZ3OUpwUkg5SEVQSEFQVHY1XzdBdzhFUl9UMzZ5ZkhMQ1N6c3FfUzN2SkFHdmRJaHVYekQzdWhPM05QZnc?oc=5",
+      "data": "Wed, 15 Oct 2025 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin lancia Homy, un nuovo sistema per ottenere sconti e promozioni - Cose di Casa",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeERIM3hPeE9uWlEtNGNCbVpPYjdsVzdtTmI0U2R5OXc0NGlKaENEUU5jRC1KOEdvSzRlNng4emhiT0l4elotYkJ3MjJfRmhlVXZZMW5fVFVzTGI2OVB1QWoxMGoyb25uTnZCY2VWa09uQjdLOXVLeEFIRmFLcElGYllNdmFkMldlbnZNWjhRdVpseU41Y09R?oc=5",
-      "data": "Thu, 28 Mar 2024 07:00:00 GMT"
+      "titolo": "Sconti Leroy Merlin: un soggiorno da sogno con i divani in saldo - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTduZ1dOb3RMTFlQWmpGTjFsMEFsUkhCdW9EbzV0X1dCN0ItaGgwVl9XTzFvRkVFU2pKWWRRcjZxbzFNM1hQS3ZVRU0zQy1nNVlBX01lQ082RU5URU9YSzM2QlI0MjJyTzBDSUtqNGIzQzFneVE3XzQyZ2lmaVF5SUhtaU94TTZEV05zVkZvemY4NVJiVXJPd1lSRkVTdE4wRExYSmxyZmZCQmtaY09LaA?oc=5",
+      "data": "Tue, 21 Jan 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin, stanno per chiudere due negozi alle porte di Milano (ma arriva un nuovo mega store) - MilanoToday",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPanRPT2x0SE5icFlsUjBuQnRQYTFmUkNuNW1TaUt0eHhtOUJmQk8xaGhCaXdxSlhuZ2RHZEhqSmdjdGI3bmVBS2tVVlh1Z0VOc0F3NE9jNWh2SzBkWnYzaVJoVENGNlVFRGE3MHNUcUxqMUgyNHVFaExCaXhSbW9TSEVoU2RNSUE2a2R1aGF4dnBOSmNy?oc=5",
+      "data": "Fri, 26 Sep 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin anticipa il Black Friday: sconti fino al 70% - Distribuzione Moderna",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUFxbTJYQWl6QkJzd29WNnNHRk9LWmhueWVCVDFqTWE4Y3NJd29oWWpLVVVQY0kzUWxOa2ZNa3VhWlFUT1FRbTVoX3EyQmdtMERMUDBhVk9lY2RBbkJoaHplaFBTSWU1ZVE4NFloVm82UWNlanRnLUVvV2hvS2NyQXF2NFJnNXBWRlJPYjhQNWp0NDhBdmh5VU5OMzhZTXV1MlRTMmI5clBJZy1SYnJ2S1ZkRQ?oc=5",
+      "data": "Wed, 13 Nov 2024 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Torna la Festa della Casa 2025 con sconti fino al 40% nei negozi Leroy Merlin - Spot and Web",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZl9zd1NHb0xkazVoSkFMbEVSaGc3RnBmY05XajF6Zk9Ed1JmS0RmUXRXUVk2VTlvYVUtR1ladVZGbkdRc2RMQkdqNnpmMzNETmdoNzhFUmZWWUh1ZEo0X3k2NGt6TUNRdk0xcjFTVUU1OTlUaGRSWHZtTnZaZnIyQjVCekNYX1gzc0VUa3ctS1JTQ1ctelNKX3NjTWJ2Uy1rVGFOMGdURm96TUtGNlRfVDJydWxfa3VIWFZv?oc=5",
+      "data": "Wed, 08 Oct 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin bagno - Living Corriere",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLWpLSklGZU5KelpiNllSWWxaYnpLS0Z1MUEwWTdEeVJmVlEyNl94QlR0NjBCMXlrTi1WNk1HSU5OOXVJTDZoOUhKMkhYSWRac19PNTk2ZVE3Q2g1U3ludmU1QVhFMkV1YUxxZnJyTzRiTTNIbTJPbG9rNmFtRVNwSW9UU05TTGFCUjVF?oc=5",
+      "data": "Mon, 06 May 2024 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
@@ -153,21 +297,93 @@
     },
     {
       "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin lancia Homy, un nuovo sistema per ottenere sconti e promozioni - Cose di Casa",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeERIM3hPeE9uWlEtNGNCbVpPYjdsVzdtTmI0U2R5OXc0NGlKaENEUU5jRC1KOEdvSzRlNng4emhiT0l4elotYkJ3MjJfRmhlVXZZMW5fVFVzTGI2OVB1QWoxMGoyb25uTnZCY2VWa09uQjdLOXVLeEFIRmFLcElGYllNdmFkMldlbnZNWjhRdVpseU41Y09R?oc=5",
+      "data": "Thu, 28 Mar 2024 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Offerte Leroy Merlin: rivestimenti e pavimenti scontati! - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZ1XzQ0VjZhZ1FUUV9jem5sRk5pQTBFQ0h6cjlwaDhheUMteUNCU1BKZGl2TmlqcFZmNzdXOXowNUFvYURlUnQxX1Y1ZEJHWWRMbFFBSm1jTFpSLUxmUmV4dkNNYU1zVXBxVFA2NmxLckMxN3pjRFZXZDRsMnFZVnNpVDVLYVpBQkNaSHAxSEFKQ09BaUVuZm1PdDNFOEpjUzhuWQ?oc=5",
+      "data": "Sat, 15 Mar 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Da Leroy Merlin fino al 6 novembre si festeggia la Casa - Cose di Casa",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0E1SUpHMHB1RXBRb2FFSU1STE5yMGV5RjZZck9qZU8zdkFuQ28xMi1NNHVlTzNTVWVBSi1aRWRvZmstZlFCS3ZDX0hXekxDNnFiVWRTWVlvUVNmVlgtRTQzbi1MR3NrbFA4b0N2YzlQU0daYVZ4bUVxVkEwNTJiSlpBUFdVR0VXNWxGcUZKQWxUUE1UZ0NEQnhjbXd5YXVCaVYwVkZWTQ?oc=5",
+      "data": "Fri, 13 Oct 2023 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "La Festa della Casa di Leroy Merlin | TEN - DiyandGarden",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaU9yWUpEU0loR2ZVdUl4bmdXelhvSnd1b3dSaDJLT3BsU3Nfd1dqd29qZl94ZVRRQW1HNTFqZ2JyVGVjQ3pQYzV5Z1NSQnI0NldaVV9sbE4xMGd6YUN0bGZYaU9YcUtuZnl0akNkVzlCNUZzTWRSb1BYdm83ckNJUUFkMVJfc29JY254Q3U1UlM4Zw?oc=5",
+      "data": "Sun, 15 Oct 2023 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Proteggi i tuoi prodotti e progetti per la casa con le polizze assicurative proposte da SPB Italia e Leroy Merlin e offerte dalla Compagnia Oney Insurance (PCC) Limited - Insurance Trade",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNVDRUaGdIc1dYSmloTXhTQkxmclJveWVuQ05DOUxTbHRyZHZSSm9BN1FFZndEN21Tb2ZQc0p1c29mQjBqTmdZLVFCUGtoYWdKaGx3ZjhTR2tQVk9GZmVNaTdYdkNQUWxJUi1OYUFhd2hXdkhVZ1dfU2E4Q0I0RndlQmZDVkEyRVp3RmVWaEM2cnNZSjJrNlMzaFVLcEdUSkVTV0g5X2FDNDFqS2tGRHE0d2ZXUjJhNWdoSFFHOUVVRHJZUW05OENMSjJwSnZ0Q2xrRExRR2R1bUluNE81WFl1SmtqWjhXVjJyNmduWk1XU1p2VXRpRzhVZjJrVFJnaUlfdVROa0dSNmhMOHh1MTlsSEFuemFISWpqdjcxcFZMRWF6MTdDbWZpanZJOU1jaWxDeFJzUUh4X19CRHp5TXRFczhQcUlqYVEzbm5EYWdEMFVldw?oc=5",
+      "data": "Mon, 03 Mar 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
       "titolo": "Leroy Merlin cerca 12 venditori tra Palermo e Catania: come inviare le candidature - PalermoToday",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa01LNzdxOUxQb0R0YVg1Q0s1MVd5V1VjcjFHR1BiSTFjQTltWi04bzJTWlpKNlN6Y1cyX1g4cVpMSHRsR240bUNNZ2Q1WkNPdTgwWHJZWFhyTklZUHZKcWF4eF9VT0lVWXF4dGtLbUg3Ynh2S1NBTWFQNnEyWEdQaFNiTGZteG54SmdSb0tsUkFhNGNhZGVaMHNlUFN1Zw?oc=5",
       "data": "Wed, 02 Oct 2024 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin cerca personale Offerte di lavoro anche a Bergamo - L'Eco di Bergamo",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFpOT1NEWnlfc0JneURFam1PVlA0R3NqX1F3Qjd4WUs0ZkxXMWJ0VFJVSjVNQVp2WVl6TzNSNll3S0Y4R1F4cEw1NHBmVm8wZ3ppQVJpRnJtSzllZGcycTl6YlhjQnJUanVlM2ZtV1lhTGVtYUhYWnJrNkVpd1lfNTVIWk9uMndtQ3JjTktKYWZXMzZnRUhnc2k5c2tRcnZXTWRzZkZ2clE5Wm5MUFNybVR1czlrdzZyN2VlTA?oc=5",
-      "data": "Tue, 24 Apr 2018 07:00:00 GMT"
+      "titolo": "La grande catena che cerca 20 persone da assumere (anche a Monza e in Brianza) - MonzaToday",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNU5NbVdwNTY4Y2dNUTZVYXVkOU4yeUYwVDNaa1g4QS0yVkUxX2tUNDlJeklSMjg5a3oyTFQ3SUc0WTR6TmFrUnFBaGlkVkZWaklQbFZjMm5GQVpGcGJ4S2xmczNPNUY3TXdVNmE1Uk40THBiYlpqMXZjcmNtd3FYc2xIb0I?oc=5",
+      "data": "Wed, 02 Oct 2024 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Bricolage fai da te: offerte di lavoro da Leroy Merlin a Bricoman - Corriere della Sera",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVnNyTXFxVFVSMEd3OW5mMUs2bnRMa0gyUXpKZEtmMUQ5aGFlMHFld09OX0l2ZjZ5dWQ4Tk1NZGRXN05EM0FaVnVyQVRqclpNaGRuNGxaODlYZUliRzFWclhyMzVnVmhhOE9aTkRzU3ItQ1hYY0NPbGd0VEFpb2dUaTBnR1V5bi1LOFBybmNRMmswMnVJMnBwMkpBVWlKbzVPX01NWDN0ZW42V0MzbHViN0FGSkxJM1hsbWNEUHVJUWZJWFdWNURMRVVmT3JzSUVBTmFGeGJMakJhTHJFcmFsRtIB5AFBVV95cUxQYmp2dmJHbWVKN2xOdlJlT19YRGItdGV3UGphZWF0ZVZqaUJJVXMwcHhlV2JvRVAxYUxYMGtqU0hvSW84d0VXcDgzbmJpczF6a0ZpZWo4bkhyTm1zMWc1Q21UUzRIcEV0a0JTaFFpcHBUS1VTRWU0RW9ZNVBXYjg5NGdsLWJHMkEyOHBVQ0VGUVpmRVNhNmFzYVptVDhiRFFHZVVQWDFGaHJ4dXZpV0IxNFE1dHIwVnppZlBZaHpYVVdfNzVFN3FaOE9ISEhOWWRVSWtzQld0eEFLaXF2QzFGVDFLczU?oc=5",
-      "data": "Tue, 25 Jun 2019 07:00:00 GMT"
+      "titolo": "Homy, la nuova carta fedeltà Leroy Merlin | TEN - DiyandGarden",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGJ1YkVfYWVFS1ozY0k5M1BGYk5vWXNDczgxOUJIZnBRWGZKblpuU3RnQUNQRGhUdkFZdFo3WlRjMlAyRlJuUHhvbk5QSU82Sk1qSjZndUdEeXFJMmZoeExKRVBXMU9WOTRxUERuLWV1S2dfdm10Mk5RaFp1ZFViam9Mb2xRam1PeE5nd3d3?oc=5",
+      "data": "Thu, 07 Mar 2024 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Festa della Casa: tre lampadari Leroy Merlin tra le tante promozioni - Lavorincasa.it",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWJCZ1U2UVJRUkJlWWtsLWs2clZQYUZmcU90NjNoM3FFX2RpNURnYkJTeXQ3ZnlJSlA0Y3p6S1dlWjB1dTlNS0tDZ3R5Z1lOYUdMZzFuT2g5cGhXczhSS1lFaVB6UHJna0xPRk83U0RIZHE4VEwxNmM1NzduN29HSTJncDdINnpoM1NTZUhR?oc=5",
+      "data": "Sat, 14 Oct 2023 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Otovo e Leroy Merlin siglano una partnership commerciale - Energia e Mercato",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNGFxbkVtdlFGdUlkVHI2VXNoUkhnT00wbTdUa2VmVTdsYnd6bENZbnU2UkZCakdMVHo1V1c2c2t0TlRNdnZscXJSbGJ2emtQTndqTkRxYm9YQzYwTmV5QXNZRlZ1SUZvdXBzbmxrLWY5VmMtQ0dVbTVNT2RNOFVNeElzOA?oc=5",
+      "data": "Wed, 12 Jul 2023 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Arriva il Black Friday di Leroy Merlin - BricoMagazine",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MZk52TU00dldlQXgzcDk2YjIxeTNhQ1lfeTRMYlliVldJUDNNUnd2eGVSRkZGYTY2OGZEYXFKVHEtclR4dVhMLTdDSWpyRjM3TnhGNFBDMkdGMTBHQS1yVHY4X1NDaURyOWpTWnl2NVlaSDJDU1Vnbw?oc=5",
+      "data": "Mon, 11 Nov 2024 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin Lavora con noi: posizioni aperte, come candidarsi - Antonio De Poli",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORlZuU2R4LS1FREtOY2NaZXhTQWx3OWd1dmRfNnptZkExNXh1U3hUaW9QYnlVVTdxbldaM0JhRWQ0UlR4THYxRGZvdlcyZnZQZ1UyT2p5RnRYY1JxcVlvNXpyMXpJbTFUUmpVek8yRW4yNEtieU5VMnk2T09LMXRlb3kwSVFUbHUwTnNqN2FCZk5WLWE2?oc=5",
+      "data": "Fri, 30 May 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Offerte alberi di Natale Leroy Merlin: sconti eccezionali per dare luce alla tua casa - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3dmb3FNNDZKenhEMnlFX2NfM3N2Z3ZzcExnRVZMQzFaWWFXQTVDSHpseDg4Ym4yRjN1TFh3N1Q4LW1hY0lMWkFJSElwT3pLRWIzYWhlZ1F4SGp4cmRvQm13N0kwMGVlV1RBaGZRbjdSNmRQcHJYbGlfdjV5OWF4bG9xblN1Nkx1N1JLbGhnaFBPVzZ3VHRxMjBuUXBLS0djc1lxc0hIVVVhZW40eGppQXAxbVZLc0x3V19Da2NzWmhkd1gxWldDaDM3dGU?oc=5",
+      "data": "Wed, 06 Dec 2023 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Incredibili offerte per il giardino da Leroy Merlin: arreda il terrazzo ad un prezzo super scontato - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa1lPTzktbEZWTGMxVV9PQS1UNnpaTS14Mm5MNzBZY1J0NVhIaklfb1RQSXJXUGRkSE1QWVRweElKLVFnVEEtbDZjZnluNUJZTkZ2bUp5ZWdKNmhHdTJQUjJvSGFocjZBXzkyWnl1Wkkyd2pHY0tOUDZSN1JyQzlMRFR1TGVsd3lIaHk2UUpwdmVvdHFIeExYQXhzQ3h1Tm4xX0hvMEItbTJlY292UzlOZkVaTWNhc2NteWhmMTQwSE5NOXBLWXl2QmRPSEVReUVCWU1PSlhiQ0dZZVluZEE?oc=5",
+      "data": "Thu, 11 Apr 2024 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin assume 40 persone anche in Brianza: come candidarsi - MonzaToday",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNC04SjdxeXdFN0JwZGlQVzl0SnRtRXdRam01dWFuWTNnc3E3Y3hicldOVXhVTTktdzlzaTJwNlhfbVBxV3N1R00tSFZhMTlNeU10RUdGWllSMGlUZ2V6WGNlVjhFOUZCRGIzelJpbmZHRFdJWWJIRWY1TFBaSU1sZXBGcUMxcEFfY0pqLXFB?oc=5",
+      "data": "Thu, 12 Dec 2024 08:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
@@ -177,15 +393,105 @@
     },
     {
       "negozio": "Leroy Merlin",
+      "titolo": "HOMY: IL NUOVO MEMBERSHIP PROGRAM DI LEROY MERLIN - iFerr Magazine",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51R29vWHFULWdnM2JxUDYzbXNLVHZkRW1yTUJaeEljMzlTYzRIZkNLZktoNW5pZ1ZtSDdIbzRyUC1iUzZ0OXVJQngwX2c0dTV4d2c2OFZfYjFiSEV4aWxYMkFWalRlNHhXRHZBYnJXZndnRVBmN1E?oc=5",
+      "data": "Thu, 07 Mar 2024 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin cerca personale Offerte di lavoro anche a Bergamo - L'Eco di Bergamo",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFpOT1NEWnlfc0JneURFam1PVlA0R3NqX1F3Qjd4WUs0ZkxXMWJ0VFJVSjVNQVp2WVl6TzNSNll3S0Y4R1F4cEw1NHBmVm8wZ3ppQVJpRnJtSzllZGcycTl6YlhjQnJUanVlM2ZtV1lhTGVtYUhYWnJrNkVpd1lfNTVIWk9uMndtQ3JjTktKYWZXMzZnRUhnc2k5c2tRcnZXTWRzZkZ2clE5Wm5MUFNybVR1czlrdzZyN2VlTA?oc=5",
+      "data": "Tue, 24 Apr 2018 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin, Pandora e Lidl assumono in Sicilia: i profili richiesti e come candidarsi - Balarm.it",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbE05enk5MEN3ZEZiMEpiUWlSY2hWYmxyaG56aThEaS0tLXp6andvQ0FsVWp3QlRVSm5NWC1xc3hpbWdfLVNTZUlMVXk5SlhCaTlKcTN2STB2eUJuelBmYUhZaUpGS3ljc0VqZ0VnWDZXZGtjb3lqX0N1YVNJcEF0V2Q1Q0xoXzdFVWpmODhzY0ZCYV9ScFhib1RCVVRmSlBscl92c1hYNkxPT3MzWnZtYzktTy1UaHRKZUww?oc=5",
+      "data": "Mon, 02 Jan 2023 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Maison du Monde e Leroy Merlin cercano personale anche a Palermo: come candidarsi - Balarm.it",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEtnTFRJVzZTUnR2ckpsdGRkOUc3Q2Z6UzRUTFBNVGZnSHlYTUpqbHoyWFBpbW96aHdiLVlRTHhpX2xpUTRmVHRaSUlxZExneloyMFM5eHBpWGFpN1RfMzhBdjI5a25uZDR1WHFzV08xcDVBSEQ0TjZYU0dvMWgtUlh2Z01NNmR2V2o4dWNzRFFPOGY1RElNWldJRkprYkRrWG5kZWJRZXRXZC1wN1I2UmRyemY?oc=5",
+      "data": "Mon, 12 Aug 2024 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Homy: il nuovo membership program di Leroy Merlin - Gdoweek",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84QUlVZkVndTVqRDNzVmZvQ3FiclRhLTEyQ01sNFNEZUZybXczUWMzVzc4dlZrTzljaV9uYmktNHVkeWdxYjRZWXNLbXhVSmFVT3ZIQmNFRHRqTlJrS2VfVzZVRm45Z1NhRnhjZU9DRWRZZ0NjS2R3LTNxbDU?oc=5",
+      "data": "Wed, 06 Mar 2024 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Bricolage fai da te: offerte di lavoro da Leroy Merlin a Bricoman - Corriere della Sera",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVnNyTXFxVFVSMEd3OW5mMUs2bnRMa0gyUXpKZEtmMUQ5aGFlMHFld09OX0l2ZjZ5dWQ4Tk1NZGRXN05EM0FaVnVyQVRqclpNaGRuNGxaODlYZUliRzFWclhyMzVnVmhhOE9aTkRzU3ItQ1hYY0NPbGd0VEFpb2dUaTBnR1V5bi1LOFBybmNRMmswMnVJMnBwMkpBVWlKbzVPX01NWDN0ZW42V0MzbHViN0FGSkxJM1hsbWNEUHVJUWZJWFdWNURMRVVmT3JzSUVBTmFGeGJMakJhTHJFcmFsRtIB5AFBVV95cUxQYmp2dmJHbWVKN2xOdlJlT19YRGItdGV3UGphZWF0ZVZqaUJJVXMwcHhlV2JvRVAxYUxYMGtqU0hvSW84d0VXcDgzbmJpczF6a0ZpZWo4bkhyTm1zMWc1Q21UUzRIcEV0a0JTaFFpcHBUS1VTRWU0RW9ZNVBXYjg5NGdsLWJHMkEyOHBVQ0VGUVpmRVNhNmFzYVptVDhiRFFHZVVQWDFGaHJ4dXZpV0IxNFE1dHIwVnppZlBZaHpYVVdfNzVFN3FaOE9ISEhOWWRVSWtzQld0eEFLaXF2QzFGVDFLczU?oc=5",
+      "data": "Tue, 25 Jun 2019 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Stufe a pellet Leroy Merlin: i modelli da non lasciarsi sfuggire - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGFrU2E2ZnRfMFZRZEIxdEhHNVpVbEptcUVhVGRLRXRaZ1dNWmF3RzY4MHFyS1hoVExDQ0FpY1BiVGVXcC1zSloydFlaMEtBa09EeEhMZDdRa1hocTYyZThiVzE2Y1hQS3BfVTZMa1ZVWW5IM2FtM1lDOVVEWjdYV3lJQjNBQXBpQlV4Rm5wb3B2NzdaWm1xUl85WURYUUt6MEIwUm9xeElGRVQ1VnA3Xw?oc=5",
+      "data": "Wed, 22 Oct 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin: lampade e lampadari di design in offerta ad un prezzo speciale - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNVBtbF9QTUFsM3dMV3JwYXZJWG9RUjhDTnhnSzlsdmxwQmQ2Q201X0RNSDMzZlhTWngzU1JxLWxsQ2liMnE3UU9QcnJQcmZIQUgxTEFzRW93REo5SUNxdWw4ckk4MXBDdmFlMUwzaW9CdUU3TUFqcFU0UEZpTkhSRlI5OGstMERId2tMc3NqVkhkVUMwcV9XTV9nU2NXUHdzTVp2ZVVwV2VyQTVSQTJLUEFRbkphcTc3RjVQbFZLOTA?oc=5",
+      "data": "Thu, 30 Nov 2023 12:30:42 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Arriva il fuori tutto di Leroy Merlin: caminetti a prezzi pazzeschi - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWEZEZ29zX25pZVZMU1dnUlNUWUpmMG1Kb0x6UmlSZGRaNGtBRHhSOE9ZajMyQXdFU0lfeTBTZi0xaUg1Q1RTOVNyLU1ZaFpzSEtScVFLVGlhTW1yTS0tYWVUekVycTI5MjV0RlFLRkVxbXRYbl93T2R2UHpjalJtTGFXOFgwNm1hbjlpN0ZOa1h2R09tSFZoN3FPcER6YXpOb3prdTUtTWNfOEtqWlR6aEhQVGM?oc=5",
+      "data": "Fri, 11 Oct 2024 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "La domotica Leroy Merlin è scontata fino al 10 novembre 2025 - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaVFlREo2c3l0UXo0VXNSR1UzelJlVGh4LWk3X3BJcTVmazhaU1Y2ZXZNSGFrYjVrdHNzamZoaWVWRWpYOFBOYkJDZHV2ZmlSNGpqdWlfQkVMbGZGb29nN1EwaEF0ZUxBZFYzREs2dGdlNUhXMEZBVUd4cjRTVVhLaFlBSkY2RWFhTlZjdEVGRjBzOG9IY0Z2YlhZWk92UVVMOWZINTVUNC0wVUtl?oc=5",
+      "data": "Mon, 10 Nov 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
       "titolo": "Leroy Merlin, offerte di lavoro: posizioni aperte a Torino e provincia - TorinoToday",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdzBXajlWaGxrYlpLUV9tRlA5RkxHUDlRM0w1LS1TaERrZy1pNEZ5U3lqQThkV3ZlTThTdG1qZUxudHJGb3NXanh4M0dmdW02T0U4TnRrOENQazI5anZSa2JQWEhnelJoLVFvbWY2WDNpQ2ItemVWSUZEMU05M0l4MHhoNGRvY3Z0RUJPNzdlOHA?oc=5",
       "data": "Mon, 23 Apr 2018 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
+      "titolo": "Le cappe da cucina Leroy Merlin sono smart e… scontatissime - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzNEZ1czbkZMVmNseVdndjlfX0FRT2hDdXpPQmN2M3VQV1VWNlBpbnpaa3N2RUpJU0RVV3VoZHNrM3hvc1BiOUVjUGNYd1hXV011SUhsUVBjTXZsU3ROakhtSC1BQ05sYy00blNrSlRTNGRDODYtR3hxNzNPeGdNbUw4RmhQdHhrclpUcmJYbTh4VDhWa1JEWlAxLU1vdGtxc3RFX05qLWY4UQ?oc=5",
+      "data": "Mon, 27 Jan 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Bricocenter Santa Gilla: 14 dipendenti ricollocati nel nuovo Leroy Merlin di Elmas - CagliariToday",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDhkVW1ySkdCNUxHR0phTlFYUzdMWWNlclZHYi1WM0NpOFZzMjl5WG1KbS1fT3I4YUVNME1YQWFLQnNjMHRyMVVKX3M5aHlIbkdHbzNrbEVSaFlWZ0dXd1Nha25GWkItMnBieG42blBxdGJzMXNXcl94Y2tPeExPMXdvZ01wZXBKX0lMTzh3MXpvdVN5?oc=5",
+      "data": "Mon, 10 Mar 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Belli e funzionali i pavimenti in PVC flottanti a prezzi incredibili con gli sconti Leroy Merlin - Pianeta Design",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaU1yOWk4X3dPbEstRUZjc1EyR2J2OHN3cjc1Q1ZpT29GX2NWaFBEX19jZTZBcGNxbzgySFJRYl9XSjdrVHpPakRKODg3T1pUS2ZqcGx6TkVZQTltbFZKMHdkYktjX1QtNjU2S1ViUHlHRmxlSUhjOWVvU3JqOGxWRzBBVUlLQ1N2ZmNHdm4xNTBOR25WQ1o4Y19EXzIzZ3EtX0JCdHVkdkxnVVJtN2EweklZaTA4eHlOWGJ6UFl0TEwyQ0ZiSHhRWTVOaEFnSjZTOE1wSnZpUDl5UHpL?oc=5",
+      "data": "Mon, 11 Dec 2023 15:19:14 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
       "titolo": "Leroy Merlin: \"Dietro gli sconti lo sfruttamento\". La denuncia dell'Unione Sindacale di Base - ChietiToday",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXBLQTh3MC1JbVRRdTFjV2x6bG9nNHptMjQtcng4STNncXJuLVBFRHpoejJXdkZrUDRBMXBmdjdVaWxpa095ZXpWX00zX1RqR1ZnXzBQM0Y2aGVMR2lqNzFtSHd2elZRTmFzUW03WFRZVWNpbVRpdkdYdVBLRWZXOEY3UU1vTzhUVzlyRTl1c29ZVzJXWjNKWA?oc=5",
       "data": "Sat, 24 Mar 2018 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin, oltre 150 assunzioni per il punto vendita di Catania Fontanarossa - CataniaToday",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdjlESWRQUTk3VFpzdWRLS3FYR3dVZDkycWVCTGFjdXEya2IxMDJLLWNyeWRIQXU4RXRCUzdmUlFlTDRvN2pTSDhPNUdlaFNLaE1VS3pkek1LV0lFa1pvNmdGdFliWjZoaXBLNVB0RWFWdkcxQmxBeFgwSk9jVkJqREVGSFlDbk84bWwxREpKVVAtelZ1akZwNGRZeV9jNGRqWndXNFVMR2dZZmkzWGtLNDNPckFfZFotRXc?oc=5",
+      "data": "Mon, 18 Jul 2022 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Coripet: ecocompattatori nei negozi Leroy Merlin - Eco dalle Città",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzFpWWhRUWxFZW5PWWZuWldwNjB5dnpJNER6OV9TRFBlQmRPZ0pZMFBYVDFGQ0JIcjF0VG9MX1lyREoyNGFuMjZweDV4R2RGRUEyb21RVkZwcEVvdW1zSWFqU2pjWFFicVpCNGMxbTJ1dDY4a3hENnEzQ3F5MWdHNXlxWQ?oc=5",
+      "data": "Fri, 23 Apr 2021 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
@@ -219,21 +525,33 @@
     },
     {
       "negozio": "Leroy Merlin",
+      "titolo": "Risparmio e tutelo l’ambiente: da Leroy Merlin la Festa della casa di domani - Cose di Casa",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZHRKdXhoVHRCY05aWlBpVnlZWjZQNGtMMkJRMWlUUER5bTQ3aDlfX1RfZlUwUDNkRUd6U1dEOGpVbTBzYWhlUEVONTVuTjJTZjBOb0ZmY2Q5X0FuaFd0T3Y0T19jenp4eGsxRzF1UzBqd1oxemtPMEJpVWRLUW03dDl3RDNzSHlHRzdLVnRBV25vM0w0b2tqekNmdFpuaVBSb1M3Y29nbVViSTFsUF9FS1FsR3FRT0Y0d1JRTWw1Y3g?oc=5",
+      "data": "Thu, 03 Jul 2014 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
       "titolo": "Leroy Merlin svende tutto, si parte da 2 euro: sconti fino al 74% - Webnews",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVFhYm0tRW92RE13MmZlQXkwVXp1OTJqZWpQU0gxd0lSXy1wVXhWR1JHQVJUNzQwRFZ2SXpFU010M1VLVHhxazZEdEVGbmxPMVNFRXJjTHBlYk1FT3JINE44MU8zYzZGUFU4bDdiQ3EzWjlBSVZwQmNXNTdHcF9TelloT21INlA3QXRPVWs2aw?oc=5",
       "data": "Thu, 29 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Volantino Leroy Merlin, prezzi mai visti: dalla smart home al fai da te - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcV9MalFmYnJtSG5nMHFJek52RjRMWTFWN05UUzk0SGo1M0JQc0FwWkctV1h4SHNfY3A4bDU4SF9mbHl6b0R2TS12ZE5UNEt2N1Z3M0hVRm83QjJXQjBtdVZ4Tm9mOV83aTBPYjhuRklEZElfUW1NSXN2RmFnMlNIbFd2eE5FeTZjMXRGQndzcW4zY3djSUFWNXl2MGM5UmNPNnlWU2ExZjk?oc=5",
-      "data": "Tue, 13 Oct 2026 07:00:00 GMT"
+      "titolo": "Volantino Leroy Merlin, dal fai da te alla smart home: fino al 25% di sconto - Telefonino.net",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0k3N0szV2RmLW1XRkdIQ0l2QWdwWVBER2xRMkRJMkZyc2M2ZWVlcGlfMVJqUHBnTDhQaUlDQTQ5OUxiSGp4TTYtU3Y5QV83bURTNDdoYzcyalpXR2k0bm5Hdmd0MERQQ0E4LUpQZVVRQUxRN3lwZ1RGV3pscnRZLVJzZ3oySjNPYzJydWFmbWVYenRneG9KeDdCTXROaUdCQmIxYTFreUdXeVZISEE?oc=5",
+      "data": "Mon, 05 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
       "titolo": "Volantino Leroy Merlin, sconti fino al 25% per rinnovare casa: tante offerte fai da te - Telefonino.net",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUg4RGtKek5NVWd6VFNzd0dCVDRyYURkdFhkSWtpdF84bWZFMk5VaHBCV2c3MEpOdFFuS3hBZ3JjWkJUSnZpYWtTZmF6S1Z1ZmpiRXRSdUlFcVVscER0WnpDUTBqckp2T0MxWTdQSjZHTjBBU2hMeFZYd0tqYUdTRGpLVGV0UmJHVjdmeHBRb2E4b3UtbTA3Y0dyQWdVMjZJaVE3TnhfTFVpLVR4RjN6OVhYS2JXY1VQcnZ3?oc=5",
       "data": "Mon, 31 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Volantino Leroy Merlin, prezzi mai visti: dalla smart home al fai da te - Telefonino.net",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcV9MalFmYnJtSG5nMHFJek52RjRMWTFWN05UUzk0SGo1M0JQc0FwWkctV1h4SHNfY3A4bDU4SF9mbHl6b0R2TS12ZE5UNEt2N1Z3M0hVRm83QjJXQjBtdVZ4Tm9mOV83aTBPYjhuRklEZElfUW1NSXN2RmFnMlNIbFd2eE5FeTZjMXRGQndzcW4zY3djSUFWNXl2MGM5UmNPNnlWU2ExZjk?oc=5",
+      "data": "Tue, 13 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
@@ -249,75 +567,393 @@
     },
     {
       "negozio": "Leroy Merlin",
+      "titolo": "Leroy Merlin assume 90 persone in Italia e rinnova i negozi: opportunità di lavoro da Nord a Sud - Ti Consiglio",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONFB4cmJoYV96TlI2Qll5TDBQWkg1VTJ1X1RHc1Zxc2x0eVo3SWcydm1CZWpVOHRoRmlKeEZncWVpdmhBOExkM2ZQRUpkVXFnWnZ3V0UtSUFPdEZCMlFxMUhBZFd5ZGZnRExVSXJLVkRzSGZNRjczdE5NUXEwaFV3eDhUc1VmWTdJWk1aZHAzZFRFUXFQajN6eFJOZGk2Zw?oc=5",
+      "data": "Sat, 21 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
+      "titolo": "Lidl, Leroy Merlin, Ikea, Euronics, Mediaworld lanciano i Blackdays da 0,89 euro: i prodotti più interessanti - Businessonline.it",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE0zMTFRRFI3Wkx0d21KXzN4M0QwMUtSMnlfanNqN1BjbEt6bnM0aDA4Q1FGOWlEY2tKZzBvY0tuSnNVS25jMC1TYW41TzRlVm1PU0dsYUpoelJDSGx2Q2J3LUlER3J4bFBhV2tLQnNLUWJab3pPR1ZLRTJmLTNvZ1dzLVkwTlM1OFg4TXVNVk9kYzExT1pSdFE4blYwa0d4Y05ucGZHeVpGLWFsejJjeFV3bUtwWHc3U09ndHU5SUgwYUk2elgtbXllQktJTzdFVWw4bEFXVjVhSW1peWZKMjF0VQ?oc=5",
+      "data": "Thu, 05 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Leroy Merlin",
       "titolo": "Festa della casa Leroy Merlin, oltre mille prodotti per casa e giardino da 2,99 euro e sconti fino al 74% - Businessonline.it",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWW1tWXY3SExLeER1VnFWT0JicHM2RGhtRU5yT2RUWXJTNXlaUDJrWmtSZGZVemdjUG9jNlpZY3NZczdWd3VuUUk0NHJWVVpTVF9odFpDSk9uQzg4Yk5KTHB5QmI4R1M4RHUwTzV3bWxibzFieHo0ajZoSk51UFBILTFWVXh3dHhEMlZOT3l2R05XM1Z4b1RSbEh0TXBUdXlpeGhSSUUwV0pfR0tKRVR0STF4Q2JXaEx5Y3pUcnB1MmhoakZfaDNYX1pIMWtzblU3Qi1lSHNwbjRyaF9DLUphaUJrYw?oc=5",
       "data": "Wed, 28 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Volantino Leroy Merlin, sconti di luglio 2025: fino al 30% sul fai da te (e non solo) - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObUpESndwTEF4R0hEazFVaGZOTm5iWW5CS0lOaWVSSzhXSmlXdkpFVTM3RG1JRmNzOTdEODZlUXN0R0RBQno5X19MN1VtbkNaTl80cHVsZXd6YmNIWEpzZzd5ZlBmdG8wektVdXI3TGxva2FJdDNSbUhLMUw0dmZtTXkzN3k3NndyVWRKU2tlSjAxNlphRUhyNzJzRi1GUXA3MmtCQXk3ZE1tdHdEclU3N2FhMG5KSzQ?oc=5",
-      "data": "Tue, 08 Jul 2025 07:00:00 GMT"
+      "titolo": "Offerta di lavoro, Leroy Merlin assume a Livorno: le posizioni ricercate e come candidarsi - LivornoToday",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUldYSGJ1dnJvMGlmM3ZTcGd1WmplMmw3M0l5OVZYWHVuREFyR05nMnpjdHFVeGlCTGYwWDdYZm05aE5LV1hiX29ENGZiRkxQSi1KeWpwZG5PcVFMTlhzbWppUTMtcEZyWXZYQlp0U05XVTdqVlBHZURHU19lSTM2Y0ZnLW9ub0wwWTdiUkxOSHpnUjQ?oc=5",
+      "data": "Tue, 15 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Volantino Leroy Merlin, sconti fino al 30% su giardino e fai da te per tutto giugno - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjdfUlZZWUlzVUVsVFBQMTFWNThxemJZYTZTMFN0UktUbUtnM3NwakpVTnFOaXF4ZnNHVjlyV1NCVTk4QUpMTnlzbWp3WURqTGZxMVlEQVJCbjliZHRvSFBmNHRvRzhPZmJSOUV1WGJLTFh5QkxLTmxVb2dSc1lYb2x0SGxyVGRFM3A3dlZpRk5yV1lrdlBNeHVjWFR6UXR4NTBxczJfeUp0R2dnZWNkQVZydUZwSnJz?oc=5",
-      "data": "Wed, 04 Jun 2025 07:00:00 GMT"
+      "titolo": "Leroy Merlin assume a Roma e nel Lazio, 95 posti di lavoro in tutta Italia: come candidarsi - Canale 10",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPanByUGlJY2NGMmVxejhWRnNmdXVva01ULVAzZFVOVGVyWXZ6TEhHSGNYZmRiaUljOV9OUGRLRWdYUHN6bTNKZDdWYmEtTTctUjF4U1lYQUxwLURWY1oyeUZRMUR0SWgwX3pKMWNKUDB4S0Rod0NPdGlmNG5pUjRLNW9LMUcxaE1TYlRLN3dEcmZldV9JNDdWenFxN214dHVfaVZUVWxqTVQwZE5nOEswZUxiQ001T24xVXR0djZBaVVoQQ?oc=5",
+      "data": "Tue, 06 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Leroy Merlin",
-      "titolo": "Volantino Leroy Merlin: le offerte fai da te primaverili, fino al 30% di sconto - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRzZ6b2sxUEh5NF96T0Zwc2lObXNmSXh1NHEtdnZmSkMtSjVHbWNsU2NHYlpwYnRVZW5UN2lyS1RjQ2hHRXo5UmFLOTVRbW5BaVoxNDJqQmx1ZUhsTXpMdW5zUXBZcVliN2xTSlV1SWJoQjJhYXVCZmVZemNPV05VTmhQVjg0ems1b1JSU1VRQjlPeHVJSHpUWFJBLVdOUkdaSE4zNGRleFNhSWdseklMZ0FR?oc=5",
-      "data": "Wed, 23 Apr 2025 07:00:00 GMT"
+      "titolo": "Leroy Merlin e Brico io, i prodotti più interessanti per il riscaldamento della casa a partire da 29,90 euro - Businessonline.it",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY3BEU29XanRaanQzWElBdTBEN2VUTmNubVg4NzhKcVExcVE0TVlraFdiRmd4dmlDUkRBak9pSjl1alFoVXloYkhtbTNyY3RmSF9MdnZBeHNPUVoxREFXaVJsOUlfOGhNTE9hMHFOTzhiaERkSUNja2ZtRHlhLVRiY0g2bG9qU2JwX1I5Z09rQ3RBNGJMcGNtU0FXbEZNeUJzY29jYXU3T1hMbnZzVHNwMHZGZG03ZXYxNnBUeVpKR2xLZlBzN2gtbGpna2hfMkhuTzZ6bzFDa3RHMlJ4bDg1MGRub3dwMWs?oc=5",
+      "data": "Sat, 31 Oct 2026 07:00:00 GMT"
     },
     {
-      "negozio": "Leroy Merlin",
-      "titolo": "Volantino Leroy Merlin di maggio: sconti fino al 30% per la bella stagione - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3lFcDlNdHM1eDNtN0RZZ0UwTTJzVE9uQTNPLTIyZ0cxZVlIRVF5eFljR0VfNE1PVFFtWHBIUlVEeFRkVWlMVzJSLXg1cG9TSFNvQmNtWWN3S1lsVFN2RVBMRUFfNy1zODVGdnBPT1JqakZuLUVCaTdOODRIMkhjQVg3MFRMMXQzb0Fma3Z4d2tQZ3I3OFZ3aDNvZGU1dEhxLWNEV2R3eFpnTHZW?oc=5",
-      "data": "Wed, 07 May 2025 07:00:00 GMT"
+      "negozio": "Amazon Italia",
+      "titolo": "Cyber Monday 2026 Amazon: quando inizia, sconti già attivi e come seguire le offerte - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORldUMGJxWmNmb2NaX2VTTmpiQVhwMjFNM2hZNzRlcmFVblRIOUhTVENLdHNqbTVOZF83Rk9ITm9rQXN0SU5IVzZCVzF4T2RKZjhqaklIVHZ5WHV0QVRsWWY5MHUxOENLRk5wWDE3eER5My1fUFlZUEo4LUlPbDMycWdkb29wQWo1bDN5M0trWHF2dlZudlJJSW8tZnVsTWpEY2o2NWNBWDVnYkR5MW51QmF1VmFJa2dlaXBoZA?oc=5",
+      "data": "Sat, 28 Nov 2026 09:00:00 GMT"
     },
     {
-      "negozio": "Leroy Merlin",
-      "titolo": "Volantino Leroy Merlin, prezzi SHOCK estivi per casa e fai-da-te - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzI0QnRTaWY2NGRJbHIzSk5QM1ZGVWVyZUdxS1ZpQ19LZVdYRzBMZEZfWFN6clZuc1B1bjlMZnlVTW0xalh1V1JnNXNIZlV6OWtwRFpWcFZJVm05RmhyeklCTHlmdUNReHNfZjJ2aEFXaFp2U0d6cnZaLW9obHowUGtlOFNtcGU4VGl4cE5xQ0ktZFZCNFpVdEpwY3lXSUhf?oc=5",
-      "data": "Wed, 03 Jul 2024 07:00:00 GMT"
+      "negozio": "Amazon Italia",
+      "titolo": "Cyber Monday 2026! Ecco le TOP offerte su Amazon Italia! Update x3 - Plaffo",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQczA1cDV5c0NBLUZBNjNaazJpYUJ0U0NHT1FRTHRqZlMycmFkTS1idHFIb1hnUm5yVkx6V05Da0tYZ3JmNXdpaURnbDhWSHZsNERMbDB5dW5kTllFQUI1Yl9WNXVYRkRGNW1aUEF0SWxoUVlJZHE3ZEtsZHpLUFRjcFFhY2lYdS1OeHNwSmR1Zw?oc=5",
+      "data": "Mon, 30 Nov 2026 08:30:12 GMT"
     },
     {
-      "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin, offerte di lavoro in Sicilia per il mese di aprile 2024 - QdS",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55SGEzbk5VdEZCV2pUd3RvWG9MU3VDV0I1eUlzYndDZUhIbGNjNGpzSHI4Vi1PMzFWZVRvX3Y4Y3I0N2gtZDBYcUlXUE9Jb25YbElsU19OcmdVcU5LcDd5ZExaWDJyeGJHN3lTQWZjUnQ?oc=5",
-      "data": "Fri, 26 Apr 2024 07:00:00 GMT"
+      "negozio": "Amazon Italia",
+      "titolo": "Quando inizia il Black Friday 2026 su Amazon: il calendario e le date - Sky TG24",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXV3WUdJb1VwQUhvcy1NbGV4VVdNaVlleTIyV3Nmenp4QVNUNUVrVEpoVVIxRHdBNHpSNUM0WFI0bWxQUG4xWTJJSXU4cl9uSmRaRmR0Y2Y1TWF6Wkw1a3F6SWdtaENSa0xwblVZZ2hTUnJRV2x0ay1lSW5pY0FkZGtiMnZUTkk?oc=5",
+      "data": "Tue, 17 Nov 2026 08:00:00 GMT"
     },
     {
-      "negozio": "Leroy Merlin",
-      "titolo": "Fuori tutto da Leroy Merlin: sconti imperdibili fino a fine ottobre - Design Mag",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanVSQzlSNFFhNGtZbW9OOWRTd24wRXF3VWdpY1A3NGkzZ2k5dWlfUVVoZUNLZ1lweHVwcUdrRENaY0Rpb1dGRTdWUURORUlWaHktbHZIMjV4SlNKSURnMU1jNHUzaXJnUHcwaW1iZ19CczFPSVBUY1U3S1lSUnlFUFBFZHd1M01VTGFROHBhTnNKVy1GVVRNbGNuM0lGUm1xS1czNGlFYUIyQk1h0gGyAUFVX3lxTFBtNXRTWlVCemI0RXF2MTMxbG9YSXRjVUdwRi10d0dhYXhOTWlNMzdFdXRQYjQtcTNkbWMwcDV3U2V5VjdaYTB4bzZ6dVZqaGgxUlFvbmk2cUVJWHE0blB3NHY0YzNMM1BaZmFjblVHM19JcEFFd2ZJYlNzX0M3N21pUjV2NVp4OEVtYkpSNHh5cm40aGtxYWQtdUFnR0JTdm5mVDJlMmREMThmZzdKQVZLYXc?oc=5",
-      "data": "Sun, 13 Oct 2024 07:00:00 GMT"
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Italia: al via il Calendario dell'Avvento 2026 con sorprese (la prima è videoludica!) - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2E5MkhJRzVmZzBkbVZZUi1rbnZfR2YtNWVxLXB4aThVLWdnam1PRHhJejVYd1FZZmFOdnUtekp1UWtfaXZZaWNIMUFrR3premhmZm53aTQxQ3RDRXZHOEg4Wm9YTmZyYzZhbTRJR1l4eWVPQ3JSRDdzWUN5RTBCbC1WTkpsajZCSUcxdm9wVVpyd3hOd0FkNUFYUzlZU0sxcDI5Z1JfUGc?oc=5",
+      "data": "Mon, 30 Nov 2026 23:27:00 GMT"
     },
     {
-      "negozio": "Leroy Merlin",
-      "titolo": "Offerte di lavoro: Leroy Merlin cerca nelle sedi di Assago e Rozzano - Giornale dei Navigli",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOek1FdkZFQ3J2ejZhaDk3Y2lyVmYyTVR5emVyd0tWbGxZeEgzb3dJYzRIaG5razR6UWxmdW50cktPUk9kazJKZUtaN2RJcDJzZVBqUm8tR1BDRlBGcjFjSDlWeEtYelZLMnZxQzd6TGluZ2NUTVFXdjg0VE5NdFlDRXVjRkZWYWtPSkFIYmpaYnlycVQ2OFRyQzJXcFhhcmdJdGcyTm1wWQ?oc=5",
-      "data": "Thu, 12 Jan 2023 08:00:00 GMT"
+      "negozio": "Amazon Italia",
+      "titolo": "È iniziato il Black Friday Amazon 2026, quando finisce e cosa conviene comprare - Idealista",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeHo2M1NCVE0tTDBaTDNaRUlERnotX1gxLUNVWHBTY3o1Skg4R2tVNWpqUTk0ME9HeE16Z01UaDhra0M2R2ZzejFIaUI0LU1mSkFCUm5lYWxxV1BJeENva0M0NG41RXJBb1FNRVVLTWI1R1lsTFBLNGZNclMwTEFtZUxNa1dWWVg3WEtJNkNIZ2NPV1l0d2hFNkJpeUtDMk1RZ3N2WWcwbnlobWtMTXV0ZDBQYUdFYVpCV05aZExYNXVIVkx4djQyMjFLX0ZZVzBrODhqWDZR0gHbAUFVX3lxTFBObEtWcU94dU9SV2JFSDJHakItVnVNdVNwZHZ1R085R2dMVGJDTV9qYVdjSGU0VFR2a1k0ZmRqZTFjb05hTnhQYXlPOTV6Vkx1Ujc3MWdQNExxdnVWVnpHalBzakFYU3BKeE1sR2Nta2poVmJwcDgwRUlrS05FQWM4LXRWVWljSTVIRnlySWpsc2NTMWMyUnlkbW5PNUJuOWMzV0ZxN1AwU1U2aUxyWENlUHZzX2RrbGpvNUVRTndEZ0VkajVvLXExaS1LajZBcWRqUWxmVGlFNmdNNA?oc=5",
+      "data": "Fri, 20 Nov 2026 08:00:00 GMT"
     },
     {
-      "negozio": "Leroy Merlin",
-      "titolo": "Leroy Merlin lancia la promo Black Friday: fino al 70% di sconto - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUUZPUkdVLUhTeVRNa1g5cHhMMF9ibnUyMkRpVXI5Yl8wbFA4MFlfNzFZZFlKdmtQUG5RZ0VucFZKb2RhR20tUmZxWkpyLWRGZERwTks0OGFER1NPSXpBSUthOEswWEg3Z0pYWWRtRk1KY0M3d19BVlpNOHp1YlV1YnJtWURCUDhzUGl0R3h0WmQ1b3FzN3IwQWs1eFlrWlU?oc=5",
-      "data": "Wed, 20 Nov 2024 08:00:00 GMT"
+      "negozio": "Amazon Italia",
+      "titolo": "EA Sports FC 27 è in offerta su Amazon Italia per il Black Friday: sconti fino al 47% su PS5, Xbox e Switch 2 - Multiplayer",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQVp5SS1KUTR0am10X1h1TExmX20tOFcyZ3Q2ZHB1QkozcUs5bnotanQ4aWZkSEEyd0s3ZGpDOFNTTk1CcXFRSElGUHZLOFZLNHB5WWRLYlozUzNpOVFTZmx3UzBma2c2X0c0c3ZGU1pqYlRJM0FhVEZ0U3BTdDdVRjBhb3BET0xvaUowM3Z6MXRLSUlXdUdJdUZfY3pyZXFEZmN5NVNLd0ZkQUtlMUR6ejJxcjRjR1ZPd0tLWTZnaW1lYl85TWVRZFBXT0xTZGdJaXd6Q0llU2phUQ?oc=5",
+      "data": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon, Finale Black Friday: sconto sul Calendario dell'Avvento Pokémon (e c'è un'altra opzione) - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjluWUZuSXUxMzJwWHRsd2RwVnM0b1B5R1M3MDlvYTBxZ2lIQkZoQ3JudHVyWUVSWnlkMWJkZXRWYkhGUEdoQl9lZnU2LV9XeEFGWlBBMVE0cTJ6dF9QaU9OMHpqWHR2Ti1SMGszUnJOVlpQNm9HNlE3YjEzS2hwRV9Pek9FS2JEdjZSelpZNmxmMERIbVU5RTEwSEhvcHM1TzRkM0RwSV9lNExpbmo0cGU0UkJzMUg5dzZ3cQ?oc=5",
+      "data": "Tue, 01 Dec 2026 05:34:03 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Black Friday Gran Finale: le 10 migliori offerte del weekend di fine evento - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeGdTNTdNbEZTc0duZlBqbjl3T3l1N2hGeFRSYXZHaEhzZU1kMWNjRVNCazUtLXlKVHk5MkFKMzVSUXMxN3I4d0RoanhlNW9oc0RvSV9xSHZqMElmZXVjdGVERU1SSVNGTVdEbFF0ZVU4SHBhNWMxMi04SzdtTkR6VDQxXy10YkhQSXh5NWVRYVYzSFpqOWN2MWtrREhkcDBVY2VkZm55TXJyTmY0SUNN?oc=5",
+      "data": "Sat, 28 Nov 2026 19:28:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Vero Black Friday 2026: tutte le offerte per risparmiare dai 100 euro in su - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1U4N2JnemZDWTdHbkpmVU1Ga21ncEc0V0hZbklIdW51SHBmbzVDcG40SC1YSGk5dm1zMmlNVnV3dm41SnpyS1h2cUh4NElKRHp6SjJJOVctcEhzd3lPOTVCT044U2NMVElOMFhObTB4NS1tc0xQRWNTaDhVNHZPMGNvMUVwVDZER2VlY2FXVEZ0SjJxSndUYnZfX09GaUo5RlN5LXV5OGM?oc=5",
+      "data": "Fri, 27 Nov 2026 17:45:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon fa la follia del Vero Black Friday: sconto extra del 25% su una spesa minima idonea - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaktjdkV0Y3lpcGxBNzMyRzNlbi0xY3V3RmN5S0tHYVNONG5tQTFhRlFxTzVicC12MUQzMTV0TkxoRXI0UEd2RjJlSkI0LWVFSEVxOFZ0R0U5clJMTnc5WGhqWm5KY2duUXFtX2ktR1V4WHB5RUxCV0ZWdDlleHFyb0lZUDM3dXBSay1PZlF1NTNUVF9zcDJOang5NzN5NFdZMzBjU3IxMnhpa19XOW96cA?oc=5",
+      "data": "Fri, 27 Nov 2026 14:31:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Settimana Black Friday 2026 al via: la guida definitiva all'evento - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSlBIaWkzbTFQYU5CTXcwOVVFdC1GZkZIYnFwQmI1MmY1eHdJTm1MOS1RUkV6RFI2eHR5a0hQdXZOakJTV3liS25Yc3RJVzVNZFZUMU5sVTdnZHFuM2lhUGxtZFhjbTlzLWhBYWJiMlRTcFZUSzVLZWtFX2pLMHBQZmdqV2o0T1NpeEljSk1IQnl2MmxONlBocTJESUxfT2JHOHpQWTB4aWwwQQ?oc=5",
+      "data": "Wed, 18 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Black Friday 2026 Amazon: quando inizia, sconti già attivi e dove trovare le migliori offerte - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN04xZ1lWZGdNS3ZXczJfN2pkZnNiZy1LeExueUJuLVhTWUpjaFBBdS1KNUdCUHBUcUhqRmhLVEYyTTV2WjhyZF9BX1NzdzFmRFlOR096R2NRbzRmcDBuVWJzOWtCczREU0dYeW1WYlRzcFJFWklMZ1NMYS1CY1NMdzNMZGFmREc4dnRsZUpUd1JrdnRnLTczZVVScmw0OGdVSDZ0elBDakVPNk5DLXdIUUU1Ui1QMEFKMWdtVVNYYnNHZw?oc=5",
+      "data": "Tue, 10 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Prime Day 2026 di ottobre: come trovare le offerte e i coupon più validi - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdF9SNHV4WGRtd3dhQ2NoTVZpb1Ntcm9hdkg0NndKb25vc0FmeS1WZ194ZHZVTjB5NHBIMk1FOHFLLV9ZUzF3SGVoNU9rc0g4UmdfZkNxTmR4blAwVVlMbUp3Y1NaVjltQUVtTjN0cTF2RnM4Y1daRG1tODhRei1qVHdjV3c3b1VmblBJT2Z5bjdITm54WXNxNFN3TmZoalNreUZoaFBDUEtPZzkx?oc=5",
+      "data": "Tue, 06 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Volantino Lidl delle Feste: Mega Offerte 50%, PARKSIDE, Pokémon e sfida al Cyber Monday - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3hXWnFCSXE1cURLNFVpSjhQY1VDR3JLLTVkOWhwNFc4OG5ZN1pUcjZ1S0hFV0x3Y05HUWZ0akxSRmpsNFU1SzJmdW9HM1RiLUZMTGwwajdnc2VocWhXd29qUFdhTmpzd2dYNTRNYmtKOE1xaDNTVnR2MmlWa0pCV2ptTzV6TW1oTEpWd3VCTVhWZ1l1ZW5nd2hLbkkzN2VGbnB2aGc0SkVtVWFFZDBsd0sxN0RfMnM?oc=5",
+      "data": "Mon, 30 Nov 2026 17:18:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Italia, GTA 6 per PS5 spunta in sconto al Black Friday anticipato: cosa sta succedendo? - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHBobFpSTGh2dFU5bnpialhwTHJNc2U3SlM5TEdhdW9hVE1iMU84VlN4THpvWGxRM1l6V2VUTF9fMHU1cXBqdlZzY3l0SkE0aTBwYXpreDRLWUJOWmR4MlhMcTZ4RnhuT0Fwbl9UNllqd2JCSmZvcFBsZWhkQXRBSUU4a0I0UjY2OW96Y1VQU0VEREt3azFNV1ZMcUxVRUhKWVZuUXNHTEZvNG5tdGZYZWc4Skl3d0ZrZHNYSlhR?oc=5",
+      "data": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon: ecco le 100 migliori offerte di Natale durante il Black Friday - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOai1ITlhzYURoRFFaVUxtX3puZlhjaG5YZTQ5VnV5VFpUME8wWUJYdUl5cGpQeXZPZjRnNTUzLU1iM0o2ZG1zX0JnQXBweDVBZUIwRGhQcERRQXRUaGtHem0tcWJXcWpRUGRMaHdNQlFqSExpMWxKczQyY2lDNXhoVnM1bXZySFhqaHpySnpSQ2ZZOTlDZWc?oc=5",
+      "data": "Tue, 17 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon: grandi sconti Gaming e Tech per la Giornata dei Single, in pieno Black Friday anticipato - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTE56eWF4bHJiWDE3VlVEOWlxSEZOV3ZPZ1FtZ3BmbUdVSk82QVF0NWtnYlh3b1JEamRqREVPeG9GSFhFaWt5UGV4VkpsRUxnMjhyMFdfdjE0d2IteTc4RWtGOEpGYi1qR0VBYXNadWpONDJtbGpiN1BTdUxaUVp6ckd6MERCbndPeWxCdFNmQTREckNsT0tqYlpnTU9xZFlOcGVwM2stZS1LZFpENkdEbHp2d1NFRnc?oc=5",
+      "data": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon sfida Lidl con i prodotti PARKSIDE in vendita diretta: le migliori proposte in stile GTA 6! - Everyeye Tech",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUJpeUJYUy1qSUt6UUY2eEdkYmVfZzZIa080c3ByOVp4bzZTYW9McmtySFBJMURXZlhsa3VFMUFuS2RxQUN4N2Z5d1hPZDcyYVV5UU52QnZQODVpYm93a210RUxLTHdjeGRERkl5SENrRW0yQ3VmbkdyV0Y4OGhhUC1CYWJSV0tzV3o1ZHh3R3J5d2w2ZnR1bVJrQXY0cmh5SEhnb05sNjRZc2FRaE9jc1AwUkE1OXIybVI1WFNEdzNEbjI3?oc=5",
+      "data": "Fri, 27 Nov 2026 18:35:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon lancia le Offerte Black Friday Prime stellari: sconti top sui migliori prodotti - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZkZJNWxMc25oTzhPQ3p2UkhJUGd4eXhJSEFVM3owbEUzcmhqZzduNmpFTnpCNFdxVGFUN3NpdFdJMU9QMGNZaVFZaC1nYnVrSTVMTU1tVHBlUjc1cklGeHVTWWk5M1lrSzlKWFh4aTRYMnRtcGpvdF81b0dMX09MamVrbHpzU2ZLRWgzdkY1M2dUN3hRcVppZmhkeGpHQWdQWUNtd1lyWlJKRTdUdVZMTEVibkI2YmQwSC0xczB3RQ?oc=5",
+      "data": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Black Friday anticipato: le migliori offerte dalla mezzanotte, dai LEGO a Sony - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRWVE1CM2FYRF83Wi1CdHdtNGJuejZoanNzOHk5QmlnSldUaTI4WFNqYURZd081Sm9NYmRiS2VrVFRiTW9qUjVnaWZnQTF2aTMtdzIyZFp4NUZZQmo3ZDBtRENMeDVkS0ZWblFIbTQ2REhubkNrcFZzY1NOWVV6aGl3dVM1ZU5mRTIyWFQ5Mkozdy1RRldiYV9ITXZvWHB6OHlOejBDM1FnQzFZeWhZaGt2X3dMZw?oc=5",
+      "data": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Black Friday 2026: le 100 migliori offerte, dalla migliore tecnologia ai LEGO - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUl9Cb2FhMHRDNHBzczJ6VzJFcHctSEJrSVJ4QWc3bmNSbWo0NGw1dDhHajEwWHA2Q0hjWmY0NWV5ZVU1UVBwSzdkUFdRUlM3b0lkSS1TeDNMUVNMNllhby1maC1Jc09FZTlWdkJYa2pmV2ZjbmYxQjFVZEkxak9yZFBaTmw3TzJfNkZsVEQzRzJ2WUZqX2JfdnBKbEd1OVNCWXdYUUJjRzQxVXdYV3ZGUjBOMjg?oc=5",
+      "data": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Prime Day 2026: ecco le 100 migliori offerte (con filtri selezionabili!) - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM25hLThSdzlncjN2MXEwUVlnWC1YTEhCeGYtUWRGN2xrSk93NWlPdl9sV1dnZTZlalpFdk9CU2ZpS3ppZWk1bTJSTGE3dDVZWjktTmxlWFZLUnUwTDByV1h2eWZHUWJjVUljMXZRWFBuZDVpQTMwNXhRdFpUMGpTZUF6NFc2dW5qMFE3MG9aR25yaWtGZUJfYXBCc3RXRkFSMVhnd1pQN3VEUDZTdGk3Sg?oc=5",
+      "data": "Tue, 06 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Prime Day 2026: tutte le date, gli orari e le offerte da non perdere, coupon inclusi - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmQ3bDRQZXFqZDVvV1NSR0xJelduaU9kQXFlUG1EbmNvU05rcmsyVUdSejNGeVNRdlN3QzN1WDFDcnpoXzZDc3N5cHE2ZFo0R0dfR1VLcTI0MGdRTFVjc3prMmVETzMxczUzeDh2enNXTVE1T2hMeGdVVHBxbzI1N1VfaDJNZW9qRk5MYlpYbkdyZTZOeTE3QjhmVkVmYkI2dmpkYjg3ZTM1OXZnWUJWdA?oc=5",
+      "data": "Fri, 19 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Prime Day 2026, sconti e offerte in arrivo: le date previste e cosa sapere - Sky TG24",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxaFlzUEV6ZTFCYjI0c0JnY0IxYlU4aTZYSmY5SWZFZGVzR0k5dU03YnFvMjlnOC1QY0VDbkZrZ05DOUltVlpZT19uWWk5OE0xTnZCVXgzNkpyUVR4V3RqaXo0V1N1SlBhRElfUWVWUmtRZXhqMlRHenB0cUxpUQ?oc=5",
+      "data": "Tue, 09 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Prime Day 2026 di ottobre: tutti i coupon generali per sconti extra - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0VtZUtRcGpXWVVyV1hzcGVObV9ZdzBNcENzaklVOS12bFNTcFdDRUF0ajdWZXdXaVkzMTd2T0RXSGJuOUo2T1JoNGxMS2VyeGY0ZlJBdWNvT0JheC1FNVNtbzI4SVRjeXBYaWZ5bGlUV0g2SUo0Q1pOWnhRX3hBYlB3R2FIV0FmdUF4czVDZms3MndwOWswYjA1bnBKOENZNDZfeQ?oc=5",
+      "data": "Mon, 05 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon dà inaspettatamente il via al Black November con le offerte di Natale: la sfida ad AliExpress - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbGxvQ0Nfd1QxWXFuZGFSakRiZjFtZUNjRW9fLWVpTjkySmdfTlNWMXZQaU9rdlY1Sk1EY2Q5WGJCbVdiV2NldE41NFg3TDR1VFNTQjlPN2dCVy1LTFRaVXZhNFRVbjNqc2ZraEc3TzlaeTY2TDBqQzk5M2huUVpMMFhHT3F0U0ZCZ2xOLWp1aEh1a0ZWS3NudWRBOW43ZmJMZUpaLWxqUUpqdWtybjhRREQwdzc?oc=5",
+      "data": "Sun, 01 Nov 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon, al via l'evento \"segreto\" del 10 ottobre 2026: ecco il super codice sconto - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ2l2U0hBUWxaR3FEWndHOVgyQmtseWZnbk1Ua2gwMEh3dzdKZEh1Q3VEMXVFRmMzRTBTRDVIaEsyTVFiU1REbEE1YkdFWXViWDZvc3RFUm5fNnlaTkx1U1dmZlRjZzFJbnN3cFVRcElMb3pZbW56TEhqYU93VjkxOEhpbEhDX0haZmNEN3UxSnNKaFlRR1lzRmlZR0Rzel9KRzJB?oc=5",
+      "data": "Sat, 10 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon anticipa il Prime Day 2026: offerte esclusive e iniziative dedicate al Sud Italia - Libero",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RMTVjUzJ5NHRTWUxvclN2Rk9jcXVwS3A3Ujl2QWRISVVjWU9WRjNSb0lZNnA0cjhwekdpQUh5dlQxbHRibDNjMWQ3U2Jka3l6czZoZVB2Xy1VNno2YXFGTkpnaWZGRUFPYWRvdWtYc2tPT2Y5VVdN0gF8QVVfeXFMUEVxU1E2dTVJZldaMXBaVmtkd3hFZlkxbEtvcnJ3VkxUajNGVWZuRGM0dWFiaVYxZVYzWFRYR1YxZVhFc3JqUDdNZGJjZHN1aDVPd0xLQ09JdXBOSlR6c1hXNVc4Wm9RLVVUVzN6MjFZTFhPT2dGVDFSaE5lNQ?oc=5",
+      "data": "Tue, 02 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon esagera: in arrivo un nuovo evento di grandi sconti inaspettato? C'è una ruota! - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3RCQ3NyZFpxOGxYRkZ3Rk9xUndyY2tfaFIxZ2sxT2xHZ1FQWE5kUlhaWExvSzFVQnlUSmxHelhXTnB1U01oUms3ZjlybFYwb1pfVTNkT2laOFd1dFMxSUZrSUpFbnFHR3N2ekFnUWZpV3pwRjlEUEVSRnJzTWxOaTVLS1daTkpKdkhXM0pfb2ZUa3hPQTlDR3ZkSnczejI2UDltWS1PUUV2QQ?oc=5",
+      "data": "Fri, 09 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon: c'è un codice sconto extra del 30% \"nascosto\" per il Prime Day 2026 - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjd1REZMWFVSa3VTZ01LZnhLbVgtelhvTVZqRldLQWc0d0pidzN2UEdXdEhiSHlvWTJSNzdZcW5RaGdjVW1Lb1F3bFVhd043NGFvRFN3Zmo1Wm1VS3k3Xy1oTU96ZkdwN0ZNaDhWd2RFYk5yanNxMXEzWUdmbDhVdUJncTR3bkc1dEVCVFVsUnRqdkhJZzItOUlWal9VZw?oc=5",
+      "data": "Tue, 06 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon, Festa Offerte Prime 2026 anticipata: ottimi sconti sulle gift card, da Zalando a Meta - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2pxNHd1UGFSQ3hMdFFtaVNPbWNjS21xd2xjS1ltMzRQQmtkTFoxU0FyQkVLVElYYjBJbnZXWktlRFcwS1JLd1d4aFdjbDVFOFoteks5VHltR1Q5MTI3MFhjV2stREc0eUJUa3ZxR1JTUHYwM1k0d0RaRGF3R0ZqSGFoOU1naUZkdkxpMDFEdi1MVnJEQTdrZVM4QVZVWm9lelFlNlB0Z3BueHNhWERWTzU5NVlLaFRkRGRNc2ZmaU8?oc=5",
+      "data": "Wed, 30 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon: sconti folli sui preordini PS5, GTA 6 è tornato e guardate COD, EA SPORTS FC e altro! - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3M4LV9FNjRlcmZPZkV3bnRQamJFdDVPdEFKem84Ti11eksxYlFkdjg4N2Z5YmlvWVp2VTlSYXUwNC1tRkV2SHhwMHVnMlRxc3BBVVJyZDBTRXdrVXU0WFQxbUJQY0JBc1NndHJ4QXNkZ0xiTm56T2ZEWGwyMkF4NEwxUVpvQ0dISkZyd2ZLX1dLMFZxNUVZT3Z2XzZWNzZJbHlNWmhLQmxDa3Z1M2FCc2p6anZCR3J5R1JmQ2s3TG4?oc=5",
+      "data": "Wed, 02 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon: sconti fino al 28% su biscotti nerd per sognare, dai Pan di Stelle a One Piece - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNDF0bFU2bW9pNTFRZUFQcUQ2d2pha2JkWUUwek5ac3YwQmstZTZnSXJzekYwWFVpMDdoeF8tRXRIMk1LbnR4OFA0QlNCNldqcWtVbEpiLUxpYlpCSWhtWGYzRVVMeHNHb2dLa1lJRmpqQlR2Ul8tcVRackxPb0FDMktiWXJNU1BDbmNSdWRWR3E4cWlidWpsRjRGSTlhVkFKTWhGdjF3?oc=5",
+      "data": "Mon, 26 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon è già pronta al Ritorno a scuola: attivi tanti sconti anche sulla tecnologia - Everyeye Tech",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZk5SU2s1NEhCOUwzOGlQeXRwZFpNZURhekdRRnJrOG45eE1BbC01S1lncGExR1A2U3BrZHBoZy1pMmMzbkdpbTZyZS1yd0RtYlJmS0lXM29TNWFLR3NLNEU5VkpMeWhpOUd4bS1PZmc1c01YdlVpQWtwcUMzTzhpNkVXcnBhQkgtb0oyelJJcC1fZDlZUXUxcDRMMEYyVUxqMk8tM2xabw?oc=5",
+      "data": "Sun, 09 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon e il risparmio di settembre: il modo per avere un coupon sconto da 10€ - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi05RHE1NVRlT05FNjlVTHI3dkIxUXhyeWpndzJSQzcyeXRBSUJBUW5PX3ZzTS03V0s1c2xWTUpfTm9LQUJHUEFiRFlha2xQQk5QYzFuUzF3N3RkeGdSYnBqRlVZalEyUFNBMTN0TVk4QTIxRm9uaExxX2Y5bWdiTWhJdnBrUWYyZUJyRUZMMFo?oc=5",
+      "data": "Sat, 12 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon: ottimo sconto al check-out nel weekend per PS5, promo in vista di GTA 6 - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU1lURWtBOEVFWkJESXR2QWdzR3J5a1E3Uk0tWkRTbkZUajE0Z3ZFUXJrVDdMb2NnaGwybGlidjh0SjNGUll4WUJVR3ZKTmpHT2tIZ2s2WGllYVJUOVdBSzhja1psUU9XTUxCRWVWZldka3Bjd0tBbmREUGhxZ3Z1R3FuZUZiYVZGdFdCVzJ5T1ZoQXNKUnczU29mLXhNV1BXbXJzdDBTNA?oc=5",
+      "data": "Sun, 18 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Prime Day torna dal 23 al 26 giugno - About Amazon Italia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM1lmejdTc09XU3l2REEtX3pLMGwydjkxMVpZTHU5anlmdkpkVm41SXNXR21qQ2hIanJnOGlwal9uNG5XeW5TOHdyaVZSODBtODg4Q2ZURk8yTDBCUElFT2FDQ1dnRFduaXRraVMzNFptZGNrVDlrVGxfNm16VTE3Q2FpNVdweEotdVpn?oc=5",
+      "data": "Tue, 02 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Festa Offerte Prime 2026: grandi sconti sui gadget One Piece, tra Funko POP e LEGO - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX1EwLWo5M1owODRQMEVQS1R5bDRoOVNJV1VwYS1MczFuSGRMTFd1UFd6bm55cXp1X1puWFdWbmFjRVpMdTFPZEd5WE9VeTNLei1acVRKMUs3OUZCc3NOUUtwQ2JCRUZNaWVnY2dhZzVkME5vODF4NUJzWW5vQWVBeWdOMXRsWlRObm1NRVB4dk0zOVE2cldpT0xmdXZta1A5MW9aYngxdG9Ra0hUa0YzcXZWVUp3NVBqRzAxSWRn?oc=5",
+      "data": "Tue, 06 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Prime Day 2026: ecco come risparmiare davvero (le 100 migliori offerte) - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcktxakdmR1h4YTFoSWpjX3BUWDlnU0pFWmZCSmlsVnhxZkgxeFFxNlhqd3dEVzdFNC1pWmQ1RjJGUV9qTDFmenlHSDgxOHFfWWJzWnAyYk53ak5ZNjQ0Tk0xYml6b2tLQmYxdjZXLVE0WGYtbVViYUMxRnBpSHdiX1E1d2otVXVHN0pyM21QR3UwR2x5WGhMal90VUprb0pnankydnRUbTd6WG4taVhQb0I1V2I?oc=5",
+      "data": "Tue, 23 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Italia da il via al 1° grande evento del 2026 con le offerte di Primavera, ecco le migliori promozioni tecnologiche! - Plaffo",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa3FtU2JBNzlrdk5oWXBGWnVuWmdnS2IxcVpJcFJNNGdnSFNRMlA2TGRjaEVSQ0QwT0RWZ2RoYmJrQ3RUNy1jU1hMWW04MGRCT0ZGSEp5ZEFfTGRWMDBrWnRRSFRxNk1jTGNudjdkRGJhX0xjSmtrbHZCTXFfZkRsdUQxdlpkM3lnaWpvRG9JVFhROEZVOExIR2dpWFp1N1JYcF9mMElMcTBDTU04N0ZvUHRIOFBqNWxmLUpVdUcyZlU2WXQ5M2NPQWM0SDFobjRYUFpCQm1PZG00VVJsZlZQakYxVktmYkU?oc=5",
+      "data": "Tue, 10 Mar 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "LEGO Donkey Kong Arcade è scontato del 30% su Amazon Italia - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc2hmOHhyQXZEcEZwRzF0cE9HaTJNNl8ySTNadmZlMXI5R0Z0U09pTF9RV1BvZXFzakJvd2cwUHVaOTRHbkIwRWM0Qjcyc3NFa0h2YlgyejJMUTE4VE1qb1JxTUxlVXQ1OXRTVV9yaTI5cjJCWVp4UXZJZklnM3dtTXZfdnFiQUdjaFRWbklLQkU0SFE5a19yZVpBaw?oc=5",
+      "data": "Mon, 05 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "I controller PS5 DualSense sono in offerta con sconti fino al 20%, anche il DualSense Edge costa meno - Multiplayer",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUU9aQjc4N2ttWVI4ajhXcGNXNmRxTS1fTFYydm1BSkx1ZjZaRjlvYW9tSGVtUzNuUDJabWJlelpPYnNmTGJQcTJHSzFuYXZLY2dfLTdDUzRUM294cUViNlkwLW93VVlQUGEyVUtSaF9ZcGNhSmFEcXVBMDgzNFI0ckMwY21RRHMwTXR1UC11Y1MyZ1JNc09rUzNaNGRoVWVpMmdBYjF2UkVCTWRGeEdLUEdrZ2VIZEVkc2ZCSnBEOFIteUd0bmhocDUzWFBJTWdX?oc=5",
+      "data": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Black Friday 2025 su Amazon: quando iniziano e quando finiscono le offerte? - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEhUVzZJQlJsMFE0NlJtUU9lNV94S01VSFpQSU01MEpCUlRWbjZoV0FlTVdoX0wwR1J5VDd5LVpwNlplMkxKOUZsNi1KcURWTUFhVnFnMG01VXJOVERkQ3l3Q0dTYUVkQmJYQnlqZ3c2VDEyMG5aMWl4NDZRZWJfWTFocnJ1cHVfUzdvUTIxR2ZWTUxUc0NPSTV1RGEzY09xYmpyV3FyZUNndUdMc0E?oc=5",
+      "data": "Wed, 05 Nov 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Black Friday 2025, ritorna la settimana di offerte più attesa dell'anno - Libero",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMjJJTUtJZDhoS19QZmpxWExuaC1POVZqSm1fQ0E5MTFPVzUxaWVZdndxdEJMb1BCS2tXZHNTdUtuZWJza2hGUFljUWE0c3FwanFpaE5Sel9HSF8wVTNxeS1BaEUyOGo0RkcyZmhYd2VabWFTemg1N0Y4T09ZTmliUUtpaXJuRmJwOHYtRnF0eHh2UTBPRXdDcGE3d9IBoAFBVV95cUxQc1R1QnRwcm8zenZac3FCZUpiTXdJMkFYay1NcndXTjgxcXAxbHltd3VEZVk3NHNuREloREZfSDFfVmxkRVZUT2V4cDF4QkpDc3BuV1NKV3BBcHR4QVQyTDNHTFJvRXA4TVpOeVhPSnlNaVg5MmNxWnZjWE9qRm5WSkZnVnZ2SG5VUlJmcUN3MXdRbElKMUdnLU1QV0MzRkk0?oc=5",
+      "data": "Thu, 13 Nov 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "15 anni di Amazon Italia: come riconoscere le vere offerte e non cadere nelle trappole - Associazione Europea Consumatori Indipendenti",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFdFTFhGaFJLYmRIcDBmZUNqRmRQTjI5SHowbGZCRlN4UEs5LXdpOWRtbFhyTnFFZXNFV25PVF9aS0NkaW5udnp5MHR4NmtySGN3VlRDNGhHX1VZRkNRaFRQcnZOMFYyM3g0eU9iNk1uQmxnQVE3LUVGMFp3Z1FiMi1Tc093bEx0WFhwSV85aFp2RjBmSi1UMndsWWVGdjZZUGdWellYWG41RHE1T2ZIcWxMd1Uxdw?oc=5",
+      "data": "Thu, 04 Sep 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Le migliori offerte per i 15 anni di Amazon in Italia - Wired Italia",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85dVBRTFdtOTk0YVFTWjlCZjVXanBrU0I3NG9hWXdJX1c4eEpQZTdLeU03VEtpdzZxZUd0T19ZYWNKTTJZRGNnaTlSQ0YwUXBJSVhlMFdFVFFsdjZvcUY2ZXlqQVBPbEZiOVkzYVB3aG5QQnNCYUpv?oc=5",
+      "data": "Thu, 04 Sep 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon annuncia la Festa delle Offerte Prime, due giorni di sconti: quando ci sarà - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRWViR2tjZElNQkxmUHg2OVVFRXBLS3lmYXVSZnZQd1UzYWU0N1MtX0hQblV5V0cyejdHOHZkNFNnNUlneFJOMmVra2E3WXBfM0xvZFhpMjMteHFGUVdDUVVpblM4Umk2VU9GelNCSGZZaTB5MzJtclJyMFNHcTJqTE9LTnN3Q2xUdDRJeHk2MUlHdw?oc=5",
+      "data": "Tue, 16 Sep 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Italia compie 15 anni con un evento e offerte speciali - Fastweb",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMlRhTm5NZEhPLU1BT2lwY1BSWGhVcmhHRWFyb0N0ekloZmNJM09DN2drYUx6c1VpRzBEV193T25HeEgxcE1xaDRjQ3ZYb2pkRTBOLXZmaEhabEluc0VYc3BGV0hVTEdLNDVCeGxEdFJZNm9ITlhQZWJSbTF4MEU4V0NNZ1ZSci1RSzFlTHkxdnNXX3ctQk9ENTc3VXBSV0FBMkFoSlU5dHVFYUVnellJb3AzYmNRZw?oc=5",
+      "data": "Tue, 02 Sep 2025 13:01:46 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Italia compie 15 anni: tante offerte in arrivo e una card da 500 euro in palio - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSjNPMXFvTkFGZTZEM2Vub2RRQlg4dlg2TFVCT3dXdzBkNDhITEdsQXdyTGxhS0QxX1luMV9TLUZkSXB4MFlXVk1oT21xaFgtLS1yeFItRWt5STdYQkd0WC02cEN0QmFONW5iZGVRX3N5cjVHbnRwUnNUWld1VVdhcnFB?oc=5",
+      "data": "Thu, 28 Aug 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Italia: ecco le date della \"Settimana del Black Friday\" - Vgmag.it",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalIyT09GNnBxUVNmdERlcG9FWTMzZnZpeUpJV1YtRkk0R0hwZk50UnJ0NGNucUhEaTFfN01mWThlZkN2bkV0SEtwV3dRS2hhZklBdnJnc0lURlpFQmpUUWhDeVYxOUdwdVppbmdTRFVKSUdVU0s3ZE9DQ1NVakxXSDRSQjhrNHFFbDI5Y080LWtyZw?oc=5",
+      "data": "Thu, 13 Nov 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon compie 15 anni in Italia e annuncia 3 giorni di offerte esclusive - Libero",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIQkxsYk5iaWdJS25UemNITVNMUVNHb3dHTkNLbzZuUnNsLWRFenNEUHdSSDBHTkZkZks1bE0wYVplWDE2cTJvdnUteDREMGtWc2RRaXNHR2t1S1p1YWVqQkRlYmlNQ3V1NlAtVW9SMTF3WXFpanIyOdIBfkFVX3lxTE8tNHZ1RGYxUDh2SDluZDJGZGoyZDdIQWxwUnhrcHZpWHlqY2xOSTN1WllrQTNqVjJ0QUxBTEJ2Y1BPQjRHYmhKOVZ5amgtdllxWEh4LW95LWFuUllSQk5XRW9TbWlpeFQ5UXFMRnAxV3NWZkJoQkJJZkJXb3c1QQ?oc=5",
+      "data": "Thu, 28 Aug 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Black Friday Amazon 2024: le offerte iniziano il 21 novembre - la Repubblica",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkc1bU00M2ZESzl5U1lBT2o4NmU1OHVzTkM2QUJyWVJuY3dhSXhKVktvWGtrNU5nN294SnpoQkRNcWVwYVdValJoX3czbGZDUkk3bk1DR2RUclAzTnVieTkyTlhfaGxWQ09OMGxiUE1zSms2SEhXNjF1OGNDTUwtTHFtOVpKWVNvdFdydXRvUURLTW91b05KbzF5dVdxeC1mdElYbXVzd0RWUQ?oc=5",
+      "data": "Tue, 19 Nov 2024 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Italia: i giochi in sconto con le “Offerte dell’ultimo minuto” - Vgmag.it",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkFmN1pkQ2VrdkZqUDNValEwVlB2cWRTV2lWdklhWHp1X1d0RllObWtqcU5kZkF6Nkk5UFdtaVdMZkswN0RVendYMjZmNlZmbDVMWDh0eFVlYUVfc2dUcXJ1YU9oa2xTZ1V3dHF0azVCYTN3RHF0UU0ydzNLRnNNQkRNOGdqbGx4ZE9Bc2c5S0JhaFRFYU5wV3pR?oc=5",
+      "data": "Mon, 09 Dec 2024 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon festeggia 15 anni in Italia - About Amazon Italia",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RNXl2ZF8zWDJIakg4bDRXMkkyVHRMTFgtWnRIc3R6a0M1bnlOYzBlNVdzNkpGTDd2eUZ5VjdIbUlDRDUtdXd3Qmw4dzBObmpkNjlJSUZEMGdNV3VI?oc=5",
+      "data": "Thu, 12 Jun 2025 07:36:50 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Prime Day di Amazon torna il 16 e 17 luglio - About Amazon Italia",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2RXWUFodVJKTzhNeXF0RlNoT0kzZC1VQnNvUTR4V2lEcTI1bGs4eklRSzREeEYyd0dWMEMwQzdZU2dNVTl2bTZxcUN0bERhamxiTnR2WGpTdmJIdEh5Qk1INWZnZXhtUFhDd2RodFdsMHdfS0VJVk4xRTRmMmxYTkhZNnNJdkFxZjBPb3JR?oc=5",
+      "data": "Tue, 25 Jun 2024 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon compie 15 anni in Italia: tre giorni di offerte esclusive e tante sorprese per festeggiare insieme - About Amazon Italia",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdTZlb3lYVEkxYktIeXM5QzRNeVdIOVkwRWlld2FsdVdBdHN3RVplZGdTeDFaZ0ZJQ28ybVFfdk9GUENhTE81T0FnQ01SS1BfcFczNGEyQVpyRV9CUVh1RHcyUWt3b3hiM3FLTjdpS1p1MTJicUpwaV8xdFIybHJwSmxNN2FqVzdTeXozeTZHZUUtUUoxOVZmZnYwTndoUXBvMGw4YVp3bUM?oc=5",
+      "data": "Thu, 28 Aug 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Amazon Italia: le offerte di fine anno sui videogiochi - SpazioGames",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXU2NWlqQ3FUcFpETGdzV0pHck5ualNubVE2Mjc1ZlVqMGRiUmZrTllPTGVjM1FwYzQ2VFhOMEQzdFg4WmNwdnR1dFRZM3dNQ25xOEVvaFh6MzIxS3RWT0Y1cERzSDMya2hGTEtuSEtGZVE4VjVkX3ViTDIycUtqWXFTLXZEa29ELWFaZW1hMW01WDg?oc=5",
+      "data": "Fri, 28 Dec 2018 08:00:00 GMT"
+    },
+    {
+      "negozio": "Amazon Italia",
+      "titolo": "Tutti i trucchi, i siti e le app che ti fanno risparmiare su Amazon - Wired Italia",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUEstTzNuZkZQT19nZG9jM19kaEYzMjMxd2dsRXZnaEtSMHN6b1ZEeVRFWFRnWXVKelMzRUtmUEdRM194dno3OG5vTDhSbWN1ekg3TjhDMW9xeU1CY0xOaVFSWDA2SWowSFlCNDlkVHdTRW91U3N2c3VHVVhPQQ?oc=5",
+      "data": "Wed, 14 Mar 2018 07:00:00 GMT"
     },
     {
       "negozio": "eBay Italia",
       "titolo": "eBay Italia dà il via a \"Come nuovo\", una promozione su usato e ricondizionato in tre categorie - Multiplayer",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjMyeFhHcmoyc1VDYlF0UmtOU3p4Ni1BQWdsenhLaHFDMGEyT2drSlFEUi1iTWZ4d3djYVJOdlpxSnZrLXJ3X1I3Z1JSMHozQTRpWmdDcGhaRlBocHZKemYtSXlIU0E2R3Y3RExTaXQ5R1JZQmItSVBiRjZpSk94ZjVxakpwUVVtdkRTYlZEYW4xa1hCZktOX3pRUHVvdUQ3WXR2N3VpQQ?oc=5",
       "data": "Tue, 28 Feb 2023 08:00:00 GMT"
-    },
-    {
-      "negozio": "eBay Italia",
-      "titolo": "Su eBay più spendi e più risparmi, con il coupon attivo fino al 14 Settembre 2025! - Everyeye Tech",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWNBZTU3MV9NX2ZBTFNlckR6UzhVSFg0U1dqdjF6TUxtWW43WEFQOEF6M01ybkRScTlwbTdRVlRTRkNERUNNdWNDbVZnbE9tQWdlUGU0NmQzNmpUcEtITTFZWDBabGJvY1RBdlBlYXhCRkFydHVUWWNWOEY4d3prYmIzc3drUDFORHlSUGstNkNVVHBVNWVIYms0WXg0dw?oc=5",
-      "data": "Mon, 08 Sep 2025 07:00:00 GMT"
     },
     {
       "negozio": "eBay Italia",
@@ -351,6 +987,12 @@
     },
     {
       "negozio": "eBay Italia",
+      "titolo": "Dove comprare un SEGA Dreamcast nuovo o usato? Retrogaming che passione - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEpmaDMtbDVCeUVTOGk5UGhxaDltWERBdE1JTTdxZjQ4bnZaaFM4bDFYU214TExJTFZSMEZyUjB0aU5KRHNqV19BUVNnNDVEX0tPSThUY1RCSlFXckI5bmVxYjhOdDlEWkFvUlJiWV9tc28xMGRZU2p0R2ZMTmowVUZZcHg1dEhoUFFtUzloLXJ1aXBibDVTbW5n?oc=5",
+      "data": "Wed, 12 Mar 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "eBay Italia",
       "titolo": "Nomine/ Novità grosse in eBay Italia - Punto Informatico",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5McTJjTVJrbElXWnNjVVhzLS01QUJVR1VFcmN4NFpOa1RfeERTQVdoT280b29JMWVFYnAyWmFoZm1ZcS1lZ3RmQ0p6aEdyY1dZOTFwS05WTnFXNlhFaXB3RkpvNGdBVEQySTRmOWRtRFBMSldXam9B?oc=5",
       "data": "Mon, 20 May 2002 07:00:00 GMT"
@@ -369,9 +1011,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Le offerte tech del Cyber Monday MediaWorld: i migliori affari dell’ultimo giorno - TuttoTech.net",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRks0N3k3RVRKWXl4TXg1azJ6MEdlMnUwVGNaR1BxTzAyMzhleXctV1dOb2t2RWNPaDlpNHRrMWlKRE00eXNqVjcySm1BazJiSzl4bU85eEtRbV93YzNCUTBFRkdycWtjSUVnbFF3V3VCd3lkYVBSd0RTMVdENVA5X05IZDl5dldBSXh1XzBlOEtjNjFpTE5tWGxZUQ?oc=5",
-      "data": "Mon, 30 Nov 2026 16:06:10 GMT"
+      "titolo": "Honor Days da MediaWorld: sconti su pieghevoli, fascia media e novità fino al 6 dicembre - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3hDS2h3S3JVZ0hqdHRGV09XSm5BUGRyS2pKQmZMQWxUWWwwOTFscnZEQ3Y4U3lfWS1mOU5WeC1lT2JuZm5NRTFReEpEWFFlU1RiYVl5VXVJVVRDeVlnXzB1NF9XQ3FCQjFYa0QzV3hybGF0WHZsWldiSEF2Xy0wS2RtWmpJaFdZcXoycWRCdGZjZ0tIeXpRRTJQcnY0U2IxQzVBek9lLTZjOEVING5RaXhIWjRVWFE?oc=5",
+      "data": "Tue, 01 Dec 2026 09:18:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Volantino MediaWorld al 3 dicembre 2026: 46 pagine di offerte per i 35 anni della catena - SmartWorld",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTNhLXRSR3IxNGYyM0l1WmRIaUpTRnk1QmhNdTNwRG14bGt1Si1fbERtcHdabktGcmdUcEg3QkdOdDA3cHVNZmJoektvQlAyd1IzWGJIQW81MUxLc1pkSWRnWE5hY2U5QTlVUkJidG93Z3p5N0h0UWtiTEsySzlnZWdQQXNWRWs?oc=5",
+      "data": "Tue, 01 Dec 2026 12:07:59 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -387,15 +1035,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "MediaWorld: offerte tech da valutare per il Cyber Monday - IschitellaGargano.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWlZnUUlkLWhfX0tGOUh6Wm0yMzhHTlhXSUVsN3d2MmszVm1KcThLQU95SlVXU081Uk43dVp0ZXNBNnp1WG55UTZaV2pkYjJzaVduMUwyZ3dDaFJkMGRLSUY3Vk5NN2tMUllfSTNTZmRGakFOaDdJRTQ1Y2p5Wkk2UldUYw?oc=5",
-      "data": "Mon, 30 Nov 2026 10:27:07 GMT"
+      "titolo": "Le offerte tech del Cyber Monday MediaWorld: i migliori affari dell’ultimo giorno - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRks0N3k3RVRKWXl4TXg1azJ6MEdlMnUwVGNaR1BxTzAyMzhleXctV1dOb2t2RWNPaDlpNHRrMWlKRE00eXNqVjcySm1BazJiSzl4bU85eEtRbV93YzNCUTBFRkdycWtjSUVnbFF3V3VCd3lkYVBSd0RTMVdENVA5X05IZDl5dldBSXh1XzBlOEtjNjFpTE5tWGxZUQ?oc=5",
+      "data": "Mon, 30 Nov 2026 16:06:10 GMT"
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Cyber Monday MediaWorld: oggi consegna gratuita su tutto e maxi sconti tech fino a mezzanotte - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTGRnZ0h4UV91NXgzaFFMckZVVUJlcDFJeFRvc2F1em1zRmR2a2drbThkMUp2SUN6SEl0SlhQenRrZUFkRjNpYnBzQ3h4dzJFQmpqbTFiTzBTa2NyVDJHT3l5ZWRITVN1eEhYNm1jT2hSb2dFRVh4cVRtVzU5R0JTMWh6d3NfX2pBR0h5Qk10eUp1eVo2UlN3dWZxbVJHZnptOHNiUkNlY0xqTGRSYVF2UDZmXzVVWEtwT2tURW9NRQ?oc=5",
-      "data": "Mon, 30 Nov 2026 09:33:00 GMT"
+      "titolo": "MediaWorld: offerte tech da valutare per il Cyber Monday - IschitellaGargano.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWlZnUUlkLWhfX0tGOUh6Wm0yMzhHTlhXSUVsN3d2MmszVm1KcThLQU95SlVXU081Uk43dVp0ZXNBNnp1WG55UTZaV2pkYjJzaVduMUwyZ3dDaFJkMGRLSUY3Vk5NN2tMUllfSTNTZmRGakFOaDdJRTQ1Y2p5Wkk2UldUYw?oc=5",
+      "data": "Mon, 30 Nov 2026 10:27:07 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -405,51 +1053,9 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Black Friday 2026: quando iniziano e quando finiscono gli sconti - la Repubblica",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVUtRRDAyQ3h1R3JZaEh6VnhGb1FPb3hFSDRoc2I2LTF6eUJPZ245SUZPY1FrQXBSaXdaMWRlSjZlUVo0LUF0QS1BSFkxMlR1NUdpUnE3VlJBZDYwWlE2dlJmWjc3S01Ram1vbEdjenR5QTF0dmE2SmJJUWtMTXRSYk56SzFPSE9UdG9xMGx0bXFMSTI1VUxTN3RobmlmVXUzU3N0VzQyZzNBUkdDZFh4S0laQjhta1VEUnRpUVAyNk5BQUJPY3JmQzNRRW11SXU1aEJiUFZYOA?oc=5",
-      "data": "Wed, 25 Nov 2026 10:03:12 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Black Friday 2026, da Mediaworld a Unieuro: quando inizia, quanto dura e quando finisce - Sky TG24",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUdCVTRHUFdTQ1UzTURvYjdYeHhGcklXNFB5bVVsLVdQS0xoZnMzNUZpMm16c2pyOGo5Ty1FR0diQ09aMTh0ZkZncnEzaExEczkyZTNtMGQ2dWwwOWxtd05GdktrQktUU1JVUnZaTG83MDFlODE5b2JVTEhhVHYtdDFhc1pkT00talIyUHhlcHl3TS1hYTNXOVdfYzZKNGdlTGc?oc=5",
-      "data": "Mon, 16 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "MediaWorld Cyber Monday: le migliori promo lampo per finire il Black Friday - Everyeye.it",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWVZQlR2SkFuSXpuX1p2M29EMGQ4aVhkUkhINTFDWDZaeHNIci1aQ1dIWVJvTGRFMnFldzVtY096X3IwUHJBaTRydnFwWUdpSk1PRlY0X2xzYmE1VWpwQm45Mk9fbV9GZFdURi1OVkdPeGpVblhPSnozSkkzY0RKRXhHUXNaWWhGcmxFQWQ2NGRTQ3N0eXJhUkF2Q0stMXFXaHJYbXprejF6N25T?oc=5",
-      "data": "Mon, 30 Nov 2026 10:08:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "MediaWorld, il Gran Finale Black Friday: 5 offerte tech imperdibili - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3kteFExOHU0cFFnWmhRSElHRmVEQjN0enhUYzhIdjRIekdGUXN4LUtEd3lTQlh0T3Y2VV9xUnM3TnQ4WGZCZ0xOVFVjVEM2OVBRMnNXa2ExSWt3d3J2bTh4UWJ0Z3QxNDlFSHVvYWJ5QTA5R08yNVFnMlpZM2ZuSEpWbHllZnlPdE1iWlQ2MVRVaUQ1UVh1SE9VNnI5Mnd2YThNaEpXMUhyUGVQaHY3NHFsTlE3dDg?oc=5",
-      "data": "Wed, 25 Nov 2026 17:35:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "MediaWorld lancia un nuovo weekend NO IVA: tantissime offerte sulla tecnologia - TuttoTech.net",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHBrZE82WGdvSGtFdzFocXBWRkFLM0ppV3ptRlBxRTM5RkdpWFR5R3NaY1NoLV90dFp5cmZEVHRpeG1kUGFzS0Iydi15SUtwTFB5dWVvUnBaclBSUDZ3UVQ1T1FaVm1tVFpVOTRRZ3had2xTbU8tczZTdXhmbExNN0hiWU1WMjAyelVkV1hmbHlJeEJhUDQwVVhUblVyT3hmenNFR3BEMkdkTGIzbk5iZmhxSHdyTHhYNE5wakRBczFPUQ?oc=5",
-      "data": "Fri, 20 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Occhiali AI Meta: sconti da €262 a €339 da MediaWorld per il Black Friday - IschitellaGargano.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcEllMW9uYXQ2bnQwY0hXSVJmQmZ6RHl4SkpJUDJKTC1WdXJiRFpMcXQxRlo4Rld1YzhPVUVNWUJSb2N0SXdlVzVUdHJlV3RVNHJ4ZXpETmcyc2FvRUNiVUF4cDBQMGgydEJJOThzM2FtbkdtQUlCbEVLUWpyLUl4aw?oc=5",
-      "data": "Tue, 24 Nov 2026 11:12:08 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "MediaWorld copia ad Amazon: stesso sconto Black Friday per questa Fire TV Stick - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1U1dncwc19pSVlQMDUwcnpqdUxrZ01rZVhVUFhHcHZMcGs3dk9ZZ2taYUFtYWVZMEZwRUloTkhaSW9YbHk0RHR1WGJRNmtJakljMk95Z3FIWi1scW91dVlPTTdlaUdRT0l1YUpMelFIaDB4OWowbU9jaUplaTY2a0EwbGRQX3VVM1hweWRR?oc=5",
-      "data": "Fri, 27 Nov 2026 08:50:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "HONOR Magic8 Lite a 379€ da MediaWorld: batteria enorme da 7.500 mAh, 512GB e fotocamera da 108MP - Hardware Upgrade",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSG5vZ2xRd2N4UU5aVzJyTlNNeTMweTRXQ1Zlb1NHLVRfOEVMTW0wWmNpbEFNazBITWY4dXFpajJwV3F2c2o4b2hZX3FQdUJDa2oxYV9oaVluMlZ0eDJ2eXlLdFFza2ItMU5wSDJ5VFpMVUpZUWJ4bXVudnJMZU5UU0ROdUlXVU0xdWd0SUhNTy1mdEgyenNrSHZXbWZjbldGU0UtZzVmUDhtRVlWck9Cb3lPSkM4RlB1N0pOZmNaZmVLM3lEbVpPb2F2bmNTbFk5QlVWMWo3NGdGT1ZnMVE?oc=5",
-      "data": "Wed, 25 Nov 2026 09:24:56 GMT"
+      "titolo": "MediaWorld lancia il Calendario Prezzo Shock: oggi tostapane e action figure a prezzo ridotto - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdXpBcHB0WFkybHRmOHA1cV9nUDh2RXJQUE1kaHBLemtXR0dDYTdxYm5XOG5PVTJYM0djRmQzNHZyNXhuZ0hDSUVubmZaUFlDa2lNOTdwMkNTc2l4N09CdVgtellNOE4tQ1dRbWFsUzR1aHlTSlU3Y3JsSmVZcERXYTlaempmQ1FCcDJydUdacWV6RjVWbW9VVjNKYjYxYUt3WWgxVFhlRVVqaDJ0T1JzNTJtUXlwU3daMjhCb043Yw?oc=5",
+      "data": "Tue, 01 Dec 2026 09:10:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -459,9 +1065,75 @@
     },
     {
       "negozio": "MediaWorld",
+      "titolo": "MediaWorld Cyber Monday: le migliori promo lampo per finire il Black Friday - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWVZQlR2SkFuSXpuX1p2M29EMGQ4aVhkUkhINTFDWDZaeHNIci1aQ1dIWVJvTGRFMnFldzVtY096X3IwUHJBaTRydnFwWUdpSk1PRlY0X2xzYmE1VWpwQm45Mk9fbV9GZFdURi1OVkdPeGpVblhPSnozSkkzY0RKRXhHUXNaWWhGcmxFQWQ2NGRTQ3N0eXJhUkF2Q0stMXFXaHJYbXprejF6N25T?oc=5",
+      "data": "Mon, 30 Nov 2026 10:08:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "MediaWorld lancia un nuovo weekend NO IVA: tantissime offerte sulla tecnologia - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHBrZE82WGdvSGtFdzFocXBWRkFLM0ppV3ptRlBxRTM5RkdpWFR5R3NaY1NoLV90dFp5cmZEVHRpeG1kUGFzS0Iydi15SUtwTFB5dWVvUnBaclBSUDZ3UVQ1T1FaVm1tVFpVOTRRZ3had2xTbU8tczZTdXhmbExNN0hiWU1WMjAyelVkV1hmbHlJeEJhUDQwVVhUblVyT3hmenNFR3BEMkdkTGIzbk5iZmhxSHdyTHhYNE5wakRBczFPUQ?oc=5",
+      "data": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Black Friday Gran Finale MediaWorld: offerte su Nintendo Switch 2, Meta Quest 3S, accessori gaming e tanti altri prodotti tech - Hardware Upgrade",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZV80TzRiU2dsb0pQU2R6UC1yd1hTOEc2U1UtUUtyZllaVHdjZzhpRkhWQThkOGxnbG4zai1rS2tQZUhGNEtVYzdsWnI0a1hYZkliRGIzbDlseExLQXdzdUExal9ibEhpS3VyVVZLdUc3d3BzQzRwanVMdW1aYUIwNFBsZGJxUFFWU2xhbm5sd3hJcnhUeWt1WTJRb3NUQWdxczhJSGpoX0ZuRkFOamkyVFlsSzlCX2gzektOSTBEVXo3S2szRDRIVTE3ZDFQMXJOelIxbUJkWmQ4NHFpa1BzZzBhdVRKbXRvQWlLNFlMN0VQalJKalM4dTJWZTMycEF2N0RROWl1QQ?oc=5",
+      "data": "Wed, 25 Nov 2026 10:08:57 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Occhiali AI Meta: sconti da €262 a €339 da MediaWorld per il Black Friday - IschitellaGargano.com",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcEllMW9uYXQ2bnQwY0hXSVJmQmZ6RHl4SkpJUDJKTC1WdXJiRFpMcXQxRlo4Rld1YzhPVUVNWUJSb2N0SXdlVzVUdHJlV3RVNHJ4ZXpETmcyc2FvRUNiVUF4cDBQMGgydEJJOThzM2FtbkdtQUlCbEVLUWpyLUl4aw?oc=5",
+      "data": "Tue, 24 Nov 2026 11:12:08 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "MediaWorld, il Gran Finale Black Friday: 5 offerte tech imperdibili - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3kteFExOHU0cFFnWmhRSElHRmVEQjN0enhUYzhIdjRIekdGUXN4LUtEd3lTQlh0T3Y2VV9xUnM3TnQ4WGZCZ0xOVFVjVEM2OVBRMnNXa2ExSWt3d3J2bTh4UWJ0Z3QxNDlFSHVvYWJ5QTA5R08yNVFnMlpZM2ZuSEpWbHllZnlPdE1iWlQ2MVRVaUQ1UVh1SE9VNnI5Mnd2YThNaEpXMUhyUGVQaHY3NHFsTlE3dDg?oc=5",
+      "data": "Wed, 25 Nov 2026 17:35:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Cyber Monday MediaWorld: oggi consegna gratuita su tutto e maxi sconti tech fino a mezzanotte - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTGRnZ0h4UV91NXgzaFFMckZVVUJlcDFJeFRvc2F1em1zRmR2a2drbThkMUp2SUN6SEl0SlhQenRrZUFkRjNpYnBzQ3h4dzJFQmpqbTFiTzBTa2NyVDJHT3l5ZWRITVN1eEhYNm1jT2hSb2dFRVh4cVRtVzU5R0JTMWh6d3NfX2pBR0h5Qk10eUp1eVo2UlN3dWZxbVJHZnptOHNiUkNlY0xqTGRSYVF2UDZmXzVVWEtwT2tURW9NRQ?oc=5",
+      "data": "Mon, 30 Nov 2026 09:33:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
       "titolo": "iPhone Air: offerta MediaWorld sul modello 256GB, controlla il prezzo in negozio - IschitellaGargano.com",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzVwc3VndUxUV09mRHJjUGlBSDVJcm5rejJfN2NDOEVWZjYwSUN6bVg5R2F0VHJLWXhQOF92WFZodTFIRWFtYllBZVNiSjdLdUk4MExpUTJ3Y0NKMUh3MzI4UkZ6Z3BnanVFRTJmVjZoVHlBSHZicWcza21udkgzVTdB?oc=5",
       "data": "Wed, 25 Nov 2026 14:24:38 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "MediaWorld copia ad Amazon: stesso sconto Black Friday per questa Fire TV Stick - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1U1dncwc19pSVlQMDUwcnpqdUxrZ01rZVhVUFhHcHZMcGs3dk9ZZ2taYUFtYWVZMEZwRUloTkhaSW9YbHk0RHR1WGJRNmtJakljMk95Z3FIWi1scW91dVlPTTdlaUdRT0l1YUpMelFIaDB4OWowbU9jaUplaTY2a0EwbGRQX3VVM1hweWRR?oc=5",
+      "data": "Fri, 27 Nov 2026 08:50:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Fire TV Stick HD 2026: MediaWorld la vende a 25,49 € - IschitellaGargano.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUJsS09GMlREQVFUZUgzWm1ielcxOXRjdVBNTUVBdE5hT2ZwUnEweXQyRDNueTlONmF3a09iYUZPQXJ3QTBUUnVJR1g1UEJsbWgtelF2MmhRZHhYODkwbjRQZHd1UEdTcl9oQlJ2VlJtRTdfYTFDWVFwVjFNbFg2aWJfeGtIdUU?oc=5",
+      "data": "Fri, 27 Nov 2026 11:22:32 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "MediaWorld: le offerte Black Friday 2026 sugli smartphone - IschitellaGargano.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1BrLVJFcXFyWnVNbzdLVUdGTEptS0NNcVRVTWltNW41elM0U0pMQkhxaGxNX05SNVA4VlI5VXhXZTVza0ZSclBaOEN6YXQ0LWZjSUJDcUE3NzhJWmc0VjdGcFpIWWo5NGtieW9pTm8zdFEzWFRZWk8yRVV1elhVTlVvRTF4anVlUVVTYlN1UEpndw?oc=5",
+      "data": "Fri, 27 Nov 2026 09:50:42 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "MediaWorld: Gran Finale del Black Friday, offerte su LEGO e tecnologia - IschitellaGargano.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGFhR0VEQm5IVG02ZnQxbExDVTFNS0JqRlcxTmhyZjYxTnNGQl9MQnNLRDJIS1Y3MHNSZy1Sc3V3eHRITV9NV2xVSFFqNlJkTWNYWmNpU3FSNHlENnlYSXUwR1ZQeGRqNWQxQTR6T21EbjF6azNrbmdYNXFIbFRRVU5wLXlNOHdkZHZPZmMtUWlteVhZaWR6VFRjejhTd2EtVWc?oc=5",
+      "data": "Wed, 25 Nov 2026 18:11:41 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Black Friday 2026: quando iniziano e quando finiscono gli sconti - la Repubblica",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVUtRRDAyQ3h1R3JZaEh6VnhGb1FPb3hFSDRoc2I2LTF6eUJPZ245SUZPY1FrQXBSaXdaMWRlSjZlUVo0LUF0QS1BSFkxMlR1NUdpUnE3VlJBZDYwWlE2dlJmWjc3S01Ram1vbEdjenR5QTF0dmE2SmJJUWtMTXRSYk56SzFPSE9UdG9xMGx0bXFMSTI1VUxTN3RobmlmVXUzU3N0VzQyZzNBUkdDZFh4S0laQjhta1VEUnRpUVAyNk5BQUJPY3JmQzNRRW11SXU1aEJiUFZYOA?oc=5",
+      "data": "Wed, 25 Nov 2026 10:03:12 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -471,15 +1143,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Ultimo atto del Black Friday MediaWorld: maxi offerte su tech e casa fino a fine mese - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS1dLWGxYSkcteW50aEdRUmZrRmRpb1l4Z3R1a19rTFh4LTQ2aWJuSGdsTFkyNEJmY2tiS2tCVldkQzZhbTZ5d3pKd2txNE1iNnJMUWszR3pUSllmWlhQT2FkLTI4UVJrcDhmdEppZFJRZlVFVHBiQjM5clZSNThDbzdGUll3cW1DRDJJRFFmekV0M0hlUTczaWFZSk1Fd210VV9TYU4xZ01kUHhjOE1SWWhsYWs?oc=5",
-      "data": "Wed, 25 Nov 2026 08:34:00 GMT"
+      "titolo": "Black Friday 2026, da Mediaworld a Unieuro: quando inizia, quanto dura e quando finisce - Sky TG24",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUdCVTRHUFdTQ1UzTURvYjdYeHhGcklXNFB5bVVsLVdQS0xoZnMzNUZpMm16c2pyOGo5Ty1FR0diQ09aMTh0ZkZncnEzaExEczkyZTNtMGQ2dWwwOWxtd05GdktrQktUU1JVUnZaTG83MDFlODE5b2JVTEhhVHYtdDFhc1pkT00talIyUHhlcHl3TS1hYTNXOVdfYzZKNGdlTGc?oc=5",
+      "data": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Fire TV Stick HD 2026: MediaWorld la vende a 25,49 € - IschitellaGargano.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUJsS09GMlREQVFUZUgzWm1ielcxOXRjdVBNTUVBdE5hT2ZwUnEweXQyRDNueTlONmF3a09iYUZPQXJ3QTBUUnVJR1g1UEJsbWgtelF2MmhRZHhYODkwbjRQZHd1UEdTcl9oQlJ2VlJtRTdfYTFDWVFwVjFNbFg2aWJfeGtIdUU?oc=5",
-      "data": "Fri, 27 Nov 2026 11:22:32 GMT"
+      "titolo": "MediaWorld lancia le offerte del Gran Finale di Black Friday con tantissimi sconti sulla tecnologia - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPalp0WXoyaFZIRVNEcVFpLWdNWHF3OUJpZHR2ZWxhcFVzR1VQQUlsenExTWE0aDNZOEpqcW5YbG9NYVZOeGRKOWkxV0h1ODZrT0ljaDFWYk5HNXVDZlppSEF2UE1sWFZpbVVaNWhaUEZ4TEUwQlJkZjQ2ZlZpcHNNd0VlWU9WSWZsUHFGalRiYUswMGd4ZnlxUkZ6Yw?oc=5",
+      "data": "Wed, 25 Nov 2026 13:56:34 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -495,9 +1167,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Lenovo Days su MediaWorld: 5 offerte tech riservate ai soli iscritti MW CLUB - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjk5MlBJNUFfU3BFMEVKYUJFTHVyWkRFS1dVcGNldWxKZEdOSlZnekZZVlZrUGlUaktTTnhFSjdJazgxOWRnWGNZOHhXcWVmTjNxMS15NTVGTUhQTmdPb1FzVkVNM3lIWlAwUXpJQWNiaGU1Wm94ck81QXIxU3JGM1VDUW10aFJFWXBhMF90dVlsZnlWanlVNVBiT1VUSmFVVlBzczItMXM?oc=5",
-      "data": "Wed, 25 Nov 2026 09:50:00 GMT"
+      "titolo": "Ultimo atto del Black Friday MediaWorld: maxi offerte su tech e casa fino a fine mese - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS1dLWGxYSkcteW50aEdRUmZrRmRpb1l4Z3R1a19rTFh4LTQ2aWJuSGdsTFkyNEJmY2tiS2tCVldkQzZhbTZ5d3pKd2txNE1iNnJMUWszR3pUSllmWlhQT2FkLTI4UVJrcDhmdEppZFJRZlVFVHBiQjM5clZSNThDbzdGUll3cW1DRDJJRFFmekV0M0hlUTczaWFZSk1Fd210VV9TYU4xZ01kUHhjOE1SWWhsYWs?oc=5",
+      "data": "Wed, 25 Nov 2026 08:34:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "HONOR Magic8 Lite a 379€ da MediaWorld: batteria enorme da 7.500 mAh, 512GB e fotocamera da 108MP - Hardware Upgrade",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSG5vZ2xRd2N4UU5aVzJyTlNNeTMweTRXQ1Zlb1NHLVRfOEVMTW0wWmNpbEFNazBITWY4dXFpajJwV3F2c2o4b2hZX3FQdUJDa2oxYV9oaVluMlZ0eDJ2eXlLdFFza2ItMU5wSDJ5VFpMVUpZUWJ4bXVudnJMZU5UU0ROdUlXVU0xdWd0SUhNTy1mdEgyenNrSHZXbWZjbldGU0UtZzVmUDhtRVlWck9Cb3lPSkM4RlB1N0pOZmNaZmVLM3lEbVpPb2F2bmNTbFk5QlVWMWo3NGdGT1ZnMVE?oc=5",
+      "data": "Wed, 25 Nov 2026 09:24:56 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -507,9 +1185,9 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "I Lenovo Days con sconti fino a 340€ sono una ghiotta occasione - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObm4tMUdQOWx1N1ViQUhZc09BVWJHSEFJNG1PdHI1YVl1R0xCbko2dmZ1anB5d0Q5WWg1dmtzRHpnRVJDUVRlX19uV20tOFc1VUE2NndFQ1pJSGlVYzMtUVlzQThtTHp0V08tRExxYnJxc3M2d2VQZEFSTVQ0NFItZDdTbXVvN3ZLYjhWcGdn?oc=5",
-      "data": "Wed, 25 Nov 2026 09:15:00 GMT"
+      "titolo": "Volantino MediaWorld al 19 novembre: Galaxy A57, TV OLED e Dyson in offerta - SmartWorld",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa3JiTmdqNVFBdk5rT2ZUOHoyNVNDZFo5NFlkdGxXZkdtVG5GZnFzTHBOa0FUZ1MtU0hCRUp5dE5uaF91M2lELThYTnpUWXV5aXdLN0N1WFZMZGFUZmRlQVo1TjY4eGJEVlN1UkZabnFpaHJFbzd0SFNOLXhTNDNHTHBMX0ZXeE5Y?oc=5",
+      "data": "Thu, 12 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -519,9 +1197,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Volantino MediaWorld al 19 novembre: Galaxy A57, TV OLED e Dyson in offerta - SmartWorld",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa3JiTmdqNVFBdk5rT2ZUOHoyNVNDZFo5NFlkdGxXZkdtVG5GZnFzTHBOa0FUZ1MtU0hCRUp5dE5uaF91M2lELThYTnpUWXV5aXdLN0N1WFZMZGFUZmRlQVo1TjY4eGJEVlN1UkZabnFpaHJFbzd0SFNOLXhTNDNHTHBMX0ZXeE5Y?oc=5",
-      "data": "Thu, 12 Nov 2026 08:00:00 GMT"
+      "titolo": "Lenovo Days su MediaWorld: 5 offerte tech riservate ai soli iscritti MW CLUB - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjk5MlBJNUFfU3BFMEVKYUJFTHVyWkRFS1dVcGNldWxKZEdOSlZnekZZVlZrUGlUaktTTnhFSjdJazgxOWRnWGNZOHhXcWVmTjNxMS15NTVGTUhQTmdPb1FzVkVNM3lIWlAwUXpJQWNiaGU1Wm94ck81QXIxU3JGM1VDUW10aFJFWXBhMF90dVlsZnlWanlVNVBiT1VUSmFVVlBzczItMXM?oc=5",
+      "data": "Wed, 25 Nov 2026 09:50:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "I Lenovo Days con sconti fino a 340€ sono una ghiotta occasione - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObm4tMUdQOWx1N1ViQUhZc09BVWJHSEFJNG1PdHI1YVl1R0xCbko2dmZ1anB5d0Q5WWg1dmtzRHpnRVJDUVRlX19uV20tOFc1VUE2NndFQ1pJSGlVYzMtUVlzQThtTHp0V08tRExxYnJxc3M2d2VQZEFSTVQ0NFItZDdTbXVvN3ZLYjhWcGdn?oc=5",
+      "data": "Wed, 25 Nov 2026 09:15:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -567,12 +1251,6 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Black Friday MediaWorld: tutti gli occhiali AI Meta in sconto! - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjZsdmhMYjJ2NTRqTDljWXBHVVh3T3hTemRIOEU1c2JxY2gwTVgzam9YTXhZQ2ROWkdHTy1IZko5Z1hMbXRtQjJYdVVtNVFSQlpDekZlZVdNWkpnVFhpU2drMjhadzhYQU4teWwybnlRWGNoVEpUTmk3d3cxU29WcVlOc29BZXRVc0ZGVUV1ek1aVFJy?oc=5",
-      "data": "Tue, 24 Nov 2026 09:38:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "MediaWorld 35esimo anniversario: risposta al Prime Day Amazon su giochi PS5 e non solo - Everyeye.it",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSFcxbjZqYm9HLUpoV2xSZjFZZkpsWTZReGVfSnpNcjVvckN5U0FXT3FPZjdOdXhYUXpXNUxhUUJTcjlmTnRsWl85UWpHWWxpb0JOTDFtaUpyb1VDVExuTmZtbTRLamY2YUpfRkJyanpTbENhNl9IZVpadnljcTVYTUFtb3F0UW1NdXVranNJSDBJTDY4dzBEMFltbzZBWXFaTEdCbll2ZUpMMnNkcndSMUxJYUVmOEhRTFI5WVNB?oc=5",
       "data": "Tue, 06 Oct 2026 07:00:00 GMT"
@@ -585,9 +1263,9 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "PC Desktop gaming con RTX 5070, Core i9, 32GB di RAM e SSD da 2TB: il NITROPC Extremo scende di 350€ da MediaWorld - Hardware Upgrade",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkcwa3hiX2V5ZkdGU1A0WXNMNWc0SHdZRUNYTXRUU05BQ1hUX0FGZ0RaeW8tODZWWlc0WTdGTFdtaFRzUnR4RGdLM1A5bjRoYXJ4R1JFdHplemRlNVRSeGVQRmdHOVd0MXNUUWV3MmVYNUVFOGNKa3dLYkFYT3BTZUdoMUdXQTZXOEtVM21ubm9ERXNTZ1NtVU1NS0hpc19zS25KYlZZTURMTnNvamxfZHN1MVJWRFZ0cnQ0Ql9TOFRVdGthcVRLYnRSMWJzbGVxWkYtemtOWVNrZUpDRjI0Q3dxTDlUVFVJWUNVd3hrMnJTUQ?oc=5",
-      "data": "Wed, 25 Nov 2026 09:25:02 GMT"
+      "titolo": "Black Friday MediaWorld: tutti gli occhiali AI Meta in sconto! - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjZsdmhMYjJ2NTRqTDljWXBHVVh3T3hTemRIOEU1c2JxY2gwTVgzam9YTXhZQ2ROWkdHTy1IZko5Z1hMbXRtQjJYdVVtNVFSQlpDekZlZVdNWkpnVFhpU2drMjhadzhYQU4teWwybnlRWGNoVEpUTmk3d3cxU29WcVlOc29BZXRVc0ZGVUV1ek1aVFJy?oc=5",
+      "data": "Tue, 24 Nov 2026 09:38:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -597,15 +1275,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Black Friday 2026: sconti, Cyber Monday, iniziative - The Watcher Post",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU9KSkRhTlNVS1FKRmxkLXpZNy0yTlFrc3hxNXJWNGVqazRwZzFtajZiUzY2dEt2ZjZpRjdpTlliaHUwMXNVQ1VGZmpxU0dsTFlibUdoallKWUJiWVgtU2xoeHpWQjlyMWZUWUFpekJ6VzFMOXIwUTUxR1YtRzVQQ2FOcGZBakdQZ1RsXy1GOWRFTUlSdjRPMmx6emdwV2thc3Zyam5xem9GWklnSU5FMWNiSnM?oc=5",
-      "data": "Wed, 25 Nov 2026 14:43:18 GMT"
+      "titolo": "Da MediaWorld hanno preso il via le MAXXI offerte del Black Friday - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzZTTnRUMFRXUTI3d0pFRHBnZjdrTXZQNTZMUmE4SkhYWFJDaEFwS2lRYVBXRFpRQTIwOEtabnNFNWlwT0ppNTFnRmtvejlMT3dsTThUbkFlTktzeHhHbE9jd2QtYUhPN3JjTGQ4WkFWM3luTFFXQWxGZWp4LUMxMm1Gb1d3NnI2YWJRV0lnV29VR1ZzYlhHcVY0N3dNTDg?oc=5",
+      "data": "Fri, 30 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "iPhone Air 256GB a 799€ su MediaWorld: sconto del 40% sul prezzo di listino - TuttoTech.net",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONk45UjY2VXBLem9VSk5aaUFreFlhV05qRFJueXE4a1BkX3A4WkxqVVdySGZwY01BbEFoOFRaQy1zT01vdDRhdE9RSnR6anoyaUlOWEtXRUFGQmpGRlQzN2xPOHZhVWdjZnk4ckQ4UWtMNE4yOWdpcTVGY04zN1JIcWRxZmRDc2Z6ZkpNTVl3OUJnVE1mTTNvTU5uLXJhVGRFWDIxXzB1MHl4UHE3eEh6UjB3bjB0VkV4MWk1dg?oc=5",
-      "data": "Wed, 25 Nov 2026 13:08:02 GMT"
+      "titolo": "PC Desktop gaming con RTX 5070, Core i9, 32GB di RAM e SSD da 2TB: il NITROPC Extremo scende di 350€ da MediaWorld - Hardware Upgrade",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkcwa3hiX2V5ZkdGU1A0WXNMNWc0SHdZRUNYTXRUU05BQ1hUX0FGZ0RaeW8tODZWWlc0WTdGTFdtaFRzUnR4RGdLM1A5bjRoYXJ4R1JFdHplemRlNVRSeGVQRmdHOVd0MXNUUWV3MmVYNUVFOGNKa3dLYkFYT3BTZUdoMUdXQTZXOEtVM21ubm9ERXNTZ1NtVU1NS0hpc19zS25KYlZZTURMTnNvamxfZHN1MVJWRFZ0cnQ0Ql9TOFRVdGthcVRLYnRSMWJzbGVxWkYtemtOWVNrZUpDRjI0Q3dxTDlUVFVJWUNVd3hrMnJTUQ?oc=5",
+      "data": "Wed, 25 Nov 2026 09:25:02 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -615,9 +1293,9 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Natale 2026 in casa: su MediaWorld arrivano alberi, luci e addobbi a prezzi promozionali - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHVqR21ZRy1fVmVGVG14WWhxb29Eb1NHSEpkaXd2ekYwdW13VUljZ3F2cFRtMFNQX2liU3RoVDJ1RWxQb3FXbEE4NWZ0ZXhYVmFsdnk5QnRoOWw0OHZhSWloSWZGTmhXbE1FTWc0eGZhLXJMR1VQNXkzMjNvVFQ2SFVqZ192b1gybEswbnRaV0ZRbnNMRnlGX1VkSHQxcHowMU52ekhQN0RKN0RwZWNSYzVlUTdIWDQ?oc=5",
-      "data": "Wed, 25 Nov 2026 10:51:00 GMT"
+      "titolo": "MediaWorld lancia il Black Friday 2026 sfidando Amazon: i migliori sconti - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUgwTkZzNm9iVTVBRmJ3ZFNfMEVGOE1GWVdtbkYydVZMSmVMM0pFQVAwLUw1NVAxbU1lelI3TUpvX0lzMzlQVEdlSGRvdTZFaXBiVFB4NzZMcjhkazh4VVlDbzJjRUhiQ2VqdVk4Q3hjTUtYeEpkNVV0OERQTkI1Mnd2M3FyM01PeWQ4Ti14NGl6blVFUFJVVmV3Z0N3VFdReVJkbGZzSnp4Z3ZWSFhvcw?oc=5",
+      "data": "Sat, 31 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -627,27 +1305,33 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Da MediaWorld hanno preso il via le MAXXI offerte del Black Friday - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzZTTnRUMFRXUTI3d0pFRHBnZjdrTXZQNTZMUmE4SkhYWFJDaEFwS2lRYVBXRFpRQTIwOEtabnNFNWlwT0ppNTFnRmtvejlMT3dsTThUbkFlTktzeHhHbE9jd2QtYUhPN3JjTGQ4WkFWM3luTFFXQWxGZWp4LUMxMm1Gb1d3NnI2YWJRV0lnV29VR1ZzYlhHcVY0N3dNTDg?oc=5",
-      "data": "Fri, 30 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "MediaWorld lancia il Black Friday 2026 sfidando Amazon: i migliori sconti - Everyeye.it",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUgwTkZzNm9iVTVBRmJ3ZFNfMEVGOE1GWVdtbkYydVZMSmVMM0pFQVAwLUw1NVAxbU1lelI3TUpvX0lzMzlQVEdlSGRvdTZFaXBiVFB4NzZMcjhkazh4VVlDbzJjRUhiQ2VqdVk4Q3hjTUtYeEpkNVV0OERQTkI1Mnd2M3FyM01PeWQ4Ti14NGl6blVFUFJVVmV3Z0N3VFdReVJkbGZzSnp4Z3ZWSFhvcw?oc=5",
-      "data": "Sat, 31 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "Il Black Friday non basta! MediaWorld elimina l'IVA e lancia una valanga di sconti con MW Club - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd05wS2pWOWRsa3FTaVFVaXZJamQzcG14SGNDTEp0Z0FHSjM4R1d2aW41LW9WRE8zREl3dzlkRzJ1UDlIRTU0Wm5CeG5xUmJ5ZlBOa2JSUjRURk9kNnpIY0VmMEpBcVVzYnNkaHMzSDhtdjNTOURZaUdDODNYSThXdVpfX3B2MUg4VHVhTGdtTG1DaDVXRVJpM1FfSG43eE5MYjdYZ2dIai1JOXVEbTE3UnRUWW0yNFRJYVFta0tPOA?oc=5",
       "data": "Fri, 20 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
+      "titolo": "Black Friday 2026: sconti, Cyber Monday, iniziative - The Watcher Post",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU9KSkRhTlNVS1FKRmxkLXpZNy0yTlFrc3hxNXJWNGVqazRwZzFtajZiUzY2dEt2ZjZpRjdpTlliaHUwMXNVQ1VGZmpxU0dsTFlibUdoallKWUJiWVgtU2xoeHpWQjlyMWZUWUFpekJ6VzFMOXIwUTUxR1YtRzVQQ2FOcGZBakdQZ1RsXy1GOWRFTUlSdjRPMmx6emdwV2thc3Zyam5xem9GWklnSU5FMWNiSnM?oc=5",
+      "data": "Wed, 25 Nov 2026 14:43:18 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
       "titolo": "Volantino MediaWorld all'11 novembre: il Black Friday è iniziato! - SmartWorld",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaHd0RVpxUW5qNXk5TUdTb01SNVRsM1hyb0N3SUZ4R2p2c1lLVnhGdDZneVVLMWt2eVdGaVgxSWRPT0lST3lIV0VSaUN3Mm82TmNMU192S0F2YkhRLTY5MkZxWFpsS2pxblVMSkVmUFlOdk9PMWVDUWFUUkNRQ0tsQkJqOFRsTlZwbmc?oc=5",
       "data": "Fri, 30 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "iPhone Air 256GB a 799€ su MediaWorld: sconto del 40% sul prezzo di listino - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONk45UjY2VXBLem9VSk5aaUFreFlhV05qRFJueXE4a1BkX3A4WkxqVVdySGZwY01BbEFoOFRaQy1zT01vdDRhdE9RSnR6anoyaUlOWEtXRUFGQmpGRlQzN2xPOHZhVWdjZnk4ckQ4UWtMNE4yOWdpcTVGY04zN1JIcWRxZmRDc2Z6ZkpNTVl3OUJnVE1mTTNvTU5uLXJhVGRFWDIxXzB1MHl4UHE3eEh6UjB3bjB0VkV4MWk1dg?oc=5",
+      "data": "Wed, 25 Nov 2026 13:08:02 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Samsung Galaxy S26 Ultra, oltre 550€ di sconto al Single's Days di MediaWorld - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDVmTm9TWDNFdDk4dHRHMWlCRjhiQ2lTRTlab3hyS3RJQWtYMjBxb0JwSnBEdF9lSVZCY1B6NWxyamQwTDFkdlRuMmoxVVJ2ZXBuUGJlWTlVRGpYMVV0VktUdGtwZWwwZEhsWnRQVy1SVk9iOVNMNGdyTVJUWk5tVFBhVGlGbU8xZURIRVZOX0ZwUDk3U19pdEhQLVNUWkxJ?oc=5",
+      "data": "Wed, 11 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -663,9 +1347,9 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Samsung Galaxy S26 Ultra, oltre 550€ di sconto al Single's Days di MediaWorld - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDVmTm9TWDNFdDk4dHRHMWlCRjhiQ2lTRTlab3hyS3RJQWtYMjBxb0JwSnBEdF9lSVZCY1B6NWxyamQwTDFkdlRuMmoxVVJ2ZXBuUGJlWTlVRGpYMVV0VktUdGtwZWwwZEhsWnRQVy1SVk9iOVNMNGdyTVJUWk5tVFBhVGlGbU8xZURIRVZOX0ZwUDk3U19pdEhQLVNUWkxJ?oc=5",
-      "data": "Wed, 11 Nov 2026 08:00:00 GMT"
+      "titolo": "Natale 2026 in casa: su MediaWorld arrivano alberi, luci e addobbi a prezzi promozionali - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHVqR21ZRy1fVmVGVG14WWhxb29Eb1NHSEpkaXd2ekYwdW13VUljZ3F2cFRtMFNQX2liU3RoVDJ1RWxQb3FXbEE4NWZ0ZXhYVmFsdnk5QnRoOWw0OHZhSWloSWZGTmhXbE1FTWc0eGZhLXJMR1VQNXkzMjNvVFQ2SFVqZ192b1gybEswbnRaV0ZRbnNMRnlGX1VkSHQxcHowMU52ekhQN0RKN0RwZWNSYzVlUTdIWDQ?oc=5",
+      "data": "Wed, 25 Nov 2026 10:51:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -681,12 +1365,6 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "MediaWorld compie 35 anni e attiva le nuove offerte volantino: smartphone, smartwatch e Tv in offerta - Corriere della Sera",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQWXR0M2FiZXRVVnVydUlubUdGSUNhYnRxYWdfMjRFeWhmZ3I0T0NpX3gzRFRpeGJBMXZIcVNRTmthRkd2cXp5N3JRNXBjUzBudFlSMUR5eVpCVENtUG9oV21CazN2dXZWT2c5eV80LV83Ymo5LXV2cU9JRS16Q1F0b2dtaVUteUIyZmZUWlZydW01NnhYTW93VjcyS0JDdW9NUk9GT25WaGE5emdna0RGbDFKOE5tbUFxRk9WWEs4eDB0ZE10Mnh0NmhoQUNSeHZxN2ZxTDh6Ynp3RHI4ZUoxd3VPNVd2dHdxNHhBcVRNeElleGwyVzZRc2Q1aThfZWZ3T3ZxRjJsRnI5RGZFeENjV0RlajByNWR1OG9VYkNfbnJZOWhpbEZlMjVzcFdGbFNacjZZQzJFQdIBvAJBVV95cUxQbHBudzU4TWwyLUgxZnhPRjdLODRfQUFtdUtiOUJKaEtzd0JfdUMyT0VvMUhjWDd0ODgxMkNDVlJkdzRpU28zaUszMld1NXhHdnBZYkxtMFlQek9mdDJmb3FfWElucWN3eFVpdlU2Y2N4anhQTU8tR3pGNmcwMVU0OG1IUWk1UlJ3VFNOY1FXWGNpWUYxclJ4MzJHMHlOMzFERVlEZEtJTlhJVGFXZW41QmlUWmtVUEx4emthMEg1czJvNDR1bUpOX3VldFJDQXFTbEFHRy1vdXpfYWZuR2NPNFZZOVJ2d2VoN2s0aGZ6bWlyR0ZkU2dBRmNWYk5sQ1h2dHhKckhCMVZtTWJNOEQwajhvRHI3ekhSWmpUNnpmbHZ4UW1pTFlmRnc1ZGw2R0lWUWVkX0cwQktYdjJN?oc=5",
-      "data": "Wed, 23 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "Vuoi fare affari? Queste sono le migliori offerte del Single's Day MediaWorld - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkluX0dRY0lwTEh5RUdjajRvb0xIMWRVbmJ3YWhpQ0lyb0pkTUFmbnhyMnRwT2ppTXBuQk9TR21ZMUFSa2o2MjRhRmMwM013TTZURWpwQXVONldrTmJLdGJ4eXVsT1BwTWc5S2NRVnRNbGs5c3hielV6aDJRLW1IVmR4VkZ4dEM5amdBYkJpMktUQUN2d3dma0ZfNHRZN19KVkY0MWs5bDg?oc=5",
       "data": "Wed, 11 Nov 2026 08:00:00 GMT"
@@ -696,6 +1374,12 @@
       "titolo": "Da MediaWorld via al No IVA sulla migliore tecnologia fino al 22 novembre - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQWRlNGF3d05ZVmZzV3BWUlpTT29oS2k1aDdYcnk1LWdvVzJKaEU3aW40Um83V3U2ckpvRGI4YXN5eFNnbUdHcUw4anFVM0U5VzhzdHA3QjFUSFo2SzBIRU1IcHRxcWhwMXNLMlBELXJxTUJjR1dTMVh0dVZ2alpJN29rOTdaUTcxWE9BSm9DTzQ?oc=5",
       "data": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "MediaWorld compie 35 anni e attiva le nuove offerte volantino: smartphone, smartwatch e Tv in offerta - Corriere della Sera",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQWXR0M2FiZXRVVnVydUlubUdGSUNhYnRxYWdfMjRFeWhmZ3I0T0NpX3gzRFRpeGJBMXZIcVNRTmthRkd2cXp5N3JRNXBjUzBudFlSMUR5eVpCVENtUG9oV21CazN2dXZWT2c5eV80LV83Ymo5LXV2cU9JRS16Q1F0b2dtaVUteUIyZmZUWlZydW01NnhYTW93VjcyS0JDdW9NUk9GT25WaGE5emdna0RGbDFKOE5tbUFxRk9WWEs4eDB0ZE10Mnh0NmhoQUNSeHZxN2ZxTDh6Ynp3RHI4ZUoxd3VPNVd2dHdxNHhBcVRNeElleGwyVzZRc2Q1aThfZWZ3T3ZxRjJsRnI5RGZFeENjV0RlajByNWR1OG9VYkNfbnJZOWhpbEZlMjVzcFdGbFNacjZZQzJFQdIBvAJBVV95cUxQbHBudzU4TWwyLUgxZnhPRjdLODRfQUFtdUtiOUJKaEtzd0JfdUMyT0VvMUhjWDd0ODgxMkNDVlJkdzRpU28zaUszMld1NXhHdnBZYkxtMFlQek9mdDJmb3FfWElucWN3eFVpdlU2Y2N4anhQTU8tR3pGNmcwMVU0OG1IUWk1UlJ3VFNOY1FXWGNpWUYxclJ4MzJHMHlOMzFERVlEZEtJTlhJVGFXZW41QmlUWmtVUEx4emthMEg1czJvNDR1bUpOX3VldFJDQXFTbEFHRy1vdXpfYWZuR2NPNFZZOVJ2d2VoN2s0aGZ6bWlyR0ZkU2dBRmNWYk5sQ1h2dHhKckhCMVZtTWJNOEQwajhvRHI3ekhSWmpUNnpmbHZ4UW1pTFlmRnc1ZGw2R0lWUWVkX0cwQktYdjJN?oc=5",
+      "data": "Wed, 23 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -735,15 +1419,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Samsung Galaxy Z Fold 8 a partire da 1.059€ con Supervalutazione e Sconto MW Club in app - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjUxRUdneW5kZVdUUGVzSWhBWXpJSUo3ZWtxVUxkUVRZRkVRZW9RMTVmQkI3TV9yMnozYVZ2SEFscVRhUVBEd016ckNoNzhaTmNFN0JMeUJRQmZsUVBRVG5vSUE4UUwyRVZlaWFYTVBJZGRlUHN0T1RkUC1rMXBFcTRpOHcxTUJSYW9wRXRheGRHcGh0cEh4WDV3?oc=5",
-      "data": "Mon, 16 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "MediaWorld: NO IVA, sconto del 18,04% su prodotti selezionati per i membri MW Club - IschitellaGargano.com",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52Y05VZTJIbHh2SkVHc1NkZUpBclQ2MFktSWI5V0ZXcE5DdWpvNm5MeVJqSmJrU3pYT0tMRzVRby1kVjMtajFsZ2NHNkRjR3hDWFZJalR6VUJYdzBoeW05cDJoRVY4dUpmWXBydnpxdGhJdEpJ?oc=5",
       "data": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Samsung Galaxy Z Fold 8 a partire da 1.059€ con Supervalutazione e Sconto MW Club in app - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjUxRUdneW5kZVdUUGVzSWhBWXpJSUo3ZWtxVUxkUVRZRkVRZW9RMTVmQkI3TV9yMnozYVZ2SEFscVRhUVBEd016ckNoNzhaTmNFN0JMeUJRQmZsUVBRVG5vSUE4UUwyRVZlaWFYTVBJZGRlUHN0T1RkUC1rMXBFcTRpOHcxTUJSYW9wRXRheGRHcGh0cEh4WDV3?oc=5",
+      "data": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -753,15 +1437,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Le cuffie TOP Sony WH-1000XM6 al minimo storico su MediaWorld, sconto quasi 40% - TuttoTech.net",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaDRXWE9MQ2hueUlUMmdpaGp5X3N0cEZmdW90VmRKQlF3QV9MY3RYTG5kdndRZVNTQW9VM2IwUnZUZXJpSUxiMDZKbkEtemIzWHFtbVNhM2taR1hRNml1c092TXBJSzVOSzVwQnM2QXJFX3FpMTJ0NkJEdTdZd0luWlpFeDZmN2JqQ3JuWjMxb0YtZXdXaXo5RmllUGVHNTZzWVhBMzdnRTNjU3ppREJ5MTFNcXdmS0FwdWlULVB6eV8wQQ?oc=5",
-      "data": "Sat, 07 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "MediaWorld, le offerte dei 35 anni stanno per finire: ecco altre 6 proposte - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0ZOYmY4X2tFYmo1Q3Bid0lBWG94bVoteTVKamJNTEIySkZzU1EwRXRxWHVRRnVaa3pSbXNqUmMzdUxRSFJucWc0NFUxQl9kV0pVaGNZX3VISTZadjIyX0pwX1NadXRyM1RiMW1mMHNxc2lSUkFTZWRUTTJ0dzhxQjZMbmNUSzc0SGc?oc=5",
       "data": "Mon, 28 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Le cuffie TOP Sony WH-1000XM6 al minimo storico su MediaWorld, sconto quasi 40% - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaDRXWE9MQ2hueUlUMmdpaGp5X3N0cEZmdW90VmRKQlF3QV9MY3RYTG5kdndRZVNTQW9VM2IwUnZUZXJpSUxiMDZKbkEtemIzWHFtbVNhM2taR1hRNml1c092TXBJSzVOSzVwQnM2QXJFX3FpMTJ0NkJEdTdZd0luWlpFeDZmN2JqQ3JuWjMxb0YtZXdXaXo5RmllUGVHNTZzWVhBMzdnRTNjU3ppREJ5MTFNcXdmS0FwdWlULVB6eV8wQQ?oc=5",
+      "data": "Sat, 07 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -777,15 +1461,21 @@
     },
     {
       "negozio": "MediaWorld",
+      "titolo": "Da MediaWorld Trade-In e 10 rate a interessi zero sui nuovi iPhone 18 Pro fino al 1° novembre - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnlibXMzdF90d1NZZVlYLUIwVm1JZE9pZ2hHeWV5blJ4czFfNkJpN2ZzYndTQ2FZQ3JiSC10MGItRGs3Nk5pZktpTTZLQjk5Y3BPaVYtYjV3WW9Hb1g1WWxQQlM5SHl4cGVQTnI1NFZEcWJYdEczcTJPVnhOc054dmJTWTdMUEJvREpsQm5XNGxOVzZjU0E?oc=5",
+      "data": "Mon, 26 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
       "titolo": "Amazon non ha il monopolio delle offerte: MediaWorld sorprende con questo robot - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN1BHSXJaaXB6Z19wTUJyUENERjVZYVA4WmNkQkFMZFI4WkZfOEJwNTdxLU5uTVBqNVl0T2lvZEkzVlpzTTl3Vzd5VzUzcXBtemdxdkRCVXI1RS1KTFExR2FhTlpTWHptOU5Zcjk5c2NsSUNldXM1NTB6OU9UY2hqcXF2NWRuYmFSeV9kWEp2WHY3OTZGV3Z0Y053?oc=5",
       "data": "Mon, 09 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Da MediaWorld Trade-In e 10 rate a interessi zero sui nuovi iPhone 18 Pro fino al 1° novembre - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnlibXMzdF90d1NZZVlYLUIwVm1JZE9pZ2hHeWV5blJ4czFfNkJpN2ZzYndTQ2FZQ3JiSC10MGItRGs3Nk5pZktpTTZLQjk5Y3BPaVYtYjV3WW9Hb1g1WWxQQlM5SHl4cGVQTnI1NFZEcWJYdEczcTJPVnhOc054dmJTWTdMUEJvREpsQm5XNGxOVzZjU0E?oc=5",
-      "data": "Mon, 26 Oct 2026 07:00:00 GMT"
+      "titolo": "MediaWorld App Days: arriva lo sconto del 15% su migliaia di prodotti, ma il tempo stringe! - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmhMbVdEMW5YZER5S2dWa1FoRFNxRDNsWEZ2ODlvdTJsa1VhZ3ZHc0xZY29Mci1wMlhOX2M4N1pzVmJ6TG5fcEk2TWhEQUJFOUJwN2N6ZmE5YWpxektPSjI5dmFGYlJibmFzY3N3UkNhTm16Z2tHUHdLOGhWWWo1UVBReU5kWExJTHptTEd2ektHV05sM2EzVHJGNzFTbTlyMHFpTm4tLVhOVkNpYk1fa09KeDRXeDFa?oc=5",
+      "data": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -813,15 +1503,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "MediaWorld App Days: arriva lo sconto del 15% su migliaia di prodotti, ma il tempo stringe! - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmhMbVdEMW5YZER5S2dWa1FoRFNxRDNsWEZ2ODlvdTJsa1VhZ3ZHc0xZY29Mci1wMlhOX2M4N1pzVmJ6TG5fcEk2TWhEQUJFOUJwN2N6ZmE5YWpxektPSjI5dmFGYlJibmFzY3N3UkNhTm16Z2tHUHdLOGhWWWo1UVBReU5kWExJTHptTEd2ektHV05sM2EzVHJGNzFTbTlyMHFpTm4tLVhOVkNpYk1fa09KeDRXeDFa?oc=5",
-      "data": "Mon, 16 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "Black Friday MediaWorld, Xiaomi Redmi Pad 2 a 199€: display 2.5K da 11 pollici, 256GB e batteria da 9.000 mAh - Hardware Upgrade",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX3ZqN2l6MW5RUng5VS1BWDBLRHdWN0pDcEVEVDJleTE0cHo0U1ljTmlsUUtCZkp4bFlORmJBNi1FcXUzbTVDZ29rMlNZVG1lMVFqVkJTOW1Hc1JYenktazRnVzRyUFlhLXdkc3hybTNoWVdpZDlXN0lmNjJlTWJHUVdRdEVUamxQTFYtRnNGSF9zd1p4aGJTZ25QMEJOem9rY3FfZGlhbktLRHMzREJDRnhNZ210emMxTnk4TjNwUDdHS0FuOVV6VFJHQU11cDRSS01Hck1sazVkVFVHd2xfUkp3cEJOUkU?oc=5",
       "data": "Tue, 17 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Shopping d’autunno per la smart home: i saldi Ecovacs invadono Unieuro, MediaWorld e la Festa delle Offerte Amazon - Punto Informatico",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMUVWRkNvZHhqWjB4bEoycHhvNFYxUG1HaWl1VEw1cEdHSHRLeVhJRjJ3ZFU2cTFFZnRsRlFKR1Q5MmUxSnBsWVYycTlFLVNhNkNNRGFoRm5uX1pXM0xSOTl1blg0NkltcndqeVp4eUtvWmstUWZwQ2lPbTREUG10cUhKbkVoTXRLT3hKR2Z1M3dXZUsxdjZqUTRIenpPOG9TcXZ0Qzh0cW45V0dRZlRyRlNwTjJ5dHJobHFpT041U0R2N3pSNWlxYXpTVTktb2pNQ3NKcEtiQ3p0cDZqVHc?oc=5",
+      "data": "Tue, 29 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -834,12 +1524,6 @@
       "titolo": "Arriva \"Media Bonus\": sconti fino a 150€ su una vasta selezione di elettrodomestici - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmNzMGctNVl2RVl1cjRoajFOWl9FTjZJRHE5WXFfcncwVEdOTWJtTm1Rd3pkMk9WYkZRdUQ3UG8zZnpuTHVJZFlOekZIcDVRR2doUVgzbTZqSVgxekE5UDV6WV9nNlE1ekdvS1d0ODEwdkJSZGZNVWhQSVFGWmNVUllPZWhieC1QZkZtT1UyR2xLazdsb3IxU09kQThNYmZMY2t1Qkc2eUI4cDVUa3c?oc=5",
       "data": "Fri, 13 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Shopping d’autunno per la smart home: i saldi Ecovacs invadono Unieuro, MediaWorld e la Festa delle Offerte Amazon - Punto Informatico",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMUVWRkNvZHhqWjB4bEoycHhvNFYxUG1HaWl1VEw1cEdHSHRLeVhJRjJ3ZFU2cTFFZnRsRlFKR1Q5MmUxSnBsWVYycTlFLVNhNkNNRGFoRm5uX1pXM0xSOTl1blg0NkltcndqeVp4eUtvWmstUWZwQ2lPbTREUG10cUhKbkVoTXRLT3hKR2Z1M3dXZUsxdjZqUTRIenpPOG9TcXZ0Qzh0cW45V0dRZlRyRlNwTjJ5dHJobHFpT041U0R2N3pSNWlxYXpTVTktb2pNQ3NKcEtiQ3p0cDZqVHc?oc=5",
-      "data": "Tue, 29 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -873,15 +1557,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Fino a 400 euro di gift card con queste offerte MediaWorld: gli sconti migliori su TV, PC e non solo - TuttoTech.net",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmNraWVRTzZUancxZnBrSmZMeFd5MGQzN2NfLXd5RlpmRGx0LVZfRkd2SFQ5anpEVmpUaGpldjdmVUhBdlpzLUZQSHkxXzBTcWNXLVhCRGNrNDZNdS1FYkIwTFozbVdXdUQ3SjRRWXJEeXUzS2xJdG1jTzBQMkI2eENfR1piN3ItdW9vWVJzMnJHODljeHJiX3lvbjQ1QUR3ODR0dlBHMnE0OEgyazZlNnMyNW8xdw?oc=5",
-      "data": "Wed, 10 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "Black Friday: 27 novembre 2026, le offerte spesso partono già nella Black Week - IschitellaGargano.com",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlVzM1d3RlNsX0EzU1I2ZVJVOW5XUGpsbXZkVEhCVkxOd3A3WWs0RnI1UEVpcW5aVnZ6enVXYjN6NmJNcWNjMXRDd3RoUUo1RmpJeUh3MlFxWFpleThYZThfRWlOSkwyckFPSU5ZVDRKc1hWcmtkUVdwdGZhTmt0bEYxSXY2WTQ?oc=5",
       "data": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Fino a 400 euro di gift card con queste offerte MediaWorld: gli sconti migliori su TV, PC e non solo - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmNraWVRTzZUancxZnBrSmZMeFd5MGQzN2NfLXd5RlpmRGx0LVZfRkd2SFQ5anpEVmpUaGpldjdmVUhBdlpzLUZQSHkxXzBTcWNXLVhCRGNrNDZNdS1FYkIwTFozbVdXdUQ3SjRRWXJEeXUzS2xJdG1jTzBQMkI2eENfR1piN3ItdW9vWVJzMnJHODljeHJiX3lvbjQ1QUR3ODR0dlBHMnE0OEgyazZlNnMyNW8xdw?oc=5",
+      "data": "Wed, 10 Jun 2026 07:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
@@ -891,8 +1575,20 @@
     },
     {
       "negozio": "MediaWorld",
+      "titolo": "LG gram 16ZB90S: notebook superleggero a 622,08€ da MediaWorld con il NO IVA - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXRmT1lOYk15b0NYcWJVdWpLZXAtLUNLd0czSW0zQkpvWDNkMktoMzBoS1dkd0g3cExUZ1lGVW02cmtSXzNUUnAyRHp5SFM0T0VkR2ktbXNEbWN6MzlZSF84cmtkMEcwdFYtQXRBU0RDdXhtMXFrUkM0SV9kSkJnaTVidEVpd2xnczdtUG5ZYXFqZkhvV0FXN0pvNUhqUWEzalVzR0RLREZkazdDbVFMUXByc3I0Q2tqaWZvR1pn?oc=5",
+      "data": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
       "titolo": "TV LG OLED da 48 pollici a 544€ su MediaWorld, sconto del 58% sul listino di 1.299€ - TuttoTech.net",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS0xSWkp5SjlVVFBELVVMY0dFSkV0b0s2YjR6aWpYNFlqNjlQSW5vZlpPaDM4ZDl5M19kSWkzelJmWU5NOGN5MmkwLWJQdS1EekZ4RThaaDZIZm1HWDhDeXFuM0RlOEJReG5ldEcxakNwWmJVSm40ZWhBQm9wRjdGa0JlcGZ3cVdHc0JrWTlQa3dKOHBFUXlVWlplSzJvR01QLVJFR29QU0ItWDRLVHZsVUdVci1tQzZJMjVnSlVGU1h4cHowY0M0?oc=5",
+      "data": "Mon, 19 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "MediaWorld",
+      "titolo": "Galaxy Z Fold8 a 1.089€ da MediaWorld con app e supervalutazione usato - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZU9lNlpqdXVMbjBGS3BMSFdSeEZESXg4cFR6NVl5UFJCbk01YXZJZDk0cFg1a2NXbE1kQ2xCSnJTZFZ3OUhwVDBSaGxGOG9ITjFadHFXcG55ejBqYkxhZEtvWHpURVlGUk1kSGphdkVPUkVsejJnYm0wb3h1RVpqZEs5aE5CSkNfVEhHMHVidHQ0UEstMHJ4OXN6T0tEdFk?oc=5",
       "data": "Mon, 19 Oct 2026 07:00:00 GMT"
     },
     {
@@ -903,75 +1599,15 @@
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Galaxy Z Fold8 a 1.089€ da MediaWorld con app e supervalutazione usato - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZU9lNlpqdXVMbjBGS3BMSFdSeEZESXg4cFR6NVl5UFJCbk01YXZJZDk0cFg1a2NXbE1kQ2xCSnJTZFZ3OUhwVDBSaGxGOG9ITjFadHFXcG55ejBqYkxhZEtvWHpURVlGUk1kSGphdkVPUkVsejJnYm0wb3h1RVpqZEs5aE5CSkNfVEhHMHVidHQ0UEstMHJ4OXN6T0tEdFk?oc=5",
-      "data": "Mon, 19 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "Da MediaWorld tornano le offerte Tutto Vero Tasso Zero fino al 29 ottobre - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGh6OFZGLTlmYmtLaldqbkVidmJiVnd0UTE2TmgzOEhBMFQzc2FBRzdXTVFmekFNVWh2OEI0bEg3TVZmOFJValF1SHBPQ2VteUM1dDV3Si1pNktvZ0pUSEV2NGRsejF6dXRHN25uR1V5R3VndHk3OWxFMHFJWnQwM1lfbW96eGlyZHMxTTE3aEtIX1JSelZxVmhUcVRZQms?oc=5",
       "data": "Tue, 20 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "MediaWorld",
-      "titolo": "Bonus Elettrodomestici 2026: fino a 150€ di sconto con il Media Bonus di MediaWorld - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzU0WEswRG54OEJEc2RyWWtnZzRuOV9NODd2c3dOWF9yd2luOWxGbWNnUGhiWGQ1b3dWaE40ajRXN2xkNFdVcTNOT2RfcGRXWV9nRktjTGFOeUZzeFBhNmVxRDZ4T1p5VkpQQ1pXWFQ0eEh3WWU4RVNLdWFhc00wUTh4SzFOSnNlWUk4ZUhEdG1uazRFYU9iSl9GRHY?oc=5",
-      "data": "Fri, 13 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
       "titolo": "Compleanno App di MediaWorld: 15% di sconto extra su tutto il catalogo tech - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObmx6OU1ORkRGX2lRX2QwcHFYRkNNa05Lb3BRc3kyQUdmZUE4ZExfYy1DUkxXdTJoUDZBVlg2b2xRWEtjaFc3M0hUZXJicGVScWdJYVBILUpLTVpZUzlkQnU1RHFFNEVuVDZYS2x0ZVNnRTRfMWFkMFl5Rm1kamQ2RnFkU1pTVlF5VUtCbVNWTUR3cU52WkJOTU9wRU8?oc=5",
       "data": "Mon, 19 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Volantino MediaWorld al 29 ottobre: quasi 90 pagine di offerte! - SmartWorld",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXZZQlNBLUREQWVRT3EyVmtUdkFlSlNSdjVwajVzdmE5WXNzbUZ3ekdTUWU2OFNodnJnMHRWbGdBbm5oMXFsSjFxVWg1SDdIMEFQWEd1eDdkRXdySG9MUzQ4eG9ISHBRM0RKS09feHktZkxfb25HU2IxbU9iY1RvN0NHLXhDNkE?oc=5",
-      "data": "Mon, 19 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Tasso zero e sconti su Tv Oled, notebook e robot aspirapolvere: MediaWorld apre il Black Friday - Corriere della Sera",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNQVl6dHFDSTdmWFN1RlRXNGRqLTlFalZkR3ctUk1xTDU3b1JqOGFSRDdHWFZzVVNSendCejFBQjAtazlyVklYUmw2SzlqamhqMlgwbnRUQmNMV0xaUTdBRFB6bHlXTUFZQnFZTGh4S3VlQkdkd0xNakVVNDVHNG8wUVJyUzJrMTNyYWVhd3VtTl9SZ3d6c09rLW9iZUE3aVFDUWNqcWFyX21sVjZyaW5zNnFMQjVhS2VrbmhCakxVOEE2UHJjM1k3OFJjZG51WHhZWlg1bHpONlZtQTJDaEM4RnhHNWZNQnVyZHVmOEowNDYtWFNNYkg5WldYT0FadnQySURNM1hwWDJ3enU5RDBIc09ONjZWSlZIZERBaXZlbldHUUxlUUZvUTh1OGdpb1NwNUFYeDZxN0UtQTDSAcACQVVfeXFMTUNqSFAzQThzZUZMYl9EZ0tjSy1pYjlETFJidWhqR1dmTDZxS01jSjU5aXpWUU91NGxSZGlySlI5ZmM4bF9OdUpXdjhJQVhXVGkyMTN5QllZOFR0VmJhaVJNaXlnYldiNWZJYUFkY2ZPaTQ2ZUpQdUJDNlJRTE9WSnNkYjhUakxjYWdWVDZmT1ZSUkdCTzBaWnFpNTZjeG81ZjJtQ0hxWkR6MjVMczdEdnZsOXRSMEN5QVRMeGY2amdsWW5qNXBPd2NEaHRBRjJ1eHVOWjRWSlhMOC1nVm1jSHlFYm9SZ2tYVXhvaTVyTmZOZEh4dkNibTNqdGpjbFVHQVY3RlBseDdWZ1FLanRWZ0g4Q3U0WHZ3SWZBSXlCVkZ3M09YbGtHNllqNTM1aWlDZ0hzMEVRZWxzdlRoWlZjVGk?oc=5",
-      "data": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "A Como ha aperto il MediaWorld Lario Xpress - QuiComo",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnRYWXJua0FnMHdZZTRoMm9GdEdYemR6M1kzdnhzUEc5bG1TY0JDU1FYVUdtQmZQWTExWmlCVGtJdjI2MHpRRTNXckVoLWhhc1NkbWl5WVVBZWM4aHhYSVBoNTVDYWpHcEgyMWZ5ejc2a0ZPY2pHMzlMSWFHTk9JYXJIeFNwYm50aVV5bWZtM1lKbHZR?oc=5",
-      "data": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Pronti al rientro? Con MediaWorld acquisti un notebook e ottieni Buoni Spesa fino a 250€ - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ0pPcVRsclkwa1J5MFJHMkFQNTNqMm5sQXF0QndVVk5UenRNZmJRVm5TaXBob1BjbkxuVm5pb1E5cl9fRng1X18tYThuWE14cnp1YTBuYzlsUlZVSTNKWEpteHBwN0QzSXBEcVNtd0dRd0Y3elZHN01yNzdCZDd6NEpWWTA2S1hoY3pQcURmdFA3N0hBLTYzaVA0cDk0VEN4RVA0aGVwdzRiX1JlVXM5VExnenZKTnRLRkZYNw?oc=5",
-      "data": "Mon, 24 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Un PC per ogni esigenza: scattano le offerte Black Friday Microsoft da MediaWorld - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPel9jM1FKYldYNk1aTU5mMGlGeVB2RzdKMm9wOFRBWUhmSmlIdG5SQS0xZHAzalhrQk56TDZSNTFwMVlKQWcybGFnUWtxSkJyRXoyYURwMWNZT1k4ZHdwRmZRcmVWSVJnbFVodElGbF9fWHEzSE8xLVM0eWZ1Y0YxSnUwc0lHNWRkWXZGSWtDLUhuTXo3M2RIT21tYVZsSUxTaTItaUNWZ0VhQkhfQUdv?oc=5",
-      "data": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Robot da cucina Moulinex completo in sconto del 41% da MediaWorld - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWswSlcwRmpfM1B1VUJtOVlNeXJNQ1M1NG95ZzhLMTdfX1lGMXVybVF6ZkhieVlzNGFoRHlycWEwUjg2VDF3WHU5aVA1TVcwNnNKMUNpNlFZc1lncTZsazNxQnJQcUxROFhPdUpuR1NXTV9lUHhjUmYyMlJWdEtVNlRUMC1YYzZ0V3FDeTJpU00xOFhxcVpJWWp5TDB0Wlhy?oc=5",
-      "data": "Sun, 15 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "MediaWorld",
-      "titolo": "Black Friday 2026, gli sconti sono già iniziati: cosa conviene comprare e quali prezzi controllare. Info su come capire se lo sconto è reale - Ascuolaoggi",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWXpOU1JQeWo2cXFRWGUtamVGTzRtVTBKVW9qSGU3ZkVuV1EwLTVzYWZaNGtVMmc1STRhNEhHUHNlSUlqOHdXdENlaENQNGdJS25nM1NwQ2hhS19tUWNnSzZuNEtfMzFpV0ZxUGlscXJjcE1mckMzVE9uQXhidVJfbUdTeXJmRHFkMl9rSW93VzhyV1gyUldzSkJuWlQ0c3E4bTRwQlczNnppWWJrbUgxNXRCU2NuclNOSzJEY3g4SmIxTEtCd0dBcQ?oc=5",
-      "data": "Fri, 06 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
-      "titolo": "Black Friday DAZN 2026: tutte le offerte, prezzi e sconti fino al 50% | DAZN News Italia - DAZN",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkVvNUpaYy1LZ0Q4RW4xWUVDWmdTTWFYYzFCeVk3WnVkSVFmQXdNMXl0UkpDQnhOZ3JyUU5OSmZQTF9RTWRaQllTMmZxZzBHYnVzZ0VGTjRTeFZLZVFWVHNFdkdkZUsxY2ZFNUIwX1B5WUk0TUpuWVJNbTA0R2QtMUp5QmdIaHAyZmhkSzUtY2VrVHZHTUR5THBxTXAxejlWdFhkWVIyTDVHeEprZzdmWFBmRUpLWm4tOFB4UjBGNUxxaUZwTl8wNQ?oc=5",
-      "data": "Mon, 30 Nov 2026 13:55:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -981,21 +1617,27 @@
     },
     {
       "negozio": "Unieuro",
+      "titolo": "Black Friday DAZN 2026: tutte le offerte, prezzi e sconti fino al 50% | DAZN News Italia - DAZN",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkVvNUpaYy1LZ0Q4RW4xWUVDWmdTTWFYYzFCeVk3WnVkSVFmQXdNMXl0UkpDQnhOZ3JyUU5OSmZQTF9RTWRaQllTMmZxZzBHYnVzZ0VGTjRTeFZLZVFWVHNFdkdkZUsxY2ZFNUIwX1B5WUk0TUpuWVJNbTA0R2QtMUp5QmdIaHAyZmhkSzUtY2VrVHZHTUR5THBxTXAxejlWdFhkWVIyTDVHeEprZzdmWFBmRUpLWm4tOFB4UjBGNUxxaUZwTl8wNQ?oc=5",
+      "data": "Mon, 30 Nov 2026 13:55:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
       "titolo": "Unieuro Celebrity Black Friday, il Gran Finale è iniziato: Galaxy S26 Ultra a 1.099€, TV 65\" a 499 - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ1g0OU0tRUR5UFJ2NVljODVsWk5HVlJCT0tEc0dqNkUwcEVqVlVFYXVQUVQ1R2FVUGNucXZOMlVtbWxya1pJZzZlbzNYQWl1Tkc1YzB4dnBCX1F4YWtVVkZWNHpva3g0MmJrbm81MFJ2WlZNa2ZqNXpSV3hDSmlKamh0VFBkZDhCU2w5TE94RUxQdHpoMV9sdTNfUld6UQ?oc=5",
       "data": "Thu, 26 Nov 2026 11:40:00 GMT"
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Follia Black Friday da Unieuro: arriva il -25% per i migliori affari di fine 2026 - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVNZS1FqSDh2LUVMaDJCTzVWeV9IbnBqVTkzRGVRVGFackdRVHhILUh3V2ZfNllwbFdCYUpDeDJ2a0l0T0Z6d3JEWFdIRlNVc3hIV192d0lsNUF1TUg3Vzk3V3c1NkxtWm4xZUJrRy0xQWpjdjhiX094c0xKOEl3cmZCX0VpTFlralk4VUlkNU55OU1nUnFMSTRJTk4xVVdlbmhGOHpFZnJCazV4?oc=5",
-      "data": "Thu, 26 Nov 2026 08:46:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
       "titolo": "Volantino Unieuro al 3 dicembre 2026: Tina Cipollari, Panatta e Vagnato insieme per il Black Friday - SmartWorld",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORWU0bVMyZ0hCeFRwWlh0bDFpQmQ5QkRTMWI1MnAwTUZwSTg5TzdHVENnWmpqaTNFM2RnQ0NDSHRGakFpNk9CS01LeVFNcDNJaHZkaVBjeFBmUGJTbVg5SnNyXzNFRkFiMkRRZG9LcVh4RERTMm1lZnRMaVlBS1doaWpxOA?oc=5",
       "data": "Thu, 26 Nov 2026 10:26:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Follia Black Friday da Unieuro: arriva il -25% per i migliori affari di fine 2026 - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVNZS1FqSDh2LUVMaDJCTzVWeV9IbnBqVTkzRGVRVGFackdRVHhILUh3V2ZfNllwbFdCYUpDeDJ2a0l0T0Z6d3JEWFdIRlNVc3hIV192d0lsNUF1TUg3Vzk3V3c1NkxtWm4xZUJrRy0xQWpjdjhiX094c0xKOEl3cmZCX0VpTFlralk4VUlkNU55OU1nUnFMSTRJTk4xVVdlbmhGOHpFZnJCazV4?oc=5",
+      "data": "Thu, 26 Nov 2026 08:46:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1041,27 +1683,27 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "La Unieuro Tech Collection termina oggi: 6 offerte finali al top - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaU9oMmpSbGU4Sm1va3g0Y09vc3k2T0lQVnduWU9iUlNaYUh2RGoyVWVGUU00WV9mdnZ0VzBpcDZsa2hHQkI1aFlYQ3lzVXhKMUtUTzJtWG8ya25ocjRJOUoyMGdmcEZ3ckJqZklmMnplbS1WM2tWY1lpR096eVNKU2JfRGlIQnRNb1VDYWpaTlAtWmdrVFhLcTlVRQ?oc=5",
-      "data": "Wed, 25 Nov 2026 08:02:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
       "titolo": "Unieuro, il Celebrity Black Friday continua: TV Mini LED a 399€ e Dreame a 569€ - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOUJab1cxOVNuTFVEOWJFMmtsdEttT291ZW9wNmNsZE9NV21paUJTSWdXOWZ5dHFTblV4NlFFXy01bks1MnRVS3l2RE85X2UxN3d2TnF0bzNYSXVrOTR2WmpDM0VVcTVFUDhhRFRuQlhpNGdEeU1jZFNpNUF1WUNiTjBwb2dpaFlNaEVmOGEzSjlVN2hBd3Y0UmV3?oc=5",
       "data": "Thu, 12 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Unieuro Apple Black Friday: 6 offerte al top fino al 18 novembre - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS3RXY2xLZ1VLTnk3aUh0UkE3UXg1NDZfbk1LdHBSQVpLRVh5SFcySk5UZkk0RllPMGtla2hIZnhJWG96N2ppdVVWa0dVekFSVDBmSVhLLWdRSEUxeFFMa3hKRlJ3cVVEbXdqeDZoLXBjSWFFNmkzbjE5ZVFBT0p1QU82RnhxMU8zRXdCZi1vMlBneEFqQjNlaVdVSVI?oc=5",
-      "data": "Tue, 17 Nov 2026 08:00:00 GMT"
+      "titolo": "La Unieuro Tech Collection termina oggi: 6 offerte finali al top - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaU9oMmpSbGU4Sm1va3g0Y09vc3k2T0lQVnduWU9iUlNaYUh2RGoyVWVGUU00WV9mdnZ0VzBpcDZsa2hHQkI1aFlYQ3lzVXhKMUtUTzJtWG8ya25ocjRJOUoyMGdmcEZ3ckJqZklmMnplbS1WM2tWY1lpR096eVNKU2JfRGlIQnRNb1VDYWpaTlAtWmdrVFhLcTlVRQ?oc=5",
+      "data": "Wed, 25 Nov 2026 08:02:00 GMT"
     },
     {
       "negozio": "Unieuro",
       "titolo": "La Unieuro Tech Collection ai tempi del Black Friday: ecco 10 offerte al top - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWNGTFhlamR6QXdJX01wT3pKelhVRHd3TkduSEJkMnV0dUhuSDdNb05fY3o4MEk5emlCdDlSbTdOcG9uTG9lZzBWTktHWVhYbExsVWZHM0Q3MU1zZ0c1TDRTdEx3cEFKVlJoMm01X3lmTTJnNmM0YWNWMGlVbnI0OWtpMGtvMmk0UGdRM2JQbnJWMEVXTUoxd1lUNXVpQQ?oc=5",
       "data": "Wed, 18 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Unieuro Apple Black Friday: 6 offerte al top fino al 18 novembre - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS3RXY2xLZ1VLTnk3aUh0UkE3UXg1NDZfbk1LdHBSQVpLRVh5SFcySk5UZkk0RllPMGtla2hIZnhJWG96N2ppdVVWa0dVekFSVDBmSVhLLWdRSEUxeFFMa3hKRlJ3cVVEbXdqeDZoLXBjSWFFNmkzbjE5ZVFBT0p1QU82RnhxMU8zRXdCZi1vMlBneEFqQjNlaVdVSVI?oc=5",
+      "data": "Tue, 17 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1074,18 +1716,6 @@
       "titolo": "Volantino Unieuro al 17 settembre: offerte Oppo Reno15 FS, TV Haier e rimborsi su PC - SmartWorld",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnFMMmNCNTZaRjdCaVp1Y0MyNjRQZnFGMTlMelJ1Vnl5NXFMWl9SMGxVemJES3BTeWh6NlRyc0IwWkpDaDFrYi1ram5OZVFXeVptdmxGTjB3ZWVRTktwWVFaS1NKbk56YlZfT25fXy1YVFhMMFdTNFBsbk82dFg5ZklwYXQtQQ?oc=5",
       "data": "Mon, 07 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
-      "titolo": "Lavatrice al Black Friday 2026: classe A, pagamento dilazionato e servizi da Unieuro - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXFZTHoydEROdzFldUdKRGRxOG9JZHFYZUNQOFZ4aWxpTGN6MXZDb0IxSDlGWFVVNXdZNGtGVmVPeGFFdnVOWWkxb2NRR3ExbjZ6N3JKdmV3XzNldkh5TXMtenFZZlF4azhoUE54NzFobHdMTmxRU0FpMEhpNmF1bk14Znd2UG8zamV3UWxDblR1b0lxNEE?oc=5",
-      "data": "Tue, 24 Nov 2026 12:31:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
-      "titolo": "Quando iniziano di solito le offerte Black Friday 2026 nei negozi di elettronica - Il Messaggero",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFQ1ZjZMMTBFc21NVzFfNGp2V2FVU0psaWdtRzlOaUtjTDk5ZTdqNmZhNElpXzd6YXJhcFJqWWNoanhIM3Z5TUVVN2pWZzBHa08xTkFLTE1LX1dwWndHRWRYR19hNHUzUDR5UEg1bVFIUVNSd25ReF9Rdy1GbnBRRDZGLXhuTnpwcEw2SnhhdS1lNU15RFZKcEx4aXlhcmpiT3NFckxxSkhGakNWNjFlNHlzT0RJYVpNTnh3cElKRjdOQkRNb1RvVDkwZGZxQdIBzwFBVV95cUxOSUdwMTlyMW5CcktpX1dkOE8tUzJKMjhqTFlCdnJFQ0p6Nk5iNzlWcVZ6anUwazVfTWN5Q3Faekpodmd4QnlYdE5QblZyNEhOVlZadjR3aE53R2VNVnp5bVVwWWlkcUEzNVNFZnhrZGI5a2IzdnR5dlBLUi10R1FzZVI0TkFSSjktVE9GYmdMWmJuNlJjUkZTWnNnY3c1MGc4UWxoRDJ0enJlYnJGT1hMN2ZjNXlHSndtU3p0QTB2b3FRcXNOYVFKQXZsQUk1QzQ?oc=5",
-      "data": "Thu, 26 Nov 2026 08:58:04 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1107,15 +1737,27 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Volantino Unieuro al 3 novembre 2026: torna lo sconto IVA per Halloween! - SmartWorld",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXpncXJORTdReFlYYktpYzdmY1poQTE2QmNCS09QV3lBSUV6V1E1VnR5VWVnYk41ZF9wZjhka2R2WVZ6SE02SzlKQzhYaUU1bzJGZGFDZkFfcmhfRXJ4ZDZMVkJBYVFBQl9qQk1qSHNBUnJkbHhGeWlYNFB5Vm9xbnhEWQ?oc=5",
-      "data": "Tue, 03 Nov 2026 08:00:00 GMT"
+      "titolo": "Quando iniziano di solito le offerte Black Friday 2026 nei negozi di elettronica - Il Messaggero",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFQ1ZjZMMTBFc21NVzFfNGp2V2FVU0psaWdtRzlOaUtjTDk5ZTdqNmZhNElpXzd6YXJhcFJqWWNoanhIM3Z5TUVVN2pWZzBHa08xTkFLTE1LX1dwWndHRWRYR19hNHUzUDR5UEg1bVFIUVNSd25ReF9Rdy1GbnBRRDZGLXhuTnpwcEw2SnhhdS1lNU15RFZKcEx4aXlhcmpiT3NFckxxSkhGakNWNjFlNHlzT0RJYVpNTnh3cElKRjdOQkRNb1RvVDkwZGZxQdIBzwFBVV95cUxOSUdwMTlyMW5CcktpX1dkOE8tUzJKMjhqTFlCdnJFQ0p6Nk5iNzlWcVZ6anUwazVfTWN5Q3Faekpodmd4QnlYdE5QblZyNEhOVlZadjR3aE53R2VNVnp5bVVwWWlkcUEzNVNFZnhrZGI5a2IzdnR5dlBLUi10R1FzZVI0TkFSSjktVE9GYmdMWmJuNlJjUkZTWnNnY3c1MGc4UWxoRDJ0enJlYnJGT1hMN2ZjNXlHSndtU3p0QTB2b3FRcXNOYVFKQXZsQUk1QzQ?oc=5",
+      "data": "Thu, 26 Nov 2026 08:58:04 GMT"
     },
     {
       "negozio": "Unieuro",
       "titolo": "Unieuro Tech Collection, ecco 10 offerte al top valide fino al 29 ottobre - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNzlpSEpNY1kwZ2stQ1Y0bFBlYkdsc3JXNlBKNnVGczRiNzNOb2g5LUdGXzNCdGtSNzV0NjdlU183M0ZnMnJPdWlWSnlvUGh1dzllZnh1OEdHWVMyMHh4SVBqR2FZUGhJNWtlTFFVWml5VUI1bGdOVEJheW5fQ1Z4ZVJTdFcxakpKRjhXUXhaTFl3R1cyeXRUZExjZ2pCQQ?oc=5",
       "data": "Thu, 22 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Volantino Unieuro al 3 novembre 2026: torna lo sconto IVA per Halloween! - SmartWorld",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXpncXJORTdReFlYYktpYzdmY1poQTE2QmNCS09QV3lBSUV6V1E1VnR5VWVnYk41ZF9wZjhka2R2WVZ6SE02SzlKQzhYaUU1bzJGZGFDZkFfcmhfRXJ4ZDZMVkJBYVFBQl9qQk1qSHNBUnJkbHhGeWlYNFB5Vm9xbnhEWQ?oc=5",
+      "data": "Tue, 03 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Lavatrice al Black Friday 2026: classe A, pagamento dilazionato e servizi da Unieuro - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXFZTHoydEROdzFldUdKRGRxOG9JZHFYZUNQOFZ4aWxpTGN6MXZDb0IxSDlGWFVVNXdZNGtGVmVPeGFFdnVOWWkxb2NRR3ExbjZ6N3JKdmV3XzNldkh5TXMtenFZZlF4azhoUE54NzFobHdMTmxRU0FpMEhpNmF1bk14Znd2UG8zamV3UWxDblR1b0lxNEE?oc=5",
+      "data": "Tue, 24 Nov 2026 12:31:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1131,15 +1773,15 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Cerchi uno sconto Apple? È Apple Watch SE il protagonista delle offerte Unieuro - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0c2bk5Mc3hvckNaTGlUeXNJcFRBVXhqZVloYU1leFh4X01MOGpyeEFxMllRQ29pMUJ4X0kxNDk2NG9ERXpKVDVlNGtCaVFMQzZxV0ZWTUZPSjdhOUlwS1hvM0FSVWVGYVd4b244czJiRWdWY3JwN3NId01mQlRhSmM5aXRhU1ExYnRn?oc=5",
-      "data": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
       "titolo": "Coupon Unieuro: le migliori offerte del mese - Focus.it",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYnFWWkJZd2Fac3BSd3c2Qkk4Z29xNEM1MGFGRVE3YlkteE5mZGJBTmFSYl92cjZBaWc0X0pCU0dRdmtEYTRvUUlCOGdaRUlJZktqVXVLa1R5TjRSeGc?oc=5",
       "data": "Wed, 20 May 2026 10:57:02 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Cerchi uno sconto Apple? È Apple Watch SE il protagonista delle offerte Unieuro - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0c2bk5Mc3hvckNaTGlUeXNJcFRBVXhqZVloYU1leFh4X01MOGpyeEFxMllRQ29pMUJ4X0kxNDk2NG9ERXpKVDVlNGtCaVFMQzZxV0ZWTUZPSjdhOUlwS1hvM0FSVWVGYVd4b244czJiRWdWY3JwN3NId01mQlRhSmM5aXRhU1ExYnRn?oc=5",
+      "data": "Thu, 05 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1191,15 +1833,9 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Dazn Black Friday 2026: tutte le offerte per gli abbonamenti - Corriere dello Sport",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMl9RdkE5RjFGUVhpSlJKcnpUMmJwRGZ1SWptT2prRjdBTU5FNnJiV3JObWs3ZC00YjFSVFBpS3VQU01CaWFhTHJLbkhndlRWX243eklMZUdyQXY5aUM2OExBeFFnN09SeUw1UzVLRW1SZklEZ29rZ0tTQTRiSnhlNlRFTTN6Vzl0RFJUVGZkUURjSXprTWc4alVobFZmd0lWNDZrYnE5ak1nSWQ0ellfbGVUME1UZDcxWGI5NEFjbnlxSlhGSzBJ0gHKAUFVX3lxTE4yUURLVDUwQjRBSGpkbXphV056aXJvUHVRaW1OemdJM3VPLTR3Ym5kdHk5aUNkQW8ydDN0VHJLOWI3RFl0NlpfcURmeXk0RGltMXBDMEhHTXVSS1VCNWVVbmR4Yk1OQ0Iza2lVY2F0V0p0R1pMTGduUVk2dEtzMGVJa2RpQXhKR3dGeVF6R1lqTERpVEhxNW43dmVKWXRsdERTVTQtajdHV2Q4cGdlV3hVeVMzWG04d3hPWTNZUzJVVWRnMklkTFlCLUE?oc=5",
-      "data": "Mon, 23 Nov 2026 17:02:53 GMT"
-    },
-    {
-      "negozio": "Unieuro",
-      "titolo": "Anche Unieuro si affaccia al Black Friday con la promo Celebrity Black Friday - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaC0waVlPOWNOdWU3Q3dTb1JzWG1aRkU2NGFFVFl5bzZma1p1d0xhNDlMSmY2clpCcTZsamdHdkxrcUxEYXNWVThJc2Z4UzM2X2xIeHl6N2F3Yk14eUFMX29ELVY5TU5TMlplazEzNGxpczRxTEcwcFd3VUoxOFkwM1owVkxWR0VnNE9XQndyZmZyeWxRRHExZlFYLVQxZURfc280ak1fSl94QjQ?oc=5",
-      "data": "Wed, 04 Nov 2026 08:00:00 GMT"
+      "titolo": "Abbiamo passato al setaccio il volantino Unieuro: ecco le offerte migliori - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0pvREtEaG9DdEpnVTdYWkEwWWltWThsVlEzek5IdzdGb2phR085cmMxU2x3N0VBc2xxTlg0RWV5MVJjRFpTNTMzeWgyN05lamNveDVYeEhGeU01Y04tTWJEOVlHZ0tUS0toMTFYRmpXQS1ENzZnaTE3bEVDdkxXM0N6TEdSeGl6elJ6bmFCQUl3RkpENWlBaUJzSWxpUlZJcGZ1RmFn?oc=5",
+      "data": "Tue, 13 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1209,21 +1845,21 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Abbiamo passato al setaccio il volantino Unieuro: ecco le offerte migliori - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0pvREtEaG9DdEpnVTdYWkEwWWltWThsVlEzek5IdzdGb2phR085cmMxU2x3N0VBc2xxTlg0RWV5MVJjRFpTNTMzeWgyN05lamNveDVYeEhGeU01Y04tTWJEOVlHZ0tUS0toMTFYRmpXQS1ENzZnaTE3bEVDdkxXM0N6TEdSeGl6elJ6bmFCQUl3RkpENWlBaUJzSWxpUlZJcGZ1RmFn?oc=5",
-      "data": "Tue, 13 Oct 2026 07:00:00 GMT"
+      "titolo": "[offerta aggiornata] Da Unieuro è l'ultimo giorno di offerte del Sottocosto di ottobre - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXhWSmdtOVlyRmFzY0F6YWlzcXVWMUNDYU9kVU1OVDQ5bGFFUHRxSGd3ZmZhQzdXeEZkOXlKZERWcnVKV0VBMzZtVThycWI0RDFURGoweExlbmtQYnRMRUlXLWlqN3l3VFdqVVVHZkI0cUlkQ2RQX01aY3RUTjlXWWtlOXhPcmdCOGJSbHl0Qmkyb0lCRVg1MUlPUQ?oc=5",
+      "data": "Sun, 11 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Anche Unieuro si affaccia al Black Friday con la promo Celebrity Black Friday - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaC0waVlPOWNOdWU3Q3dTb1JzWG1aRkU2NGFFVFl5bzZma1p1d0xhNDlMSmY2clpCcTZsamdHdkxrcUxEYXNWVThJc2Z4UzM2X2xIeHl6N2F3Yk14eUFMX29ELVY5TU5TMlplazEzNGxpczRxTEcwcFd3VUoxOFkwM1owVkxWR0VnNE9XQndyZmZyeWxRRHExZlFYLVQxZURfc280ak1fSl94QjQ?oc=5",
+      "data": "Wed, 04 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
       "titolo": "Unieuro Tech Collection: selezione con consegna gratuita - IschitellaGargano.com",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFpDY2tIaG1qSlJvYWR5SFdsano0TTNfdzR5ZVNLU3BYM21pVThjTHZzRjdVdGV0YnNVVmU1bGVla3Y4NzdlbzdBakJqWEoySFlDeGNMcElEb1pReTlqU1BOR1V0U3IzaURVT2lKODhDMmpoZndRa2JIRUxQSWVvakF6a0YwQTJTNEE?oc=5",
       "data": "Wed, 18 Nov 2026 14:38:42 GMT"
-    },
-    {
-      "negozio": "Unieuro",
-      "titolo": "[offerta aggiornata] Da Unieuro è l'ultimo giorno di offerte del Sottocosto di ottobre - HDblog.it",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXhWSmdtOVlyRmFzY0F6YWlzcXVWMUNDYU9kVU1OVDQ5bGFFUHRxSGd3ZmZhQzdXeEZkOXlKZERWcnVKV0VBMzZtVThycWI0RDFURGoweExlbmtQYnRMRUlXLWlqN3l3VFdqVVVHZkI0cUlkQ2RQX01aY3RUTjlXWWtlOXhPcmdCOGJSbHl0Qmkyb0lCRVg1MUlPUQ?oc=5",
-      "data": "Sun, 11 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1251,9 +1887,21 @@
     },
     {
       "negozio": "Unieuro",
+      "titolo": "Black Friday 2026, gli sconti sono già iniziati: cosa conviene comprare e quali prezzi controllare. Info su come capire se lo sconto è reale - Ascuolaoggi",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWXpOU1JQeWo2cXFRWGUtamVGTzRtVTBKVW9qSGU3ZkVuV1EwLTVzYWZaNGtVMmc1STRhNEhHUHNlSUlqOHdXdENlaENQNGdJS25nM1NwQ2hhS19tUWNnSzZuNEtfMzFpV0ZxUGlscXJjcE1mckMzVE9uQXhidVJfbUdTeXJmRHFkMl9rSW93VzhyV1gyUldzSkJuWlQ0c3E4bTRwQlczNnppWWJrbUgxNXRCU2NuclNOSzJEY3g4SmIxTEtCd0dBcQ?oc=5",
+      "data": "Fri, 06 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
       "titolo": "Prezzi accessibili e tante offerte nel volantino Speciale Unieuro: ecco le proposte migliori - TuttoTech.net",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMzV6UGppZFExdkJHUUl4eTR2Qnl3SEFsY3dINzRmd1FGUDJRVXFIeC1uWUZheExvWl90VnpXaFBhdVZzYjBoazk3VzNEY1o5eGRNcDhicjZZQ1N1VThrc3JTcGdVd0lab1ZSSWIxaTgwREh2OVVDdFFPSi11VkxUYWFCb1NkeUo1bU9iV1gxb3o4cEd5UVNEMFJ6a2NuSHpWcktCMTIwcEo1Yl8wS2dYUVhrS0Mwel9sX2R4YmxBZERJVmRGT0E5Rg?oc=5",
       "data": "Thu, 17 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Amazon sfida il Summer Black Friday Unieuro: sconti roventi sul Tech - Everyeye Tech",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRzBaVVRreXJ4NzVfMTFyVGh3R3d1RWJDcS1ON1pUWTFzUE5DMGtNcFNROHBMeUZXR3V4TWhLazFERHZmeTE4M3JsNXpsMENhRW9UNDA3UTVyT2w0TDlTdmh6dlZGNFNWNi1HTDlMSlNVUm5QTS11WElIaThBd205OFJWZFBNeUhVY2FTUjRzZTQ2dXZiSlBsLXdOb2g5RHZDMWt3dm8yYTk?oc=5",
+      "data": "Thu, 18 Jun 2026 07:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1266,12 +1914,6 @@
       "titolo": "Volantino Unieuro al 29 ottobre: fatevi una friggitrice ad aria gratis! - SmartWorld",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0oxZ0xWZXhCQ0poc3c0dTd0eElhODFjZEdIZWxoaGFpMV91MGg2V3dNX3lweENKdUdlbzVzR01VRFFLdl90UDg5MC1FMVkzendDOHlFVklJejZJR2NkMGdfZ2Q3dHlYMnVySW5CNTEwVFZmNjROVUJUZFU1R19kMzVpVQ?oc=5",
       "data": "Mon, 12 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
-      "titolo": "Amazon sfida il Summer Black Friday Unieuro: sconti roventi sul Tech - Everyeye Tech",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRzBaVVRreXJ4NzVfMTFyVGh3R3d1RWJDcS1ON1pUWTFzUE5DMGtNcFNROHBMeUZXR3V4TWhLazFERHZmeTE4M3JsNXpsMENhRW9UNDA3UTVyT2w0TDlTdmh6dlZGNFNWNi1HTDlMSlNVUm5QTS11WElIaThBd205OFJWZFBNeUhVY2FTUjRzZTQ2dXZiSlBsLXdOb2g5RHZDMWt3dm8yYTk?oc=5",
-      "data": "Thu, 18 Jun 2026 07:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1299,12 +1941,6 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Unieuro lancia Celebrity Black Friday, Tina Cipollari apre il casting delle offerte - Youmark",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UTWtUYjUyb0VhdWlvOWhod0VRRzEtVzZRbHVHX0U4N2diRHd6cG9ybVROQmVqSE45N05nQ1BoQWQ2N25qQjMzb1ZUbERybjI0WmRCOEJmQmQ5LVJhUk80UFVXQnFxdU9sS05NRlpqOGRIQnQyRzQ4cQ?oc=5",
-      "data": "Wed, 04 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
       "titolo": "Unieuro Specials: scatta l’extra sconto del 5% direttamente a carrello - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWxJU2dnVzVxTjJReTJvbkFhSUxPeHRKbDlzNGdHMkl6cEhRU3pWR3g4RE1BS0Z2dTEycHZoUTk2Y2VUbmw1My1XcG4wcWxaVmdCM1NqXzZ6TVZpT0Rpd2htN1hQTUZhajJxTHdCZzFZaXh3THUwSlpxVG91dnhFdkZXeEZocl9Nc3RDN0Y0SUxoNGRieUJ3V2RsbDVaZw?oc=5",
       "data": "Fri, 16 Oct 2026 07:00:00 GMT"
@@ -1329,6 +1965,12 @@
     },
     {
       "negozio": "Unieuro",
+      "titolo": "Unieuro: acquista un climatizzatore e ricevi in regalo la De Longhi Magnifica S - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeE5kdDZDOWttVC0xWEFGT3dyOUxMSVc4amFudmlxX2RUUGJ4RUNFdkN3MGRQVnpkSVc0Y1ZrLWNvSkZvaXpjSk5jQTlrM2pmcWRBQVdIWXc2S24xXzJ1c19nOGY3OVdESHZQWk1RSk9WY0tHam5CdDgtczE5dzc2NUNEeFlLOXVqaXFsSnN1SXVwZXBiTmtzNVNlRjZXNWJCbU5sSHVoaE5wZw?oc=5",
+      "data": "Mon, 07 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
       "titolo": "Halloween Days Unieuro: Sconto IVA del 18,04% su migliaia di prodotti per i clienti UE Club - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbVN0ZVJ2SmNkMy1pRjZCYUVTYzNJcWd1MlQ1US1ONVp4VGRXXzZ3YVJXNFg2cHFTTGlaR2hveWlmQnpjZ0hJcHZqdjd2TFdYeDJiZWtncF84TDNlajhxYUlmaXhiM1dpQV9pWXgyRTdnTFRXRWhTSzEtYWVUSThiZ1k0Unl0VzFkbm5uY0VR?oc=5",
       "data": "Mon, 02 Nov 2026 08:00:00 GMT"
@@ -1341,9 +1983,9 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Unieuro: acquista un climatizzatore e ricevi in regalo la De Longhi Magnifica S - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeE5kdDZDOWttVC0xWEFGT3dyOUxMSVc4amFudmlxX2RUUGJ4RUNFdkN3MGRQVnpkSVc0Y1ZrLWNvSkZvaXpjSk5jQTlrM2pmcWRBQVdIWXc2S24xXzJ1c19nOGY3OVdESHZQWk1RSk9WY0tHam5CdDgtczE5dzc2NUNEeFlLOXVqaXFsSnN1SXVwZXBiTmtzNVNlRjZXNWJCbU5sSHVoaE5wZw?oc=5",
-      "data": "Mon, 07 Sep 2026 07:00:00 GMT"
+      "titolo": "TV LG OLED da 48 pollici a 718,78€ su Unieuro: sconto del 52% sul TV con processore α11 Gen3 - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGRDZzV6MkVzVzlSNmtULUFBQVhsT3hqLXdRdGJIT3cwZXp6UFdPa29kaDN6dGRaN3dZTHVpd2FkSU5RNkVfOXdCdzgwc2pxc1NfOXFpN2lsT0hlcmQ4X3JlOEc5ZllVZzdFV0FDZjNjZFZ6cVIwUXQzcVNPX0VScVh6a0I2ZUNORk5iUEdFQ2hCTXNSNnZGTm1WSlFSZGxDd0p6b3lxQ0xRTW5nT2k3NnhQY2VUNmZaRVpnWjhlYUd2WnhYVk4wbkdNdTl6dmFJRkxzeGhLOFI?oc=5",
+      "data": "Fri, 30 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1359,12 +2001,6 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "TV LG OLED da 48 pollici a 718,78€ su Unieuro: sconto del 52% sul TV con processore α11 Gen3 - TuttoTech.net",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGRDZzV6MkVzVzlSNmtULUFBQVhsT3hqLXdRdGJIT3cwZXp6UFdPa29kaDN6dGRaN3dZTHVpd2FkSU5RNkVfOXdCdzgwc2pxc1NfOXFpN2lsT0hlcmQ4X3JlOEc5ZllVZzdFV0FDZjNjZFZ6cVIwUXQzcVNPX0VScVh6a0I2ZUNORk5iUEdFQ2hCTXNSNnZGTm1WSlFSZGxDd0p6b3lxQ0xRTW5nT2k3NnhQY2VUNmZaRVpnWjhlYUd2WnhYVk4wbkdNdTl6dmFJRkxzeGhLOFI?oc=5",
-      "data": "Fri, 30 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
       "titolo": "Unieuro, una selezione finale delle offerte Tech Collection valide fino al 4 ottobre - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWNnWDBBa2Nua3c5SFpNT056N3loN1pzd1hqbW1KY1pPcFBjQWFuX2VQNXdHa09TZmxOUHhUNnJvZy1vcTJnb3h1Z3lpeF9YU1FjM3h5Y2lxa2xXcWItdWE4bUpRd2lpWG5LR2VhMHZWUzVIQ0ZacXByN210cnlvYm5HU3FBUlhMQ1FQS0VvTnZ4UQ?oc=5",
       "data": "Thu, 01 Oct 2026 07:00:00 GMT"
@@ -1377,21 +2013,9 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Offerta bomba su Unieuro: Samsung OLED 83\" scontato di quasi 2.000€ e TV da 32\" in omaggio - TuttoTech.net",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObG5yajBINmh5azVtN1dkd2Q5U0UwRVZVTXBnZTNhN1hkUGtvd1kxV1pNS3pGbU16ajY0alBQM0NVcUJoRG4teFpZVXk1QlNzcHRjNnlHa2JvRjRKeWQ5ZjMtMTJrSndVaURUelZId2JsOENjMmloT003UGlSV3BpVjZ0UWNSTURnX1Q1aXMxQmhWV0VzUUpMUnBrdGY2Uk5QNi1tT3hWM3RidWhyRkhRZWlqSzdLOGZfTm1qcVZKTmFQNjByU2xmYm5sZWgwclE?oc=5",
-      "data": "Thu, 23 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
       "titolo": "Unieuro Celebrity Black Friday: TV Samsung 65'' a 479€ e Dyson V15 a 499€ - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjQycENJWGZ0T0pPTVlJV2pjWTJ1aTlaWld3bkNHRndBc25jajRkc3prUGY1c0FvRnQ0UVRjTjE2aW9yamVOWW9QTl94Z0txSFplYjdxdlBpQVphRGdRWE0wZlVhcjBvTUFUTjRZRFJVczA5NFZTSTJOSS1xUkNCZWM4WVNqUjZBNWZhUmcxVV81Uk5KVFE?oc=5",
       "data": "Wed, 04 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
-      "titolo": "Haier 55 pollici OLED: 699€ da Unieuro e 12 mesi di DAZN Full in regalo - IschitellaGargano.com",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIQjdLVlI4c21vRlNMTTNmZnFMVGR5aHc1RXRBLXJkemxoMFhlNEZNcHlsbW4zMnhyQ0hXLU91WUNlQURZM2VpSVFJRWxGTmZheWRRbWJiYzFHcHU5YlU2TGdIQ05RaG02QTRVLXVkSlMyZmU2?oc=5",
-      "data": "Thu, 19 Nov 2026 06:33:10 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1401,15 +2025,21 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "MacBook Air M5 24GB: Unieuro lo scende a 1.399€ invece di 1.669€ - TuttoTech.net",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb3NBeGhzeHU4amlPLXBDRlROSjZScFNuUU1Gb2tBaUJNZkNWeEtpWGJvMUhFM2stbk9LQnNNdS1yWlhodFNxQXh0dE54RUkzYlpnSnJBRnVrWHN6WHR6LWhKUkdDUU5GRHhKQkJEVGVNRWZqUjFfeENvODl1SS0xTmNreW5fUTI4c3ZtTlNRd2dvdjVtRTFfd3ltemRqQ255UGs5azJRWG1NdGRBbERF?oc=5",
-      "data": "Thu, 05 Nov 2026 08:00:00 GMT"
+      "titolo": "Haier 55 pollici OLED: 699€ da Unieuro e 12 mesi di DAZN Full in regalo - IschitellaGargano.com",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIQjdLVlI4c21vRlNMTTNmZnFMVGR5aHc1RXRBLXJkemxoMFhlNEZNcHlsbW4zMnhyQ0hXLU91WUNlQURZM2VpSVFJRWxGTmZheWRRbWJiYzFHcHU5YlU2TGdIQ05RaG02QTRVLXVkSlMyZmU2?oc=5",
+      "data": "Thu, 19 Nov 2026 06:33:10 GMT"
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Unieuro lancia il Celebrity Black Friday. Prima testimonial Tina Cipollari - Engage.it",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEFhTzlVeDZscUQwbjRtbjlNbGxJU2xPSElaMGJwTmZFdy1CYTZvZ0dfMENrQkk5TzI4emlLN3hqdkFvV3RfTFFWNmNvR3VteGx6QzB6ZFRudHQwUkczM2FLNE5Ud19RcDVrSEJDazBLTmRXeFQyQlZDemJsblNBcGtCTFJxU1UxZFNhSEcyaDliM282TElObThRYndrOVY2NE45ZDZR?oc=5",
-      "data": "Wed, 04 Nov 2026 08:00:00 GMT"
+      "titolo": "Offerta bomba su Unieuro: Samsung OLED 83\" scontato di quasi 2.000€ e TV da 32\" in omaggio - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObG5yajBINmh5azVtN1dkd2Q5U0UwRVZVTXBnZTNhN1hkUGtvd1kxV1pNS3pGbU16ajY0alBQM0NVcUJoRG4teFpZVXk1QlNzcHRjNnlHa2JvRjRKeWQ5ZjMtMTJrSndVaURUelZId2JsOENjMmloT003UGlSV3BpVjZ0UWNSTURnX1Q1aXMxQmhWV0VzUUpMUnBrdGY2Uk5QNi1tT3hWM3RidWhyRkhRZWlqSzdLOGZfTm1qcVZKTmFQNjByU2xmYm5sZWgwclE?oc=5",
+      "data": "Thu, 23 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "MacBook Air M5 24GB: Unieuro lo scende a 1.399€ invece di 1.669€ - TuttoTech.net",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb3NBeGhzeHU4amlPLXBDRlROSjZScFNuUU1Gb2tBaUJNZkNWeEtpWGJvMUhFM2stbk9LQnNNdS1yWlhodFNxQXh0dE54RUkzYlpnSnJBRnVrWHN6WHR6LWhKUkdDUU5GRHhKQkJEVGVNRWZqUjFfeENvODl1SS0xTmNreW5fUTI4c3ZtTlNRd2dvdjVtRTFfd3ltemRqQ255UGs5azJRWG1NdGRBbERF?oc=5",
+      "data": "Thu, 05 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1419,21 +2049,27 @@
     },
     {
       "negozio": "Unieuro",
+      "titolo": "Unieuro lancia il Celebrity Black Friday. Prima testimonial Tina Cipollari - Engage.it",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEFhTzlVeDZscUQwbjRtbjlNbGxJU2xPSElaMGJwTmZFdy1CYTZvZ0dfMENrQkk5TzI4emlLN3hqdkFvV3RfTFFWNmNvR3VteGx6QzB6ZFRudHQwUkczM2FLNE5Ud19RcDVrSEJDazBLTmRXeFQyQlZDemJsblNBcGtCTFJxU1UxZFNhSEcyaDliM282TElObThRYndrOVY2NE45ZDZR?oc=5",
+      "data": "Wed, 04 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
       "titolo": "Amazon e Unieuro scatenati oggi, 30 ottobre: tanti minimi storici e promo NO IVA - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTUZTbXExLS1MZkZJUU5zaElkQjVPblg4WFlsaVU5dHhpRGF0REYtZU5YUEgxV0NYVFBPWmhGaEhLeWlpdW1SQklHZFJsNnNpc1ZVamNINE5CdE1zaDVYR3Fkb0EyaVlQRUlxQzJmNDBQQkNSelo2ckVueVBNNkFpME1XWHN0QUFnRjZtVXZrNFFNMmJLalVpX3FhTng?oc=5",
       "data": "Fri, 30 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Unieuro lancia \"Celebrity Black Friday\", dove le vere star sono i prodotti e le offerte - Distribuzione Moderna",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGoydERnQWtmeWFGUGR6Zkk4aFBucEFmTks5YjF1Q3MyOE5aNnVXZVV1ZXFheWFnWW9nMDFkMlMxaUJqVHVXejd5cWwtWURzaHFlc1YtZG5TVUFqVXIzLUNVenU1VlNYWnFad1M0ajlHb0lpOFVqTFFXS215Z29taFY3S0lvcW5Bal9HZ0Qybk9hSE9sdFpIQWVUSmJLa182MUZfMG03MmtfM3VFNTg0WEtzR1F0ZUpvYXhFQW5FN2J1SnlGSS0xd19uV0FyRmFIQWs5cXRDeW5teHNicXhhRnVid1M?oc=5",
-      "data": "Tue, 10 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
       "titolo": "Friggitrice in regalo fino al 29 ottobre su una selezione di prodotti da Unieuro - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnVkU3QxMlVJZUctRXV5Z0lxeVJDb214QnZPQUY2QTV6ei1nQm9HYlViRnFDMzFvTmJqcmViMzk5MFpvSWJOS0pITDJhS1V1d0Q3VGFzS010VlhDSTIxOUhnSGZjUTlXRVNBU3dZVVZ2dWJuYmhoTzVqY0JlRENsQWJ1dHJTNFZnR0NCOGxlTjNjVEVodlpTcVJwNA?oc=5",
       "data": "Mon, 26 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Unieuro lancia \"Celebrity Black Friday\", dove le vere star sono i prodotti e le offerte - Distribuzione Moderna",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGoydERnQWtmeWFGUGR6Zkk4aFBucEFmTks5YjF1Q3MyOE5aNnVXZVV1ZXFheWFnWW9nMDFkMlMxaUJqVHVXejd5cWwtWURzaHFlc1YtZG5TVUFqVXIzLUNVenU1VlNYWnFad1M0ajlHb0lpOFVqTFFXS215Z29taFY3S0lvcW5Bal9HZ0Qybk9hSE9sdFpIQWVUSmJLa182MUZfMG03MmtfM3VFNTg0WEtzR1F0ZUpvYXhFQW5FN2J1SnlGSS0xd19uV0FyRmFIQWs5cXRDeW5teHNicXhhRnVid1M?oc=5",
+      "data": "Tue, 10 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1449,15 +2085,15 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Acer domina la scena tech nei Big Days di Unieuro con 11 prodotti in offerta - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ192Z2tENDhvb25DN21TUkVGaVV1VEZiZEs0T2tNTjYwc3pEOXhZeHVDWUlQOHVHU0o4dGhtQUsxRmRPNzA1X3ZPdHB1LV8wOEw1a2ZDcW41U0pKUjVud2hRa0VaOURHTUxmR3dKSTNEZ2hWeXBjb1I2Ylo1ZFd3ajEwbkZ1X285ejg1ZmNjdi01MXR0V0xtakVNZkJ4WldBODFSUEhydUo5d0k?oc=5",
-      "data": "Wed, 30 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Unieuro",
       "titolo": "Samsung Galaxy Tab A11+ in offerta a un ottimo prezzo con il Black Friday Unieuro - HDblog.it",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVRKb051TWpNaUdqNEhmbFhCMEtTcXVUdDdsZ3ZvbElucjlSWklnVXRyNmpkZkdRMVNmM2NTR2IzUUl6OGg5Q2p4ZzdYYllsM3hfcVVBaUFOa0lGb0Y2T1NFMWdqWDBteVRrYldnUUFrMmRabC1fcVg3Z2t1TWpxd2E3em81UTIxWHliUnlkZmpTaFZhRENCdmc4RQ?oc=5",
       "data": "Mon, 09 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Acer domina la scena tech nei Big Days di Unieuro con 11 prodotti in offerta - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ192Z2tENDhvb25DN21TUkVGaVV1VEZiZEs0T2tNTjYwc3pEOXhZeHVDWUlQOHVHU0o4dGhtQUsxRmRPNzA1X3ZPdHB1LV8wOEw1a2ZDcW41U0pKUjVud2hRa0VaOURHTUxmR3dKSTNEZ2hWeXBjb1I2Ylo1ZFd3ajEwbkZ1X285ejg1ZmNjdi01MXR0V0xtakVNZkJ4WldBODFSUEhydUo5d0k?oc=5",
+      "data": "Wed, 30 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "Unieuro",
@@ -1503,6 +2139,12 @@
     },
     {
       "negozio": "Unieuro",
+      "titolo": "Halloween Days da Unieuro: arriva il Maxi Sconto IVA su migliaia di prodotti - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDhLZ05zTUxvWEoxVnhUaEI2OHY0VFVjb3hiOHh6WUJkZ3ltQVlSeW1IUmdNSWYzaUoxQUtlT05nMHM0VjQ4T0lpVUJrSy02MWtnTDNWTU0xQUpHalRwaUlNWnAtUkpkeXh0SVZMeTJWYTl3Vm83ZXlWVkZCdGJPazR4SlcwSU9VMHRWS1ZLRE9sb2lvMjNxXy1wTHVPNWR0d0FnYlUyLWw?oc=5",
+      "data": "Fri, 30 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
       "titolo": "Unieuro fa uno scherzetto ai prezzi: 8 prodotti tech con un ulteriore -18% - Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWVEZE1SbFc2bFVLODJvMmtVZ3NCMkFCQUhlQWlOU1c2bkpvaTVGcVh6TE1sTVdRbi1wdnNmVVUtMVE1WjRiSUw5NXN3aThMQi1IdFptbU1rc1BXSVZuc3k4cU92WjNfWjVaQmI1dThtcmo0Z1FQVlZ1elNTMzZ4dFhJUmx6N0U4Um0zRFB5b1Q5VGw0NlVBMWRQX2NERm10ZVhz?oc=5",
       "data": "Fri, 30 Oct 2026 07:00:00 GMT"
@@ -1515,21 +2157,27 @@
     },
     {
       "negozio": "Unieuro",
-      "titolo": "Halloween Days da Unieuro: arriva il Maxi Sconto IVA su migliaia di prodotti - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDhLZ05zTUxvWEoxVnhUaEI2OHY0VFVjb3hiOHh6WUJkZ3ltQVlSeW1IUmdNSWYzaUoxQUtlT05nMHM0VjQ4T0lpVUJrSy02MWtnTDNWTU0xQUpHalRwaUlNWnAtUkpkeXh0SVZMeTJWYTl3Vm83ZXlWVkZCdGJPazR4SlcwSU9VMHRWS1ZLRE9sb2lvMjNxXy1wTHVPNWR0d0FnYlUyLWw?oc=5",
-      "data": "Fri, 30 Oct 2026 07:00:00 GMT"
+      "titolo": "Niente rincari e sconti per i giovani, l'Unieuro chiama a raccolta i tifosi: \"Vogliamo un palazzetto vivo\" - ForlìToday",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUUYtczhFdEhpR1A1ODNwWkx1cmZ0WFZkanNaZGVBbnU3Sm5WMFh5dWpEV3FveUlLaW5ZNXRzU1gzSUtybHZTYWFrRElNb19XVGRLOGRkOFRXWnZQZ3kyOGF3YS1oNTNIcUpuSG9OUnU5TDVkNUxrS3NlQThJWG9MRUtoRWc0a0JJUFhOLVFUbzVTVzhzNThiN1llcVhHZndBM2R0OG9aMDE?oc=5",
+      "data": "Thu, 09 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Unieuro",
+      "titolo": "Unieuro mette in offerta la migliore tecnologia Apple fino al 29 ottobre - HDblog.it",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREV5NDdaZTZ6UVNZS2ZyWGV3RjVGQ0RpTG1jQTFEUUVabnR2T0dpdnhzYVJ5RzloM2psRERhc2x2WlMtNDRiQW5yWEdhWk93TVJvdEVfd0FpTEtONUFSU01nV3lTUDRUQVhVdGFMZ0FHbndEajJlS21fQkdGNjVpUU9GazJZVUZmRDhubWZ0b2kyWl8wNEhZY042amJqdw?oc=5",
+      "data": "Fri, 16 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "negozio": "Euronics",
+      "titolo": "Volantino Euronics al 24 dicembre: scopri la promo Natale attiva da te! - SmartWorld",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOF9ZUzR3MjVYbEVVakUza3Jod0lSc3BnZk1BSmh3ODdmMW1pNGhMOExZSE1GUzNwRFV2bkx4c0lMc2Q1N0pkN0lYdUQxUlg5RG5yd3c1R29yUUt6MDYwWk5YY2t3S3pmS29MbnE0TUdoeEVTd2RLTnBiUWNfUjdDeUJIangtQQ?oc=5",
+      "data": "Tue, 01 Dec 2026 14:02:00 GMT"
     },
     {
       "negozio": "Euronics",
       "titolo": "Euronics Cyber Monday, ultime ore: forti sconti e consegna gratuita anche sul gaming - Everyeye.it",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWJLa1BYcVl1T1E2OWpJSUxQTmJsanYwYUNwRnF3NFQ5S3l4N0g1NjliTUZqQUdGVXhMSFh4UktDcXFQNW1jS0trblV5R3RrR3dfSTZ4dmxEVzcxdnJZd2xIY0VCX2JjendZUUZGNTc1WE5uODFCOXJQcEpGR18zMy1HdDN3U3lkcmxhY3hodDU3X3JTeTN3VnRZTzhXT09WYndGNTVuTFpqMVBRdldnd3hPN2U?oc=5",
       "data": "Mon, 30 Nov 2026 16:52:00 GMT"
-    },
-    {
-      "negozio": "Euronics",
-      "titolo": "Volantino Euronics al 30 novembre: Tasso 0 ed Extra Sconti Black Friday! - SmartWorld",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1NPTXJQc1E3alBtWVc1V0ZiWXdSYlc2b3ZEMjJJMzgySTRYYmYyOFNSNENvY25sc3U2SWxCMHBRRlVralJ3TGt1UGtJREktV2xCSnI2bHlYYzI5ai1kN3JfT2lIVmJhdWRBdHFpLU1mWk9nOXh1b2dYYzBwUy1lSFd0OWFodw?oc=5",
-      "data": "Thu, 12 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1541,7 +2189,13 @@
       "negozio": "Euronics",
       "titolo": "Euronics, il volantino speciale Milan Games Week sfida il Black Friday: le migliori offerte - Everyeye.it",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjc4R3A3aWdRdlpFRHpoVTgza05UZlJacHdSaVA2aTVDWEQ1bXkyMmhFRExsMDRxa2g0OWR4TVk0eTFRVGJ1eGNUUEdESjRzQlNRWDh3V3pOdHBmWWFjTTBiVFd6Mnc2Y1VNM3UxVXBwUGt4RWFITmN4WHkwY0t5ZGYyVm43RmxIWW0yS2d0bkk3VXpsOEQyVm5hTl9IcFJSQ29JRmxBUGNNWE5QNUpUNDBCdEtKVTVOTHRHakZvc2RXQQ?oc=5",
-      "data": "Mon, 23 Nov 2026 19:01:00 GMT"
+      "data": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "negozio": "Euronics",
+      "titolo": "Volantino Euronics al 30 novembre: Tasso 0 ed Extra Sconti Black Friday! - SmartWorld",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1NPTXJQc1E3alBtWVc1V0ZiWXdSYlc2b3ZEMjJJMzgySTRYYmYyOFNSNENvY25sc3U2SWxCMHBRRlVralJ3TGt1UGtJREktV2xCSnI2bHlYYzI5ai1kN3JfT2lIVmJhdWRBdHFpLU1mWk9nOXh1b2dYYzBwUy1lSFd0OWFodw?oc=5",
+      "data": "Thu, 12 Nov 2026 08:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1551,21 +2205,15 @@
     },
     {
       "negozio": "Euronics",
-      "titolo": "Volantino Euronics al 7 ottobre: si scaldano i motori per il Black Friday! - SmartWorld",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0hvNzlXdjUxRWxqdWN4RngxV2NMUm96MXVKVzZITGdVT1NrNEtVcm5RTG00eUhVeXlIejFLYTkyX0dZeWZVTzY2X2xBMjVpbmR6SjlhNlptY1RaYWVBYWFvUVV1SEhtRXpfRy1HenJHUzQ1b0ZPaXRiX21qZlpXRlpCOA?oc=5",
-      "data": "Thu, 24 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Euronics",
       "titolo": "Apre il nuovo Euronics Bruno all’Arena di Catania: inaugurazione con offerte speciali - CataniaToday",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcUZkRmo3LXRCUHVDYzAya1F0T2s1MjlVN0U1aHBfcmJhNk4wdHhqeTc5VTlyNHdQRnhFR3JETnA2VWtFanFWWEticVR0OGllZFBOcTZ6R1dvVGdlQXlWLWxTZ19wVG9Vc3Q5RmFTUWNxZHRuRHJhbGlGRkVwVWRVdEtnRWZvaVMwbS1yT0NHR2h3dUVEWW84?oc=5",
       "data": "Wed, 30 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
-      "titolo": "Volantino Euronics all'11 novembre: il Black Friday è già qui (+ o -) - SmartWorld",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMklick5NZDZLZmNYVHU1dWc2bWI0RzQ1SWtNeFNZT3VObWxPY0l2WVE5Ny1qUXQ5WEVXYUpvR2tZYkE4WkVnekN4c1ZPYXVfU1VWc1c2c3Q5dUxUVmVwSExwRUJSVXVhSXQ5UVZWdkpqWHd4b2dXbDQ3MmcyN0tPcHV5dTRIbWc?oc=5",
-      "data": "Thu, 29 Oct 2026 07:00:00 GMT"
+      "titolo": "Volantino Euronics al 7 ottobre: si scaldano i motori per il Black Friday! - SmartWorld",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0hvNzlXdjUxRWxqdWN4RngxV2NMUm96MXVKVzZITGdVT1NrNEtVcm5RTG00eUhVeXlIejFLYTkyX0dZeWZVTzY2X2xBMjVpbmR6SjlhNlptY1RaYWVBYWFvUVV1SEhtRXpfRy1HenJHUzQ1b0ZPaXRiX21qZlpXRlpCOA?oc=5",
+      "data": "Thu, 24 Sep 2026 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1587,21 +2235,15 @@
     },
     {
       "negozio": "Euronics",
-      "titolo": "Volantino Euronics al 28 ottobre: Gift Card fino a 300€ e Tasso 0! - SmartWorld",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0VpYjlRZjZRQTIxSXhQMHMxdGRaalJxVHlrcWJoLWFtZTZUWi1BRy1mVFI0UlMtTUJjVUdtOFRZYXZISGFIMzVocHpoQWxrYnhRQjQ5di1XRUtDS3RjU0VfekZXcm4wWjZ5UVpvQzZvV21OQmdFSlVBTmFkcTdubkxyVVI?oc=5",
-      "data": "Thu, 08 Oct 2026 07:00:00 GMT"
+      "titolo": "Volantino Euronics all'11 novembre: il Black Friday è già qui (+ o -) - SmartWorld",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMklick5NZDZLZmNYVHU1dWc2bWI0RzQ1SWtNeFNZT3VObWxPY0l2WVE5Ny1qUXQ5WEVXYUpvR2tZYkE4WkVnekN4c1ZPYXVfU1VWc1c2c3Q5dUxUVmVwSExwRUJSVXVhSXQ5UVZWdkpqWHd4b2dXbDQ3MmcyN0tPcHV5dTRIbWc?oc=5",
+      "data": "Thu, 29 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
       "titolo": "Amazon sfida il Black Friday di Euronics: sconti folli sulla migliore tecnologia - Everyeye Tech",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOS1QNk9HOGFaMEE5X0tQZU1PNlhZTTY2ZmpUWDNsTFN1RHNENlJnRjBrQlBjOE4zRXBrU3NVcFVJcXNsLU1NeGhsX3YzR01XR3BrdnB3WUtJVlhfc1NJRTcwdHZ2VzlRSXh3bUc0UXc5amhTLVNMNXJpQ2ItT0dOY3VzeXpneXUyRzFPR2RaQVZPOVdoS1RXT3lsNE9iVWVLX1M3QndoR0s3ZS1veXh4X3pB?oc=5",
       "data": "Tue, 16 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "negozio": "Euronics",
-      "titolo": "Black Friday Euronics: fino al 2 dicembre sconti su smartphone, computer, tv ed elettrodomestici - Corriere della Sera",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNDJoMFlnZ3RWdjhyWnZnZi1WSnBVejV5eFVVQ2hwSzZRMHFLbktReGYyLThTRURkVE02aDFZOWdwdnRwcHEyMUJ5NnpzSXBmS1BXNWU5bjNTaXZsVXhuaHlVdlpaYjBfdXJvdDF6dTBEQXUtR0dqZnJxT3psTFZrbVJaVmFFZW5RUG1GdTQ0ZzNjN0hQYWYtcUlsdXA2VTc4MFpQVi1RVjh3MXl4YVZyN1JhTG90anNHNVZKaEpocFVZVWl4T0NxdnBHUWJsQW9SbW5iZkVsZFJoNjUwb0U3czZFVmtnVVljaXVUVmZQMDA4WU5lWThlNHVFTHBTbTdYTHZUUVFpSmpiVFB0UUI5Y1NBd0dOUmxHWXR1aDQtdTZXcC1hVTBYU2lySHdic1hmeFNGbF9NOWJtY1VwN3JGMXFR0gHHAkFVX3lxTE5Cd2FabkhtRkpGeHpUSUJqeVRYZkZ0U3k0YU9FUjMzVXJmVnRXUDVCWFhtN0w4UHBwTHJGUjBvbzVZdjdmOXV5MVJpQzJWNTUtaEpIVFdsblZEQXg3OEZud0NSNTFsTmVMYW5WZWxsQTJvaVdTcWN3WFFyWHlCc3Q1anZVa2ctVDRoa0tWSmhZRkw1bm1CM1gzdzUwN1c3QmRkNjBobzhGM3V0MlZ1VWMzcDFMN3ZsdFdDTHo2d2tJNGxqTzE4QkI2UDJIaXp0VWszeVBKZ3ktaVhVcElkSDQ3ZmNaSW5NSjRNbkJkNWF1Zmd0OGhJdHdEMXpVR2RYYThVcUlTdHpoYkNBa2dWblo0NVlnVHRIeWNSMGJseTJONDZodmhha05vYU1SMzhSQmV6eHQ0OGpLeTRQZFN6ZHgyc01rZDZlSQ?oc=5",
-      "data": "Thu, 28 Nov 2024 08:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1617,15 +2259,27 @@
     },
     {
       "negozio": "Euronics",
-      "titolo": "Euronics, sconti per il Single's Day: offerte super solo oggi 11 Novembre 2025 - Everyeye.it",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGZEbG5HQVVsekUtc2FrUlFQdllqelc4X1M1NFl5ak05YkFlak82aFB6WkZLenZ6ZEI5OFl6Wk9jcTZ6MGplRzhUcVdrejhpUWt2c2hIZ25zbFBPUTNCRGE1TFVvLWFNbHEyWTgtc3F2TFJuRHZOT3hPcF8wdDQtdXdyS1QwVHBtN0hSTEh5Tk1Jc0M4anZyTGlueG9lNDVycU9MWDBYdm43LXEt?oc=5",
-      "data": "Tue, 11 Nov 2025 08:00:00 GMT"
+      "titolo": "Volantino Euronics al 28 ottobre: Gift Card fino a 300€ e Tasso 0! - SmartWorld",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0VpYjlRZjZRQTIxSXhQMHMxdGRaalJxVHlrcWJoLWFtZTZUWi1BRy1mVFI0UlMtTUJjVUdtOFRZYXZISGFIMzVocHpoQWxrYnhRQjQ5di1XRUtDS3RjU0VfekZXcm4wWjZ5UVpvQzZvV21OQmdFSlVBTmFkcTdubkxyVVI?oc=5",
+      "data": "Thu, 08 Oct 2026 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
       "titolo": "Euronics lancia lo Star Bonus: sconti fino all'8 Ottobre 2025 su tantissimi prodotti - Everyeye Tech",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMENqQkFHSlk3bGF0UWMxNVJFR1M4MGl5Qjhkeng2bDctTHRNejZobWZicEd0Z25IcHU1RkdVYmx6QV9iZElxWGhKY3NBMU1YWGg0dTVST1BkU3FHTEVzc0RIWWdtUVlaN2pfal9PR3FYcFd0QnBYam5DZlRlTGw1SXI0QjZvRXdtZlYxS1BsZUFBS2J0ZGdRem9uR3UyOTVSelNZYmUtWEdScjhXRHJVR0JBNA?oc=5",
       "data": "Thu, 25 Sep 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Euronics",
+      "titolo": "Euronics, sconti per il Single's Day: offerte super solo oggi 11 Novembre 2025 - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGZEbG5HQVVsekUtc2FrUlFQdllqelc4X1M1NFl5ak05YkFlak82aFB6WkZLenZ6ZEI5OFl6Wk9jcTZ6MGplRzhUcVdrejhpUWt2c2hIZ25zbFBPUTNCRGE1TFVvLWFNbHEyWTgtc3F2TFJuRHZOT3hPcF8wdDQtdXdyS1QwVHBtN0hSTEh5Tk1Jc0M4anZyTGlueG9lNDVycU9MWDBYdm43LXEt?oc=5",
+      "data": "Tue, 11 Nov 2025 08:00:00 GMT"
+    },
+    {
+      "negozio": "Euronics",
+      "titolo": "Euronics, il volantino di Settembre 2025 vi fa ripartire con tantissime offerte - Everyeye Tech",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcUVfWGxwVVNGV3pFR3FDZklDVkZwWS1qSXZGNTctSnlFSjRMNzNRekFjRTFPZXpibjd6TERXcVU0aEVxdUk4TVNrYTFPZzl5ajNJaEhqdUxybngyN1ZWZTRqOElod2hKeldPVEt6Q3VDd25OSGtHcFRMcVhxRUwxQUhOekR2R1llbTFMODZHQllyR0Y2LVFMSlNHUHpIcGIyLXBXSmNsTVc0Zm8?oc=5",
+      "data": "Mon, 25 Aug 2025 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1641,15 +2295,15 @@
     },
     {
       "negozio": "Euronics",
-      "titolo": "Euronics Black Friday 2021, le offerte Everyday: ogni giorno un prodotto in offerta - Corriere della Sera",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS2w5dUxUQ1o5VS1kRlIwcTcyY0VZQTlFVWdDcGk0Y1doR1RsOXRXekZBU3BXNFJQcFNSRlhWLXlQQUNYZjRMdXlQcVF5Y2RQM1NXejN4Zm9tOGtRRUk2SzAzXzVfeElSNVNrOGhMQ0ttOVVpLW0tZjYzcTEzakVLc3BEUjE3dlBZdzlzazZ3eFh5bHJUbFhRd1BjNEhIZHRNRnpjZzVYbHNyUXhkejRKdW1YLTZ3bWlBOXV6YXdhN2gtcEdBdEhYX19UdWFRM3pYQV930gHYAUFVX3lxTFA1S3BBYlVEdlhkS0RlTndHbm9XVzM3dkltcEVpZjZoWmM2VkpRamt3elpCa1VzT2NaUTVwNVdwdHFxX2FEYmlqYWFiOE1sOENsTThINkMyblJfc2p5VEZMY19DUnpPbk9EcTRtS3BWTXNqSWhIWjlXcUMtR0RYX1J0WjNpUXc3d2dDdUNoSzRtaERCam1nTWJtZUlFZXJwNktWMXhBSFdzczBtYVlNMEIyUmFYQUstRFV6THBBeHFFTF9salcwcUd0OE1xS20wQ3BRLVRyd1lQQg?oc=5",
-      "data": "Tue, 29 Oct 2024 07:00:00 GMT"
+      "titolo": "Black Friday Euronics: fino al 2 dicembre sconti su smartphone, computer, tv ed elettrodomestici - Corriere della Sera",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNDJoMFlnZ3RWdjhyWnZnZi1WSnBVejV5eFVVQ2hwSzZRMHFLbktReGYyLThTRURkVE02aDFZOWdwdnRwcHEyMUJ5NnpzSXBmS1BXNWU5bjNTaXZsVXhuaHlVdlpaYjBfdXJvdDF6dTBEQXUtR0dqZnJxT3psTFZrbVJaVmFFZW5RUG1GdTQ0ZzNjN0hQYWYtcUlsdXA2VTc4MFpQVi1RVjh3MXl4YVZyN1JhTG90anNHNVZKaEpocFVZVWl4T0NxdnBHUWJsQW9SbW5iZkVsZFJoNjUwb0U3czZFVmtnVVljaXVUVmZQMDA4WU5lWThlNHVFTHBTbTdYTHZUUVFpSmpiVFB0UUI5Y1NBd0dOUmxHWXR1aDQtdTZXcC1hVTBYU2lySHdic1hmeFNGbF9NOWJtY1VwN3JGMXFR0gHHAkFVX3lxTE5Cd2FabkhtRkpGeHpUSUJqeVRYZkZ0U3k0YU9FUjMzVXJmVnRXUDVCWFhtN0w4UHBwTHJGUjBvbzVZdjdmOXV5MVJpQzJWNTUtaEpIVFdsblZEQXg3OEZud0NSNTFsTmVMYW5WZWxsQTJvaVdTcWN3WFFyWHlCc3Q1anZVa2ctVDRoa0tWSmhZRkw1bm1CM1gzdzUwN1c3QmRkNjBobzhGM3V0MlZ1VWMzcDFMN3ZsdFdDTHo2d2tJNGxqTzE4QkI2UDJIaXp0VWszeVBKZ3ktaVhVcElkSDQ3ZmNaSW5NSjRNbkJkNWF1Zmd0OGhJdHdEMXpVR2RYYThVcUlTdHpoYkNBa2dWblo0NVlnVHRIeWNSMGJseTJONDZodmhha05vYU1SMzhSQmV6eHQ0OGpLeTRQZFN6ZHgyc01rZDZlSQ?oc=5",
+      "data": "Thu, 28 Nov 2024 08:00:00 GMT"
     },
     {
       "negozio": "Euronics",
-      "titolo": "Sottocosto Euronics: nuove offerte su Nintendo Switch e Xbox Series S - Everyeye.it",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNFUyUTlJcUlUWGpDcHZhX0VhSUJvT01JdDFROEJidFd3dTRJcmUwcTJTM19NQ1dIeGlrQktWOWJTbTkyblZHNzZocmhJcE91enpiWlYtanBBcDl2aFByOTJRYkVpa1Y4Q3BwUDFrUF9pNHcyejJ3eVJYdGdESFJQWUFFdWxZQVVuSXQwQ3dRaDNlVkY0aktONTdnSU9FdHdyRktTRWEzbWI1bHc?oc=5",
-      "data": "Fri, 01 Oct 2021 07:00:00 GMT"
+      "titolo": "Euronics Black Friday 2021, le offerte Everyday: ogni giorno un prodotto in offerta - Corriere della Sera",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS2w5dUxUQ1o5VS1kRlIwcTcyY0VZQTlFVWdDcGk0Y1doR1RsOXRXekZBU3BXNFJQcFNSRlhWLXlQQUNYZjRMdXlQcVF5Y2RQM1NXejN4Zm9tOGtRRUk2SzAzXzVfeElSNVNrOGhMQ0ttOVVpLW0tZjYzcTEzakVLc3BEUjE3dlBZdzlzazZ3eFh5bHJUbFhRd1BjNEhIZHRNRnpjZzVYbHNyUXhkejRKdW1YLTZ3bWlBOXV6YXdhN2gtcEdBdEhYX19UdWFRM3pYQV930gHYAUFVX3lxTFA1S3BBYlVEdlhkS0RlTndHbm9XVzM3dkltcEVpZjZoWmM2VkpRamt3elpCa1VzT2NaUTVwNVdwdHFxX2FEYmlqYWFiOE1sOENsTThINkMyblJfc2p5VEZMY19DUnpPbk9EcTRtS3BWTXNqSWhIWjlXcUMtR0RYX1J0WjNpUXc3d2dDdUNoSzRtaERCam1nTWJtZUlFZXJwNktWMXhBSFdzczBtYVlNMEIyUmFYQUstRFV6THBBeHFFTF9salcwcUd0OE1xS20wQ3BRLVRyd1lQQg?oc=5",
+      "data": "Tue, 29 Oct 2024 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1659,21 +2313,21 @@
     },
     {
       "negozio": "Euronics",
-      "titolo": "Euronics Volantino Black Friday: una valanga di sconti su PS5 e giochi PlayStation! - Everyeye.it",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1g2UXFhU2ZHcTVmNFZiZVJuOUx3MHFCcGhYU2didTluQWlqRzhYQmw2eld1ZkJYVUtuZVBhUzlyNm1PdFBSRm5wWkxjME96UThWamk0b1ktUE1lSUdsRVlBVi1SSDBydnpRTTFheXR3djM3VnZuNzZsOV9UYW5ZeC1HejE4VU5aZzdLMFFTcGREaXZxS1poRTZWVHVwNTJmU0pxRkxaR09tNDBOdmJHU014NA?oc=5",
-      "data": "Sun, 19 Nov 2023 08:00:00 GMT"
-    },
-    {
-      "negozio": "Euronics",
-      "titolo": "Euronics taglia l'IVA su tantissimi prodotti: super sconti fino al 21 Maggio - Everyeye Tech",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnRfSUtsZzRkbmdabzRnZnVKMG9CMDNPVGpNQzhFelBMSWE1Q1E4V3l5MHBzMUNjUnlJeFdGM2FaSDZMNFd0RUJHV3NnTGlydXYtUzB2YlJwTHhXWHBYREFRYlg0S3lrNGhSd0g3LWl6Zlo3OWU2X1VNVDR0cnlraDZmSFlONzFiTzhZZ1hqcnFNbUJ4cjVvc292TVpqQkpZdm1CNmhQTDZCd1E?oc=5",
-      "data": "Thu, 08 May 2025 07:00:00 GMT"
+      "titolo": "Sottocosto Euronics: nuove offerte su Nintendo Switch e Xbox Series S - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNFUyUTlJcUlUWGpDcHZhX0VhSUJvT01JdDFROEJidFd3dTRJcmUwcTJTM19NQ1dIeGlrQktWOWJTbTkyblZHNzZocmhJcE91enpiWlYtanBBcDl2aFByOTJRYkVpa1Y4Q3BwUDFrUF9pNHcyejJ3eVJYdGdESFJQWUFFdWxZQVVuSXQwQ3dRaDNlVkY0aktONTdnSU9FdHdyRktTRWEzbWI1bHc?oc=5",
+      "data": "Fri, 01 Oct 2021 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
       "titolo": "Euronics lancia un doppio volantino: sconti fino al 50% su tanti prodotti tech - TuttoTech.net",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00WGZfajRuQ1BrOFlLZE10Rk9pZ3ZZZ2theUx6b29Qb04yb1BBMTVsSndnd01LdE1XODU0LVU1alVaU1NQX0l3TzVlQnR0c1NSaFhLaGdNRzlYSVhNOWJHaTVtQjh1YlJ3bmVZOGZYM1hQVTQ?oc=5",
       "data": "Fri, 20 Mar 2020 07:00:00 GMT"
+    },
+    {
+      "negozio": "Euronics",
+      "titolo": "Euronics Volantino Black Friday: una valanga di sconti su PS5 e giochi PlayStation! - Everyeye.it",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1g2UXFhU2ZHcTVmNFZiZVJuOUx3MHFCcGhYU2didTluQWlqRzhYQmw2eld1ZkJYVUtuZVBhUzlyNm1PdFBSRm5wWkxjME96UThWamk0b1ktUE1lSUdsRVlBVi1SSDBydnpRTTFheXR3djM3VnZuNzZsOV9UYW5ZeC1HejE4VU5aZzdLMFFTcGREaXZxS1poRTZWVHVwNTJmU0pxRkxaR09tNDBOdmJHU014NA?oc=5",
+      "data": "Sun, 19 Nov 2023 08:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1692,12 +2346,6 @@
       "titolo": "Black Friday Euronics, le migliori offerte dal 18 giugno al primo luglio - Corriere della Sera",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVlIR0VuWnM5M0RrUkt0T19reDVXbEZfbm9CUmhCRjZ4U3ZUUnpkZ0pVY3E3Y3RXaEtLT3QtS285UWoycjFxcTkzSEhQcFItaW9IbTA4cWV4N0RvWmhXWkdqM21Yd0pKSFh0RWRQNVNPWWIxT09va1NEaWMwUEF1TGJpVkVxTURYRkFfZzh1WnpBV1FpbW5ERm5ka1JOcEtfSHo5YzVXSnlIcGJqOUVEN0w0M2hHNEFTNTEw0gHAAUFVX3lxTE13b0d0enJ6STdNNWgxc0xLODRvSnNkQXZmYkw2am9pMi1RbmtiYUNrQ2gtMmV0V0c3X2hNSVY1VW1WRkt4ZVlINDZIT1JnZWhyNW83X3R2OFZxNnVZS1o1MzdrdjR6U2M1anhWWVY5V3JWTTY4OG85dGRfV2lzSjNYekFHNDkweXl4VXRLenlydXNwNXpRRXA5SzZQU284V2ZzNG1vYXRlc2pVb3RpbGdDTVo5bGFNQ0x0RDBNLXlOVQ?oc=5",
       "data": "Thu, 18 Jun 2020 07:00:00 GMT"
-    },
-    {
-      "negozio": "Euronics",
-      "titolo": "Dagli smartphone agli elettrodomestici, passando per televisori e giocattoli per bambini: il Black Friday è arrivato - VeronaSera",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSU56WGtaRmNrM2R2V1JmUjFXNTBtalBjQnFDWlBsQWVlX0w5d0dzVVV2Y2xxTWNtQ2xYbWFPVjFFN3VaaF81THVlbkhWcXNSaU4yNlVBUEtPUUpiZTloVk1NbERONzBKRUFLZHJJQ1p4RFBqUmNjV19VRWZTTG9CU0tTdWVhLWdOc0hoSlhPbXVQVWlNVUE4bGp1ZnlDTkZhRUI0Z1gyRE51ZjZRNlNOYUE0VXk?oc=5",
-      "data": "Fri, 25 Nov 2022 08:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1751,7 +2399,7 @@
       "negozio": "Euronics",
       "titolo": "Volantino Euronics, fino al 30/11 le grandi occasioni Black Friday (anche a rate) - Telefonino.net",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTElYV3NINkNidFNjTGtwSkhNTGZzenRnNFVBLXlBNkVHeTlGcTRhbjFkZWpGcjN0QmhZS1ZBUVB4ZlB1bHU4WmpzMXJZdVhCSm40bUtoRkRNZ2xnckhIVlNSZktJYjJncm1OTzlBMmx4Q2IwSkZ4Y09qcHBHSnptMUNabUlrS3owQjhXelFwTGlPc0d0T1MtbFRYWVhORzlkVXNvVk0wMXFVdV9aWDNQS2ZyNFc?oc=5",
-      "data": "Fri, 27 Nov 2026 17:54:41 GMT"
+      "data": "Tue, 01 Dec 2026 05:50:05 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1770,12 +2418,6 @@
       "titolo": "Volantino Euronics, il Black Friday CONTINUA: offerte su smartphone e laptop - Telefonino.net",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ1pwTVNPNDB3MzA0WXlvbXdjQ2x6azNQMy02cVBxU2ZzWUM3OXktamo0WnRCOExKVmJkVVduelJKMkZuVXA1dVJVUzE3SW40ekJtRE0wMFY1VUU5YnRXaVRCQjgxWEhSbDJhMGswdE9qRXB6VVhFeVk0eTF5QUdyX1BoTy1XTU9Qa1dnZU83eG1RYUlYQTMxcklrX01oMU0zMGV2eVhMRF9Wc1dXYU9Z?oc=5",
       "data": "Tue, 17 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "negozio": "Euronics",
-      "titolo": "Black Friday da Euronics Mastellone a Piano di Sorrento: offerte speciali su TV, smartphone ed elettrodomestici - Positanonews",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUlNDMG10Q1RZSHZzT0d4alhrTzVlRFlTSktNbUp1OTRDby02emxfVFlNd1NsNEJ4V2V4akVoeUNvWHFSLWRaRnJTWUoxNU1lN3pFSEwyZ1RMTEZjMnNPRmhadE5HNGNDaTJzOHN6MWZWaXk4R1d5LXc4U2lsc01VcE1rcXNqMzFxVkZkd0tUYjN3QUFrLUtoV3A4Q1dRTmhlU0p3ZGl5UXo2NU5NUjBORTVFRU53b2oyZnRHdnlUMWo2cko5YWZSRkMtWGlsMExPLV9xLWNRZGJWd1pCOVhhd2F5Q2tGdWFfcGc?oc=5",
-      "data": "Tue, 24 Nov 2026 13:05:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1827,15 +2469,15 @@
     },
     {
       "negozio": "Euronics",
-      "titolo": "Volantino Euronics, tante offerte tech per iniziare bene settembre - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFZDQ3VHQmhwYWt6UjBWaFlKYno2VWhHMFVrYmdTNk9fTmsxWnNyck1VM0JBTHpWbEVHUHBqb2RHTkRUeU1nclhaNVhZTkpuemQzWkRvSWR6cVBwbmRUVUkyck1DenlSX2RYWlBzQ3pLUjA4cHJEVGg2ek1RLUpKWlhrMnIyNDVuUnU4LXM3Z2wyQ3h2QVdWdHFfRlZtY19JX2ln?oc=5",
-      "data": "Mon, 25 Aug 2025 07:00:00 GMT"
+      "titolo": "Volantino Euronics, il Black Friday (in anticipo) è arrivato con tantissime offerte - Telefonino.net",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLThiejNIbGYtTmVkckZPbGlGZWN6TFpBbzIxWkQ0cTZvemJGbFFFMXltRk1oeFdHUTlGWlNyQ2V6QnZONklaYlhHZnRsbElhSEpFejdoSnZIZ3FPNk0zd2lXcmpCbmFSbDB2NlBucFNKakk3bW1MTHNxVWVWSjNhSHlCZnc2aGxtcF9KWG5MTnJQRDBBcHpaTlYyUUNQYjBDZUZmT1VBRXdNUS1xNFZ6cW85WHJ0aGs?oc=5",
+      "data": "Fri, 07 Nov 2025 08:00:00 GMT"
     },
     {
       "negozio": "Euronics",
-      "titolo": "Volantino Euronics, c'è il Black Friday ANTICIPATO: guarda che sconti - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa2xRLWVGcFYwa0FvcDF5ZFByZEdpTzhDRTNxb0ZhTHJnMnJNWG9iYTdNVUJXOUc5ZkZCVkNyRUZDbFlCcXB4aHpYYUw3YnYyUGNrLVdpMldwNXZwWkswRUdRUklKYXhkTzNQbEZSVVJZdlUxVWlvNHV4YUYzUlgtbTViWjhRbjlQTGxrVnA4WlotZzNMUDUtSWFHd1BzTHdWWGJsaQ?oc=5",
-      "data": "Fri, 01 Nov 2024 07:00:00 GMT"
+      "titolo": "Volantino Euronics, tante offerte tech per iniziare bene settembre - Telefonino.net",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFZDQ3VHQmhwYWt6UjBWaFlKYno2VWhHMFVrYmdTNk9fTmsxWnNyck1VM0JBTHpWbEVHUHBqb2RHTkRUeU1nclhaNVhZTkpuemQzWkRvSWR6cVBwbmRUVUkyck1DenlSX2RYWlBzQ3pLUjA4cHJEVGg2ek1RLUpKWlhrMnIyNDVuUnU4LXM3Z2wyQ3h2QVdWdHFfRlZtY19JX2ln?oc=5",
+      "data": "Mon, 25 Aug 2025 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
@@ -1845,15 +2487,21 @@
     },
     {
       "negozio": "Euronics",
-      "titolo": "Volantino Euronics, con lo \"Star Bonus\" sconti fino a 200 euro sui televisori - Telefonino.net",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjdzdmt4VGdPaFpzSXRoZTVKWElwUVRvRVhLWkdKT0tuOGlELWpUcDEzVDNWS2VWdkZfUl9rWDFCRTQ5Z0Rkcm1uYUYwbnRWQUZCWlhYdmNyWkIxRklGMmk2UEdwRjhYcll2RXFVTEFKYS1lUV9IUDVxVTZaUEVFcVdTTndUbXdIMHRxaDktbE0wVWpDa1lPeHVtanduMVlLV0NKbEVvLXdsWi1qTVEw?oc=5",
-      "data": "Mon, 24 Mar 2025 07:00:00 GMT"
+      "titolo": "Volantino Euronics, c'è il Black Friday ANTICIPATO: guarda che sconti - Telefonino.net",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa2xRLWVGcFYwa0FvcDF5ZFByZEdpTzhDRTNxb0ZhTHJnMnJNWG9iYTdNVUJXOUc5ZkZCVkNyRUZDbFlCcXB4aHpYYUw3YnYyUGNrLVdpMldwNXZwWkswRUdRUklKYXhkTzNQbEZSVVJZdlUxVWlvNHV4YUYzUlgtbTViWjhRbjlQTGxrVnA4WlotZzNMUDUtSWFHd1BzTHdWWGJsaQ?oc=5",
+      "data": "Fri, 01 Nov 2024 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
       "titolo": "Volantino Euronics, c'è il sottocosto: tanti sconti su tecnologia ed elettrodomestici - Telefonino.net",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3luZm02Z0ZsLVkzTGxidUN0eHRaenFHMkdOQVdtY1hhbFZDblpwUXN3WUNhVC1xanpad2VFTEJVWThmMG12YmNUN0g1d2JYak94emdXaXRDVm16VERtakF4ZHZPWnVDb3RwODJEakt2YkRIbFVhMlhreURCYng2Mmwtc29IWjI4SDczS0o4NTFnelltQnVKbklwODR2SDJ3a0pXejRJbmVHVGNEaWJOdTkza1ZNeFVWbHc?oc=5",
       "data": "Wed, 24 Sep 2025 07:00:00 GMT"
+    },
+    {
+      "negozio": "Euronics",
+      "titolo": "Volantino Euronics, con lo \"Star Bonus\" sconti fino a 200 euro sui televisori - Telefonino.net",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjdzdmt4VGdPaFpzSXRoZTVKWElwUVRvRVhLWkdKT0tuOGlELWpUcDEzVDNWS2VWdkZfUl9rWDFCRTQ5Z0Rkcm1uYUYwbnRWQUZCWlhYdmNyWkIxRklGMmk2UEdwRjhYcll2RXFVTEFKYS1lUV9IUDVxVTZaUEVFcVdTTndUbXdIMHRxaDktbE0wVWpDa1lPeHVtanduMVlLV0NKbEVvLXdsWi1qTVEw?oc=5",
+      "data": "Mon, 24 Mar 2025 07:00:00 GMT"
     },
     {
       "negozio": "Euronics",
